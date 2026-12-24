@@ -1,8 +1,8 @@
-# Imágenes y PDF pesados (disponibles públicamente desde Yale IIIF)
+# Heavy images and PDF (publicly available from Yale IIIF)
 imagenes/
 pdf/
 
-# Caché y archivos de sistema
+# Cache and OS files
 .DS_Store
 __pycache__/
 *.py[cod]
