@@ -1,0 +1,4 @@
+tamano x1, S1 | azar de la 31: salta 0/24, media +0.31 (error 0.15) | y mismo sitio: salta 0/24, media +0.18 (error 0.14) | diferencia +0.12 (error 0.11)
+tamano x1, sinmemoria | azar de la 31: salta 3/24, media +0.61 (error 0.21) | y mismo sitio: salta 3/24, media +0.48 (error 0.23) | diferencia +0.13 (error 0.13)
+tamano x2, S1 | azar de la 31: salta 0/12, media +0.36 (error 0.16) | y mismo sitio: salta 0/12, media +0.16 (error 0.20) | diferencia +0.19 (error 0.10)
+tamano x4, S1 | azar de la 31: salta 1/16, media +0.34 (error 0.29) | y mismo sitio: salta 1/16, media +0.09 (error 0.36) | diferencia +0.25 (error 0.14)

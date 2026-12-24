@@ -1,0 +1,9 @@
+paginas Counter({'E': 84, 'H2': 20}) pliegos 27 palabras utiles por pagina [29.0, 42.5, 69.7]
+solo A, rasgo en el 50 % de las paginas, efecto en palabras: 0 % del texto: 0.02 | 4 % del texto: 0.15 | 8 % del texto: 0.85 | 12 % del texto: 1.00 | 16 % del texto: 1.00
+solo A, rasgo en el 50 % de las paginas, efecto en familias: 0 % del texto: 0.02 | 4 % del texto: 0.03 | 8 % del texto: 0.10 | 12 % del texto: 0.38 | 16 % del texto: 0.80
+solo A, rasgo en el 25 % de las paginas, efecto en palabras: 0 % del texto: 0.01 | 4 % del texto: 0.12 | 8 % del texto: 0.56 | 12 % del texto: 0.98 | 16 % del texto: 1.00
+solo A, rasgo en el 25 % de las paginas, efecto en familias: 0 % del texto: 0.01 | 4 % del texto: 0.03 | 8 % del texto: 0.06 | 12 % del texto: 0.27 | 16 % del texto: 0.47
+A y B, rasgo en el 50 % de las paginas, efecto en palabras: 0 % del texto: 0.01 | 4 % del texto: 0.27 | 8 % del texto: 0.99 | 12 % del texto: 1.00 | 16 % del texto: 1.00
+A y B, rasgo en el 50 % de las paginas, efecto en familias: 0 % del texto: 0.01 | 4 % del texto: 0.08 | 8 % del texto: 0.14 | 12 % del texto: 0.58 | 16 % del texto: 0.94
+A y B, rasgo en el 25 % de las paginas, efecto en palabras: 0 % del texto: 0.03 | 4 % del texto: 0.12 | 8 % del texto: 0.88 | 12 % del texto: 1.00 | 16 % del texto: 1.00
+A y B, rasgo en el 25 % de las paginas, efecto en familias: 0 % del texto: 0.00 | 4 % del texto: 0.02 | 8 % del texto: 0.07 | 12 % del texto: 0.32 | 16 % del texto: 0.70

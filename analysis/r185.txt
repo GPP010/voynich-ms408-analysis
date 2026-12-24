@@ -1,0 +1,9 @@
+Voynich, bits por 1000 parejas: {'familias': 17.5, 'parejas': 7.9, 'sentido': 3.8} | parejas [3395, 6350] | semillas 100
+S1 sin regla: familias 0.7 (3.4), lo alcanzan 0/100 | parejas 0.5 (1.6), lo alcanzan 0/100 | sentido -0.1 (1.5), lo alcanzan 1/100
+S1 con regla sencilla: familias: -0.4 desviaciones, lo alcanzan 122/200, media 20.5 (8.4) iguala | parejas: +4.7 desviaciones, lo alcanzan 0/200, media 0.2 (1.6) CORTA | sentido: +2.4 desviaciones, lo alcanzan 2/200, media -0.0 (1.6) CORTA
+    aprendida en Balnearia: familias 27.3 (5.3), lo alcanzan 99/100 | parejas 0.0 (1.7), lo alcanzan 0/100 | sentido -0.0 (1.5), lo alcanzan 1/100
+    aprendida en Estrellas: familias 13.8 (4.7), lo alcanzan 23/100 | parejas 0.4 (1.5), lo alcanzan 0/100 | sentido -0.1 (1.7), lo alcanzan 1/100
+S1 con regla fina: familias: +3.3 desviaciones, lo alcanzan 0/200, media 6.1 (3.4) CORTA | parejas: +2.7 desviaciones, lo alcanzan 0/200, media 2.4 (2.1) CORTA | sentido: +1.9 desviaciones, lo alcanzan 4/200, media 0.9 (1.6) iguala
+    aprendida en Balnearia: familias 5.9 (3.5), lo alcanzan 0/100 | parejas 1.7 (2.0), lo alcanzan 0/100 | sentido 0.6 (1.7), lo alcanzan 1/100
+    aprendida en Estrellas: familias 6.4 (3.3), lo alcanzan 0/100 | parejas 3.2 (1.8), lo alcanzan 0/100 | sentido 1.1 (1.5), lo alcanzan 3/100
+VEREDICTO: QUEDA HUECO CONCRETO SIN EXPLICAR

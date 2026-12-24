@@ -89,7 +89,7 @@ The comparison is not neutral: Markov, the table, and the verbose cipher were bu
 | H12 | Space width depends on the following letter: narrower before `k`, `l`, `a` than before `o` | High for `k` and `l`, medium for `a` (confirmed on new folios, Section 11; Section 12 suggests the preceding letter also matters) | `y\|k` and `y\|l` measuring the same as `y\|o` on other folios using the same metric |
 | H5 | `-m` at line end is an abbreviation: it replaces `-l`, `-r`, or `-aiin` after `a`/`o` | Medium-high (Sections 18 to 22: mostly at line end; half as common at paragraph ends, labels, rays, and circles; barely present before an illustration) | Not depending on the free space measured on the images |
 | H6 | Container labels are specific names | Low (it edged up slightly in Section 13; in Section 14, containers are no rarer than plants) | Other labels of the same length and context being equally unique |
-| H7 | The text carries no message (self-copying or table) | Open (no model, with or without a message, yields all seven signatures, Section 13; the grid of independent pieces fails, Section 14; copying with one glyph changed poorly predicts new words, Section 21; a messageless piece-based model reaches 8.80 out of 9, Section 24, which does not prove it; the long-range test finds no signal requiring a message, but a per-page cipher could produce the same result, Section 25; the short-block model with per-page tables fails on word order and nearby repetitions, and pages showing the same plant do not share vocabulary, Section 26; in the equal-budget head-to-head test, the messageless model wins narrowly, but both fail: the Voynich has too many pairs for one and too little ordering for the other, Section 27; with rhymes and split words, excess pairs remain in B between dissimilar words, almost all between the same families, and no intrinsic ordering is confirmed, Section 28; Hand 2 pairs predict Hand 3 pairs, and vice versa, which S1 does not produce, but directionality does not reach the threshold, Section 29; neither the water color in Balneological nor the Zodiac ring shows up in the vocabulary at the level measured, Section 30; the three-consecutive-words test cannot be run with so little text, Section 31) | No content-free generator simultaneously reproducing word order, clustering, and the topic effect |
+| H7 | The text carries no message (self-copying or table) | Open (no model, with or without a message, yields all seven signatures, Section 13; the grid of independent pieces fails, Section 14; copying with one glyph changed poorly predicts new words, Section 21; a messageless piece-based model reaches 8.80 out of 9, Section 24, which does not prove it; the long-range test finds no signal requiring a message, but a per-page cipher could produce the same result, Section 25; the short-block model with per-page tables fails on word order and nearby repetitions, and pages showing the same plant do not share vocabulary, Section 26; in the equal-budget head-to-head test, the messageless model wins narrowly, but both fail: the Voynich has too many pairs for one and too little ordering for the other, Section 27; with rhymes and split words, excess pairs remain in B between dissimilar words, almost all between the same families, and no intrinsic ordering is confirmed, Section 28; Hand 2 pairs predict Hand 3 pairs, and vice versa, which S1 does not produce, but directionality does not reach the threshold, Section 29; neither the water color in Balneological nor the Zodiac ring shows up in the vocabulary at the level measured, Section 30; the three-consecutive-words test cannot be run with so little text, Section 31; a neighbor rule without a message explains the families the two hands share, but not their specific pairs, Section 32) | No content-free generator simultaneously reproducing word order, clustering, and the topic effect |
 | H13 | The weights of word pieces change by blocks of folios, not by illustration | Medium in A, low in B (Sections 15 to 17) | Another Hand 1 Herbal section next to Pharmaceutical using the pieces of A–G |
 | H14 | The sequence `e`+`d` (and with it `-edy`) acts as a switch between A and B, in any position of the word | Medium-high (Sections 17 and 18) | A folio with enough text and between 2% and 8% of words containing `ed` |
 | H15 | The line has margin-specific rules: at the start, `ch-`, `sh-`, and `a-` take `d-`, `y-`, `s-`, or `t-`; at the end, the final consonant becomes `-m`. `y-` and `t-` before `ch-`/`sh-` are page-specific; `d-`, `s-`, and `-ly` appear at any break; `-m` marks the margin, occurring at a lower level at any ending | Medium-high for the rule and for `y-`/`t-`, medium for `-m` (Sections 20 to 23; in A, the right margin also attracts words with initial `d-`) | Stripping that glyph not making the first words resemble the internal `ch-`, `sh-`, `a-` words |
@@ -2946,6 +2946,106 @@ The [protocol](protocols/section_31_protocol.md) was sealed before that check. N
 - **A YES would indeed have been striking,** even if it escapes half the time. I did not run it because the gate was set so as not to look at a weak test, and because S1 already produces too many false positives.
 - **The per-page check and part of sizes 2 and 4 are post-seal.** They do not affect the decision.
 
+## 32. Is a neighbor rule without a message enough to explain Section 29?
+
+**Sealed verdict: A CONCRETE GAP REMAINS UNEXPLAINED, and it is firm.** Once S1 is told which word families go together, it reproduces the families that the two hands share. It does not reproduce their specific pairs: none of its 200 texts reaches the Voynich. **This does not prove a message, and H7 remains undecided.**
+
+The [protocol](protocols/section_32_protocol.md) was sealed before comparing the Voynich with any text made by the rule. Nothing was downloaded.
+
+### 1. The rule
+- **S1 stays as it was.** The weight of each word is multiplied by how much its family seeks or avoids the family of the previous word. With strength 0, the program returns exactly the S1 of Section 29.
+- **It is learned on one hand only and applied to both,** once from Balneological (hand 2) and once from Stars (hand 3). Its strength is set inside the teaching hand, leaving out one sheet at a time.
+- **Two definitions of family, with the same number of attempts:** *simple* (first and last sign) and *fine* (first two and last two signs). The fine one is the definition that weakened the pairs in Section 29.
+
+### 2. The result
+
+![Neighbor rule](figures/en_neighbor_rule.png)
+
+| Bits per 1,000 pairs | Families | Specific pairs | Direction |
+|---|---|---|---|
+| **Voynich** | **17.5** | **7.9** | **3.8** |
+| S1, no rule | 0.7 | 0.5 | −0.1 |
+| S1 + simple rule | 20.5 | 0.2 | 0.0 |
+| S1 + fine rule | 6.1 | 2.4 | 0.9 |
+
+| Voynich against each rule | Families | Specific pairs | Direction |
+|---|---|---|---|
+| Simple rule | −0.4 sd, reached by 122/200: **matches** | +4.7 sd, reached by 0/200: **falls short** | +2.4 sd, reached by 2/200: **falls short** |
+| Fine rule | +3.3 sd, reached by 0/200: **falls short** | +2.7 sd, reached by 0/200: **falls short** | +1.9 sd, reached by 4/200: matches |
+
+- **The simple rule settles the families.** A habit of the kind "after a word like this, a word like that" is enough. That part of Section 29 no longer points to anything beyond S1.
+- **It adds nothing to the specific pairs.** `chedy qokeey` recurs in both hands more than the habit of joining those two families explains.
+- **The fine rule does not reach the families,** so by the protocol it cannot explain the text. It recovers less than a third of the pairs.
+- **It does not matter which hand teaches:** with either one, 0 of 100 texts reach the pairs, for both rules.
+
+### 3. Would the test have noticed?
+
+The whole procedure, learning included, was applied to texts whose answer is known, before the seal.
+
+| Text | Expected | Result |
+|---|---|---|
+| S2, with a message | gap | 5/5 |
+| S2 diluted until its pairs match the Voynich's level | gap | 7/8, one void |
+| S1 with the rule itself, no message | explained | 8/10, one void, one false gap |
+
+The false gap came from direction alone. In no text without a message did both rules fall short on specific pairs, which is what happens in the Voynich.
+
+### 4. Attempts to close the gap (post-seal)
+
+| Attempt | Pairs (Voynich 8.0) | Reach the Voynich |
+|---|---|---|
+| Both rules at once | 3.2 | 0/48 |
+| Fine rule, 1.5 times stronger | 6.3 | 18/48 |
+| Fine rule, 2 times stronger | 12.3 | 40/48 |
+
+- **A stronger fine rule does close it, but at a price.** At 1.5 times, it also matches families and direction. To get there it needs about twice the affinity seen inside the hand that taught it: 17.9 against 8.3 in hand 2, and 37.1 against 17.2 in hand 3. All 24 texts overshoot in each hand. A scribe following that rule would have left a stronger trace inside each section than the one we see.
+- **At 1.25 times it is no longer enough:** 2 of 48 texts reach the pairs, and most already overshoot their own hand.
+- **No single sheet carries the gap.** Leaving out each of the 11 sheets in turn, the pairs stay between +2.3 and +5.2 standard deviations above the simple rule, and 0 of 40 texts reach them each time. The weakest case is without sheet T1, in Stars.
+- **The rule does not spoil S1.** The eight figures it already imitated in Section 28 stay the same.
+
+### 5. Note: the 15% false alarms of Section 31
+S1, with no message, triggered in 7 of 47 texts when 5% was expected.
+
+- **Most of it was bad luck.** With 52 new texts, it triggers in 1. Over all 99, that is 8%.
+- **A small real bias remains.** The mean lies about 0.3 standard deviations above zero at all three sizes.
+- **Position in the line may account for part of it.** If the chance baseline also keeps triplets that open or close a line apart, the mean drops by 0.12 to 0.25. That is a consistent direction, not a proven cause.
+- **It is not the memory within the line:** without it, the bias does not go away.
+- **Section 31 does not change.** Its gate failed for lack of power, not because of false alarms.
+
+### What changes in H7
+- **The lead from Section 29 becomes narrower and stronger.** Shared families no longer count: a habit explains them. What remains is a preference for **particular words** next to each other, common to two hands and two sections.
+- **It is compatible with a message, and also without one.** Fixed formulas, a shared model text, or memorized combinations would leave the same trace.
+- **Direction remains unsettled.** It exceeds the simple rule, but did not reach the cutoff in Section 29, and it is the measure that gives false gaps.
+
+### Proposal for a new front (section 33)
+**Plant morphology against text, before trying other language families.** Trying Turkish, Hebrew, or Czech would need a cipher hypothesis for each one, and simple substitution already fails. A drawing is a reference outside the text.
+
+- **Material:** 104 herbal pages in 27 sheets, with a median of 42 usable words. The 694-pixel page images in a public PDF are enough to see flower color, root type, and leaf margin, and the text is almost unreadable in them, which helps to label blind.
+- **Phase 1, with no cross:** fix three features (flower color, root type, toothed or smooth margin), label them twice without looking at the text, and keep only those with agreement (kappa) of at least 0.80 and at least 25% of pages in the smaller class.
+- **Phase 2:** compare vocabulary within each sheet, with a cutoff of 0.05/3.
+- **Power, simulated with random labels:** if a feature splits the pages in half, 99% detection when 8% of the words depend on it, and 27% when only 4% do. If it only shifts word families, it takes 16% of the words to reach 94%.
+- **What a NO would be worth:** it would rule out that the text describes these features with words of their own on that scale. It would not rule out rarer mentions.
+
+### Deviations and limits
+- **The Voynich's values were already known** from Section 29. What was blind is how far the rule would reach.
+- **Only two rules were sealed.** A rule based on something other than the beginning and end of words has not been tested.
+- **S2 controls:** the first five used 14 seeds per rule; the others used 16.
+- **The clean-up of `r182.txt` came after a first seal.** The file carried error messages from interrupted processes. It was sealed again seconds later, before running the test.
+- **Section 29 gives 8.0 and 3.9 for the Voynich's pairs and direction; here 7.9 and 3.8.** The chance baseline is simulated, and it varies by about a tenth.
+- **Hand and section still change together.** The two cannot be separated.
+
+## Conclusion of the study
+
+**The Voynich has not been deciphered here, and this study does not show whether it carries a message.** What it does show, after 32 sections:
+
+1. **It is not a letter-by-letter substitution** of Latin, Italian, Spanish, or Middle English.
+2. **It follows consistent writing rules:** the line works as a unit (more clearly in variety B than in A), its margins have signs of their own, and the width of a space depends on the letter that follows.
+3. **Much of its local pattern can be imitated without a message.** A generator that draws on the Voynich's own words and local habits comes close on the repetitions and, in part, on the rhymes. With a neighbor rule it also reproduces the families that go together.
+4. **One thing resists:** the two hands share specific word pairs that none of the no-message models tested reproduces without breaking something else.
+5. **No drawing tested has left a firm mark on the vocabulary,** at the level that could be measured. The only hint, similar labels on repeated plants, is fragile (Section 26).
+
+The fourth point is the best place to continue. The plant front is the best way to do it from outside the text.
+
 ## Reproducing
 
 The programs are in `analysis/` (`a1` to `a21`, with `textos.py` for the controls) and their outputs in the `r*.txt` files of the same number (`a9` writes `holdout.json`). `a10` takes about 4 minutes. The texts are in `data/`.
@@ -2997,6 +3097,8 @@ Section 29 uses `manos29.py`, sealed, with `controles` and `finas` (`r164.txt`),
 Section 30 uses `inventario30.py` (`r170.txt`), `potencia30.py` (`r169.txt`), and `cruce30.py`, sealed, with `acuerdo` (`r171.txt`) and `cruza` (`r173.txt`). The labels are in `etiquetas30.json`. `extra30.py` runs the headdress test (`r172.txt` and `r174.txt`) and `post30.py` the post-hoc check (`r175.txt`). `tiras30.py` unrolls the wheels for labeling; it reads the images from `Descargas/manuscrito voynich/imagenes/`. The figure is from `figura30.py`.
 
 Section 31 uses `trios31.py`, with `cuenta` (`r176.txt`), `textos 2000` and `mide` (`r177.txt`), and `puerta31.py` (`r178.txt` and `r179.txt`), both sealed. After the seal, `post31.py` (`r180.txt`) and `figura31.py`. It requires the parameters from section 28.
+
+Section 32 uses `regla32.py`, sealed, with `igual` (checks that strength 0 returns S1), `ajusta` (`r181.txt`; it writes `ajuste32.pkl`, which the later steps need), `controles` with `S2`, `sencilla`, and `fina` (`r182.txt`) and with `S2reb` (`r183.txt`), `voynich 70000 50 4` and `voynich 71000 50 4`, and `resumen 70000 71000` (`r185.txt`). After the seal: `post32.py` with `rules`, `sheets`, `figures`, and `cost` (`r186.txt`), `falsas32.py` (`r187.txt`), `potencia33.py` (`r184.txt`), and `figura32.py`. It requires the parameters from section 28.
 
 ## Sources
 
