@@ -22,13 +22,9 @@ SOFTWARE.
 
 ---
 
-Attribution note for third-party data in data/:
-- Transliteration ZL3b-n.txt: voynich.nu (René Zandbergen)
-- Naibbe cipher tables/reference files: Michael Greshko (2025), Cryptologia
-  (https://github.com/greshko/naibbe-cipher)
-- Self-citation reference text: Torsten Timm
-  (https://github.com/TorstenTimm/SelfCitationTextgenerator)
-- Celsus (De medicina): Perseus Digital Library (canonical-latinLit)
-- Control texts (books 218, 1000, 2000, 2383, 33954): Project Gutenberg
-- Manuscript images (not redistributed here): Yale University, Beinecke Rare
-  Book & Manuscript Library, MS 408 (public IIIF repository)
+Third-party material in data/ is not covered by the licenses above. Sources,
+terms and required notices are listed in data/THIRD_PARTY_NOTICES.md.
+
+Manuscript images are not redistributed here (Yale University, Beinecke Rare
+Book & Manuscript Library, MS 408, public IIIF repository). Some figures show
+small crops of them.

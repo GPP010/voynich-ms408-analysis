@@ -3048,9 +3048,11 @@ The fourth point is the best place to continue. The plant front is the best way 
 
 ## Reproducing
 
+A guide to file names and a Spanish–English glossary for the code are in [`analysis/README.md`](analysis/README.md). The figures in this report were drawn with `analysis/english_figures.py`, which runs the figure scripts unchanged and translates their labels.
+
 The programs are in `analysis/` (`a1` to `a21`, with `textos.py` for the controls) and their outputs in the `r*.txt` files of the same number (`a9` writes `holdout.json`). `a10` takes about 4 minutes. The texts are in `data/`.
 
-Section 9 uses `img_lineas.py`, `img_alinea.py`, `img_vecinos.py`, `img_mide.py`, `img_audita.py`, `img_resultado.py` (output `r23.txt`), and `img_posterior.py` (`r24.txt`), in that order; they take less than a minute in total. It reads the images from `Descargas/manuscrito voynich/imagenes/`. `a22_muestra.py` chose the folios.
+Section 9 uses `img_lineas.py`, `img_alinea.py`, `img_vecinos.py`, `img_mide.py`, `img_audita.py`, `img_resultado.py` (output `r23.txt`), and `img_posterior.py` (`r24.txt`), in that order; they take less than a minute in total. It reads the images from `~/Downloads/manuscrito voynich/imagenes/`. `a22_muestra.py` chose the folios.
 
 Section 10 uses `img_base.py` (plates for visual review), `img_parejas.py` (`r25.txt`), `img_mezcla.py` (`r26.txt`), `img_letra.py` (`r27.txt`), and `img_figura.py`, after the previous ones. The image programs save files in `analysis/intermedios/`: that folder must be created beforehand.
 
@@ -3094,7 +3096,7 @@ Section 28 uses `rimas28.py` with `controles` (`r152.txt`) and `voynich` (`r153.
 
 Section 29 uses `manos29.py`, sealed, with `controles` and `finas` (`r164.txt`), `voynich` (`r165.txt`), and `salto` (`r166.txt`). After the seal: `posterior29.py` with `todo` and `control S2` (`r167.txt`), `manos29.py controles` rerun (`r168.txt`), and `figura29.py`. It requires the parameters from section 28.
 
-Section 30 uses `inventario30.py` (`r170.txt`), `potencia30.py` (`r169.txt`), and `cruce30.py`, sealed, with `acuerdo` (`r171.txt`) and `cruza` (`r173.txt`). The labels are in `etiquetas30.json`. `extra30.py` runs the headdress test (`r172.txt` and `r174.txt`) and `post30.py` the post-hoc check (`r175.txt`). `tiras30.py` unrolls the wheels for labeling; it reads the images from `Descargas/manuscrito voynich/imagenes/`. The figure is from `figura30.py`.
+Section 30 uses `inventario30.py` (`r170.txt`), `potencia30.py` (`r169.txt`), and `cruce30.py`, sealed, with `acuerdo` (`r171.txt`) and `cruza` (`r173.txt`). The labels are in `etiquetas30.json`. `extra30.py` runs the headdress test (`r172.txt` and `r174.txt`) and `post30.py` the post-hoc check (`r175.txt`). `tiras30.py` unrolls the wheels for labeling; it reads the images from `~/Downloads/manuscrito voynich/imagenes/`. The figure is from `figura30.py`.
 
 Section 31 uses `trios31.py`, with `cuenta` (`r176.txt`), `textos 2000` and `mide` (`r177.txt`), and `puerta31.py` (`r178.txt` and `r179.txt`), both sealed. After the seal, `post31.py` (`r180.txt`) and `figura31.py`. It requires the parameters from section 28.
 

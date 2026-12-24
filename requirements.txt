@@ -1,0 +1,6 @@
+# Tested with Python 3.9.6 on macOS
+numpy==1.26.4
+matplotlib==3.9.4
+Pillow==11.3.0
+# only for the image-measurement scripts (img_*.py)
+opencv-python==4.11.0.86
