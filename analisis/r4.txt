@@ -1,0 +1,81 @@
+texto cifrado              clave  lengua        bits/letra  dicc(>=4)  muestra
+--- Latin normal: texto claro real 2.74 bits, dicc 0.72
+(pos) cifra simple         simple Latin           2.74     0.72      fines sequanorum ab heluetiis diuidit milia passuum xuiiii murum
+(pos) cifra homofona       homof  Latin           2.74     0.72      fines sequanorum ab heluetiis diuidit milia passuum xuiiii murum
+VoyA                       homof  Latin           3.18     0.10      tusi uisuiis is i s tuii uus sus us
+VoyA al reves              homof  Latin           3.19     0.03      eist oppites ui i u eist uis uit ui
+VoyA verboso12             homof  Latin           3.35     0.18      iiis sa i i i iis iis uis is
+VoyA verboso25             homof  Latin           3.49     0.06      eses ta t s a et st t ue
+(neg) VoyA barajado        homof  Latin           3.26     0.37      iiii iiiiiii ii i i iiii iii iii ii
+VoyB                       simple Latin           4.14     0.05      cgraecute icrre ficut pec grae finut prae aulo pre
+VoyB al reves              simple Latin           3.92     0.01      acomaduem auumi comis mal adue cotis adul prod aul
+VoyB verboso12             homof  Latin           3.14     0.08      nanist inis uis utn a inis ue se us
+VoyB verboso25             homof  Latin           3.26     0.07      etets et et use t et a et ut
+(neg) VoyB barajado        simple Latin           5.51     0.00      rtmceaceo ieaca minoc cse reta nodmi aste tjyo aes
+--- Latin sin vocales: texto claro real 2.81 bits, dicc 0.70
+(pos) cifra simple         simple Latin           2.81     0.70      fns sqnrm b hlts ddt ml pssm x mrm
+(pos) cifra homofona       homof  Latin           2.69     0.07      pss sssss s psss sss ss ssss s sss
+VoyA                       homof  Latin           2.59     0.34      rnst ntntrrm tr t r rnst ntr ntr tr
+(neg) VoyA barajado        homof  Latin           2.76     0.00      ssss sssssss ss s s ssss sss sss ss
+VoyB                       simple Latin           3.95     0.09      gcrtmgnqm lgrrm dlgnq pmg crtm dlbnq prtm tnwx prm
+(neg) VoyB barajado        simple Latin           4.93     0.02      dtqcrncrl srncn qsplc cgr drtn plbqs ngtr tzkl nrg
+--- Italiano normal: texto claro real 2.66 bits, dicc 0.84
+(pos) cifra simple         simple Italiano        2.66     0.84      sanza alcun sospetto per piu fiate li occhi ci
+(pos) cifra homofona       homof  Italiano        2.66     0.84      sanza alcun sospetto per piu fiate li occhi ci
+VoyA                       homof  Italiano        3.29     0.04      ncio conossi on o n ncio con con on
+VoyA al reves              homof  Italiano        3.42     0.03      iaon ammilio mi i m inon mio min di
+VoyA verboso12             homof  Italiano        3.42     0.03      nila ee e i n nsa ion lon on
+VoyA verboso25             homof  Italiano        3.32     0.10      nili el e e e ne io o on
+(neg) VoyA barajado        homof  Italiano        4.00     0.00      iiii iiiiiii ii i i iiii iii ini ii
+VoyB                       simple Italiano        4.04     0.15      mturamela omuua comel fam tura codel fura resi fua
+VoyB al reves              simple Italiano        4.31     0.08      avirancor accre virel rah anco vitel anch umin ach
+VoyB verboso12             homof  Italiano        3.33     0.06      sesene asie sen ses e ilen si si se
+VoyB verboso25             homof  Italiano        3.10     0.06      lelea la le lal e le e la la
+(neg) VoyB barajado        simple Italiano        5.85     0.02      mlctaitao eaiti cerot tva mali rodce ivla luso iav
+--- Italiano sin vocales: texto claro real 2.72 bits, dicc 0.84
+(pos) cifra simple         simple Italiano        2.72     0.84      snz lcn ssptt pr p ft l cch c
+(pos) cifra homofona       homof  Italiano        2.72     0.63      snt lcn ssptt pr p ct l cch c
+VoyA                       homof  Italiano        2.66     0.00      tttt ttttttt tt t t tttt ttt ttt tt
+(neg) VoyA barajado        homof  Italiano        2.68     0.00      tttt ttttttt tt t t tttt ttt ttt tt
+VoyB                       simple Italiano        3.78     0.07      mvstlmnzl rmssl prmnz flm vstl prgnz fstl tnch fsl
+(neg) VoyB barajado        simple Italiano        4.88     0.05      mtgvsrvsl nsrvr gndlv vps mstr dlfgn rpts tbzl rsp
+--- Espanol normal: texto claro real 2.55 bits, dicc 0.94
+(pos) cifra simple         simple Espanol         2.55     0.94      de su muerte con estas cosas de que todos
+(pos) cifra homofona       homof  Espanol         2.55     0.94      de su muerte con estas cosas de que todos
+VoyA                       homof  Espanol         3.39     0.27      llsa lacalle as a s llia las las as
+VoyA al reves              homof  Espanol         3.58     0.12      eaar ellenea se e s erar sea sen se
+VoyA verboso12             homof  Espanol         3.36     0.17      llsa ay e e s lla los los os
+VoyA verboso25             homof  Espanol         3.40     0.12      llya ay a e e la la a os
+(neg) VoyA barajado        homof  Espanol         5.04     0.00      ella lelleel el e l lell lle ell le
+VoyB                       simple Espanol         4.21     0.09      gcidoguso egiio legus vog cido letus vido dura vio
+VoyB al reves              simple Espanol         4.50     0.05      acenalirn aiino cenos naz alir cedos aliz quel aiz
+VoyB verboso12             homof  Espanol         3.15     0.09      lalose alea dos lel a elos le le la
+VoyB verboso25             homof  Espanol         3.10     0.28      lalea la le lal a le a la la
+(neg) VoyB barajado        simple Espanol         6.44     0.01      trcnainao eaini ceson nda tari somce idra rwko iad
+--- Espanol sin vocales: texto claro real 2.70 bits, dicc 0.93
+(pos) cifra simple         simple Espanol         2.70     0.93      d s mrt cn sts css d q tds
+(pos) cifra homofona       homof  Espanol         2.70     0.87      d s mrt cn sts css d d tds
+VoyA                       homof  Espanol         2.98     0.39      rsss sscblls tr t r rsls sbr lbr br
+(neg) VoyA barajado        homof  Espanol         3.57     0.19      dnrs dndrdcn st s t rdrn ntn nnt tn
+VoyB                       simple Espanol         3.80     0.26      tbrmstlgs ntrrs cntlg pst brms cnflg prms mlhj prs
+(neg) VoyB barajado        simple Espanol         4.88     0.09      btvmsrmsl nsrmr vnclm mps bstr clgvn rpts thzl rsp
+--- Ingles medio normal: texto claro real 2.71 bits, dicc 0.90
+(pos) cifra simple         simple Ingles medio    2.71     0.90      worthy man as he accordeth not as by his
+(pos) cifra homofona       homof  Ingles medio    2.71     0.89      worthy man as he accordeth not as by his
+VoyA                       homof  Ingles medio    3.51     0.16      rsse seresse ed e d rsee sed hed es
+VoyA al reves              homof  Ingles medio    3.33     0.11      sste goonest in n i sete int ine in
+VoyA verboso12             homof  Ingles medio    3.63     0.07      etes si s s e eas tne ine ne
+VoyA verboso25             homof  Ingles medio    3.58     0.11      ises si s s e is st t te
+(neg) VoyA barajado        homof  Ingles medio    4.56     0.07      esss sessees et e t eess sse ers se
+VoyB                       simple Ingles medio    3.96     0.09      tlerytamy iteey witam hyt lery wifam hery rand hey
+VoyB al reves              simple Ingles medio    4.13     0.03      sconswern seena conay nsd swer colay swed upow sed
+VoyB verboso12             homof  Ingles medio    3.29     0.26      eseres mend are ase s here an en ad
+VoyB verboso25             homof  Ingles medio    3.38     0.04      isist an as iti s as s an in
+(neg) VoyB barajado        simple Ingles medio    5.89     0.02      lrynaenat saene ysutn nda lare utpys edra rmot ead
+--- Ingles medio sin vocales: texto claro real 2.83 bits, dicc 0.86
+(pos) cifra simple         simple Ingles medio    2.83     0.86      wrthy mn s h ccrdth nt s by hs
+(pos) cifra homofona       homof  Ingles medio    2.82     0.85      wrthy mn s h ccrdth nt s by hs
+VoyA                       homof  Ingles medio    3.04     0.32      rsnt stntnng tr t r rsnt str ntr tn
+(neg) VoyA barajado        homof  Ingles medio    3.54     0.21      tnnn sssntsn ss s s stnn nss sns ts
+VoyB                       simple Ingles medio    3.71     0.14      cmnstchpt rcnnt frchp vtc mnst frghp vnst shly vnt
+(neg) VoyB barajado        simple Ingles medio    4.88     0.06      mtfcnscnl rnscs frvlc cwn mnts vlgfr swtn thpl snw

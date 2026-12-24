@@ -1,0 +1,27 @@
+% de palabras que toca cada habito: {'-m → raya': 13.8, '-us → 9': 6.2, '-s → s larga/redonda': 14.5, '-i → -j': 8.6, 'u- → v-': 7.7, '-que → q3': 3.6, 'ae → e': 5.4, 'con-/com- → 9': 1.4, '-ur/-er → gancho': 4.3, '-t → signo de -t': 15.7, 'i- → y-': 9.7, 'per/pro → p barrada': 1.8, '-is → signo de -is': 5.3}
+
+1 habitos, proporcion 10 % -> 90 %: 13 combinaciones; llegan a 0,115 bits 0; de ellas con exceso <=0,004: 0; mediana 0.002
+   +0.040 -0.0002 -t → signo de -t
+   +0.024 -0.0013 -s → s larga/redonda
+   +0.023 -0.0003 -m → raya
+   +0.012 +0.0002 i- → y-
+
+2 habitos, proporcion 10 % -> 90 %: 78 combinaciones; llegan a 0,115 bits 0; de ellas con exceso <=0,004: 0; mediana 0.020
+   +0.076 -0.0004 -s → s larga/redonda + -t → signo de -t
+   +0.071 +0.0005 -m → raya + -t → signo de -t
+   +0.066 -0.0008 -m → raya + -s → s larga/redonda
+   +0.060 +0.0018 -t → signo de -t + i- → y-
+
+3 habitos, proporcion 10 % -> 90 %: 286 combinaciones; llegan a 0,115 bits 2; de ellas con exceso <=0,004: 2; mediana 0.041
+   +0.128 +0.0001 -m → raya + -s → s larga/redonda + -t → signo de -t
+   +0.117 +0.0002 -s → s larga/redonda + -t → signo de -t + i- → y-
+   +0.115 +0.0007 -m → raya + -t → signo de -t + i- → y-
+   +0.103 -0.0002 -m → raya + -us → 9 + -t → signo de -t
+
+mejores, 12 repeticiones:
+   -m → raya + -s → s larga/redonda + -t → signo de -t | 30-70: (+0.018,-0.0007; max +0.0004) 20-80: (+0.059,+0.0002; max +0.0020) 10-90: (+0.136,-0.0001; max +0.0013) 0-100: (+0.279,+0.0005; max +0.0015)
+   -s → s larga/redonda + -t → signo de -t + i- → y- | 30-70: (+0.014,-0.0007; max +0.0013) 20-80: (+0.048,+0.0007; max +0.0030) 10-90: (+0.113,+0.0001; max +0.0011) 0-100: (+0.220,+0.0048; max +0.0097)
+   -m → raya + -t → signo de -t + i- → y- | 30-70: (+0.014,-0.0006; max +0.0015) 20-80: (+0.048,+0.0010; max +0.0040) 10-90: (+0.110,+0.0002; max +0.0010) 0-100: (+0.216,+0.0064; max +0.0111)
+   -s → s larga/redonda + -t → signo de -t | 30-70: (+0.010,-0.0012; max -0.0001) 20-80: (+0.038,-0.0003; max +0.0008) 10-90: (+0.082,-0.0001; max +0.0023) 0-100: (+0.171,+0.0024; max +0.0051)
+   -m → raya + -t → signo de -t | 30-70: (+0.010,-0.0011; max +0.0005) 20-80: (+0.037,-0.0000; max +0.0015) 10-90: (+0.082,+0.0003; max +0.0032) 0-100: (+0.168,+0.0036; max +0.0058)
+python3 -B latin17.py  64.83s user 0.53s system 820% cpu 7.970 total

@@ -1,0 +1,78 @@
+B 23084 A 11231
+raices con ambos (>=3,>=3): [('C', 99, 492), ('S', 57, 421), ('qok', 49, 275), ('qoke', 15, 307), ('ot', 26, 140), ('Ce', 98, 54), ('Se', 64, 81), ('ok', 21, 109), ('oke', 19, 103), ('qot', 22, 87), ('ote', 18, 89), ('qote', 5, 76), ('ke', 7, 62), ('t', 22, 40), ('k', 9, 47), ('olke', 4, 43), ('lke', 5, 37), ('pC', 3, 36), ('qopC', 5, 31), ('yke', 4, 29), ('dC', 4, 28), ('lk', 3, 27), ('kC', 3, 22), ('te', 10, 14), ('yk', 3, 18), ('lCe', 8, 9), ('T', 3, 12), ('yCe', 6, 7), ('kee', 7, 6), ('dSe', 7, 5), ('okee', 3, 7), ('dCe', 7, 3), ('ykee', 4, 4), ('qokee', 4, 4), ('qo', 3, 5), ('opCe', 4, 3), ('tee', 3, 4), ('olCe', 3, 3), ('qotee', 3, 3)]
+
+1) raices frecuentes con -ol y cuantos -edy se esperarian si la raiz diera igual (x3.29)
+  q     ol= 136 edy=   1 esperado= 446.9
+  C     ol=  99 edy= 492 esperado= 325.3
+  Ce    ol=  98 edy=  54 esperado= 322.0
+  Se    ol=  64 edy=  81 esperado= 210.3
+  S     ol=  57 edy= 421 esperado= 187.3
+  qok   ol=  49 edy= 275 esperado= 161.0
+  s     ol=  45 edy=   0 esperado= 147.9   <- hueco
+  d     ol=  43 edy=   2 esperado= 141.3
+  l     ol=  35 edy=   0 esperado= 115.0   <- hueco
+  ot    ol=  26 edy= 140 esperado=  85.4
+  t     ol=  22 edy=  40 esperado=  72.3
+  qot   ol=  22 edy=  87 esperado=  72.3
+  ok    ol=  21 edy= 109 esperado=  69.0
+  oke   ol=  19 edy= 103 esperado=  62.4
+  ote   ol=  18 edy=  89 esperado=  59.1
+  r     ol=  18 edy=   0 esperado=  59.1   <- hueco
+  p     ol=  16 edy=   0 esperado=  52.6   <- hueco
+  qoke  ol=  15 edy= 307 esperado=  49.3
+  te    ol=  10 edy=  14 esperado=  32.9
+  k     ol=   9 edy=  47 esperado=  29.6
+  or    ol=   9 edy=   0 esperado=  29.6   <- hueco
+  See   ol=   9 edy=   0 esperado=  29.6   <- hueco
+  ol    ol=   9 edy=   0 esperado=  29.6   <- hueco
+  lCe   ol=   8 edy=   9 esperado=  26.3
+  kee   ol=   7 edy=   6 esperado=  23.0
+  ar    ol=   7 edy=   0 esperado=  23.0   <- hueco
+
+2) que signo precede a e / a o en B: total de pares, observado/esperado
+  ^:  23084  +e    49 O/E  0.02 | +o  5191 O/E  1.77
+  e:  14099  +e  3693 O/E  1.97 | +o  1594 O/E  0.89
+  o:  13050  +e   180 O/E  0.10 | +o    30 O/E  0.02
+  a:   9146  +e     1 O/E  0.00 | +o     2 O/E  0.00
+  d:   8313  +e    70 O/E  0.06 | +o   193 O/E  0.18
+  i:   7321  +e     1 O/E  0.00 | +o     3 O/E  0.00
+  k:   6718  +e  2862 O/E  3.21 | +o   235 O/E  0.27
+  C:   6143  +e  3701 O/E  4.54 | +o   619 O/E  0.79
+  q:   4180  +e    49 O/E  0.09 | +o  4092 O/E  7.69
+  t:   3441  +e  1209 O/E  2.65 | +o   257 O/E  0.59
+  l:   3182  +e    19 O/E  0.04 | +o   373 O/E  0.92
+  S:   2817  +e  2004 O/E  5.36 | +o   281 O/E  0.78
+  y:   1036  +e     2 O/E  0.01 | +o    15 O/E  0.11
+  r:    998  +e     4 O/E  0.03 | +o   245 O/E  1.93
+  p:    950  +e     3 O/E  0.02 | +o   159 O/E  1.31
+  s:    673  +e    16 O/E  0.18 | +o   188 O/E  2.19
+  K:    529  +e   136 O/E  1.94 | +o    15 O/E  0.22
+  T:    319  +e    80 O/E  1.89 | +o    12 O/E  0.30
+  f:    234  +e     1 O/E  0.03 | +o    26 O/E  0.87
+  h:    114  +e    20 O/E  1.32 | +o     3 O/E  0.21
+
+3) finales segun el ultimo signo de la raiz (B, fichas)
+       edy  eedy    ey   eey   eol    ol    or    ar    al  aiin   ain     y    dy
+  -C   1197    97   593   223   150   133    65    63    49    14    13   310   481
+  -S    640   112   328   138    85    66    36    27    15     6     5   100    97
+  -k    553   635   182   583    63    96    46   436   358   662   617   453     6
+  -t    320   219    81   179    35    78    44   261   200   248   193   225     2
+  -T     28     0    36     3     1     3     4     4     5     0     1   171    23
+  -K     41     1    71     5     1     6     3     3     8     4     1   311    23
+  -p      0     0     0     0     0    23    12    25    10    25     1    27     2
+  -f      0     0     0     0     0     5     3    15     2     8     2    14     0
+  -P     16     0    11     1     0     3     1     2     1     1     0    14     4
+  -F      1     0     3     1     0     2     1     0     0     0     0     9     5
+  -d      5    10     9    15     0    69    57   455   291   616   258  5491     8
+  -s      1     0     5     0     0    47    30    54    35    99    63    34     8
+  -l      0     2     1     5     0    74   114    34    31    78    29   215   129
+  -r      0     0     0     0     0    62    37    50    66   127    62   118     8
+  -o      8    27     1    20     1     7     8    34    13    37    15    27   539
+  -y      0     0     1     0     0     2     3     3     0     4     0     2    25
+  -e   1167    57  1306   128    56   393   143    91    68     9    13  2637  3986
+
+4) d + banco:  {'dedy': 2, 'deey': 3, 'dey': 0, 'dol': 43, 'dCol': 4, 'dCedy': 28, 'dSedy': 32, 'dCey': 6, 'dSey': 7, 'dCy': 1, 'dCdy': 7, 'lol': 35, 'ledy': 0, 'lCedy': 115, 'lSedy': 40, 'sol': 45, 'sedy': 0, 'rol': 18, 'redy': 0, 'lkedy': 27, 'lkeedy': 37}
+   mismas en A: {'dedy': 0, 'deey': 3, 'dey': 1, 'dol': 62, 'dCol': 17, 'dCy': 24, 'dCey': 10, 'dCor': 23, 'sol': 19, 'sey': 0, 'lol': 2}
+   todas las palabras con "de" en B: [('deedy', 4), ('deey', 3), ('qodeedy', 3), ('dedy', 2), ('qodeey', 2), ('deeedy', 2), ('odeeey', 2), ('Cdedy', 2), ('adeeody', 1), ('deeol', 1), ('keedey', 1), ('Sedey', 1), ('odeeedy', 1), ('opolde', 1), ('todeeey', 1), ('daldeam', 1), ('Sedefam', 1), ('ydees', 1), ('otedeey', 1), ('qeedeey', 1), ('qokededy', 1), ('lkedey', 1), ('odeedaiin', 1), ('odeeeg', 1), ('okeder', 1)] 70
+
+5) pares d-/sin d (>=3,>=3): [('aiin', 367, 306), ('Cedy', 492, 28), ('ol', 423, 43), ('Sedy', 421, 32), ('ar', 265, 184), ('al', 185, 128), ('or', 259, 21), ('y', 164, 113), ('Cey', 247, 6), ('Sey', 201, 7), ('ain', 95, 111), ('l', 136, 14), ('Ceey', 134, 6), ('Cdy', 128, 7), ('Ceol', 98, 7), ('Seey', 98, 6), ('Col', 99, 4), ('air', 51, 45), ('am', 54, 37), ('Seedy', 81, 5), ('Seol', 64, 7), ('Ceedy', 54, 3), ('aiiin', 40, 8), ('Sdy', 40, 3), ('aly', 17, 16), ('ody', 28, 4), ('Sor', 26, 3), ('aiir', 20, 7), ('olor', 24, 3), ('ary', 14, 11), ('aldy', 6, 10), ('alol', 7, 5), ('alCedy', 4, 5), ('aram', 5, 4), ('alor', 6, 3), ('alam', 6, 3), ('aim', 3, 5), ('eedy', 4, 4), ('als', 4, 3), ('yky', 3, 3), ('airody', 3, 3)]

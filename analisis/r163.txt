@@ -1,0 +1,50 @@
+== SIN PARECIDO, menos el propio texto barajado (principal): SOLO PAREJAS
+  orden propio       A: Voynich +0.02 (±0.32; mitades +0.05 y -0.01) | S1 -0.07 (-0.35 a +0.24), z +0.53 | S2 +0.59 (+0.30 a +0.94) | S2 desordenado -0.08 | latin en claro +3.01 | camino de S1 a S2: 14 %
+  orden propio       B: Voynich +0.17 (±0.12; mitades +0.21 y +0.14) | S1 -0.00 (-0.31 a +0.28), z +1.23 | S2 +0.54 (+0.36 a +0.90) | S2 desordenado -0.09 | latin en claro +2.93 | camino de S1 a S2: 32 %
+  orden propio       A y B juntas: z +1.24 frente a S1 (quitando una hoja: +1.03 (G1) a +2.45; sobre 1.96 en 3 de 43) | -3.93 frente a S2
+  parejas repetidas  A: Voynich +0.18 (±0.35; mitades +0.24 y +0.11) | S1 -0.04 (-0.31 a +0.29), z +1.35 | S2 +0.75 (+0.44 a +1.07) | S2 desordenado +0.06 | latin en claro +2.77 | camino de S1 a S2: 27 %
+  parejas repetidas  B: Voynich +0.34 (±0.13; mitades +0.15 y +0.53) | S1 -0.03 (-0.23 a +0.13), z +3.64 | S2 +0.64 (+0.45 a +0.87) | S2 desordenado +0.04 | latin en claro +2.73 | camino de S1 a S2: 55 %
+  parejas repetidas  A y B juntas: z +3.53 frente a S1 (quitando una hoja: +3.17 (C4) a +4.59; sobre 1.96 en 43 de 43) | -3.95 frente a S2
+== SIN PARECIDO ESTRICTA, menos el propio texto barajado: SOLO PAREJAS
+  orden propio       A: Voynich +0.00 (±0.38; mitades +0.01 y -0.00) | S1 -0.04 (-0.35 a +0.36), z +0.22 | S2 +0.56 (+0.20 a +0.94) | S2 desordenado -0.06 | latin en claro +2.96 | camino de S1 a S2: 7 %
+  orden propio       B: Voynich +0.13 (±0.14; mitades +0.13 y +0.13) | S1 +0.01 (-0.34 a +0.30), z +0.72 | S2 +0.54 (+0.34 a +0.91) | S2 desordenado -0.09 | latin en claro +2.88 | camino de S1 a S2: 22 %
+  orden propio       A y B juntas: z +0.66 frente a S1 (quitando una hoja: +0.19 (B3) a +1.79; sobre 1.96 en 0 de 43) | -3.82 frente a S2
+  parejas repetidas  A: Voynich +0.32 (±0.38; mitades +0.35 y +0.29) | S1 -0.01 (-0.31 a +0.30), z +2.00 | S2 +0.73 (+0.36 a +1.05) | S2 desordenado +0.06 | latin en claro +2.71 | camino de S1 a S2: 44 %
+  parejas repetidas  B: Voynich +0.31 (±0.17; mitades +0.09 y +0.54) | S1 -0.00 (-0.17 a +0.17), z +2.97 | S2 +0.61 (+0.40 a +0.82) | S2 desordenado +0.03 | latin en claro +2.71 | camino de S1 a S2: 52 %
+  parejas repetidas  A y B juntas: z +3.51 frente a S1 (quitando una hoja: +3.06 (M3) a +4.77; sobre 1.96 en 43 de 43) | -3.10 frente a S2
+== SIN PARECIDO, sin restar el barajado: SEÑAL
+  orden propio       A: Voynich -0.25 (±0.19; mitades -0.11 y -0.38) | S1 -0.48 (-0.73 a -0.25), z +1.62 | S2 +0.11 (-0.18 a +0.43) | S2 desordenado -0.57 | latin en claro +2.53 | camino de S1 a S2: 40 %
+  orden propio       B: Voynich -0.05 (±0.11; mitades -0.02 y -0.07) | S1 -0.31 (-0.52 a -0.05), z +2.09 | S2 +0.24 (+0.07 a +0.58) | S2 desordenado -0.43 | latin en claro +2.64 | camino de S1 a S2: 48 %
+  orden propio       A y B juntas: z +2.62 frente a S1 (quitando una hoja: +2.07 (B2) a +3.16; sobre 1.96 en 43 de 43) | -2.91 frente a S2
+  parejas repetidas  A: Voynich -0.16 (±0.22; mitades -0.08 y -0.23) | S1 -0.48 (-0.75 a -0.26), z +2.16 | S2 +0.11 (-0.14 a +0.41) | S2 desordenado -0.57 | latin en claro +2.19 | camino de S1 a S2: 55 %
+  parejas repetidas  B: Voynich +0.15 (±0.10; mitades -0.05 y +0.34) | S1 -0.32 (-0.48 a -0.15), z +4.97 | S2 +0.31 (+0.15 a +0.55) | S2 desordenado -0.31 | latin en claro +2.47 | camino de S1 a S2: 74 %
+  parejas repetidas  A y B juntas: z +5.04 frente a S1 (quitando una hoja: +4.48 (B2) a +5.57; sobre 1.96 en 43 de 43) | -2.21 frente a S2
+== SIN PARECIDO, sin la primera ni la ultima palabra del renglon: SEÑAL
+  orden propio       A: Voynich -0.42 (±0.36; mitades -0.30 y -0.53) | S1 -0.79 (-1.20 a -0.40), z +1.61 | S2 -0.06 (-0.55 a +0.55) | S2 desordenado -0.93 | latin en claro +2.17 | camino de S1 a S2: 52 %
+  orden propio       B: Voynich -0.08 (±0.10; mitades +0.03 y -0.18) | S1 -0.36 (-0.60 a +0.02), z +1.66 | S2 +0.17 (-0.08 a +0.52) | S2 desordenado -0.54 | latin en claro +2.56 | camino de S1 a S2: 54 %
+  orden propio       A y B juntas: z +2.31 frente a S1 (quitando una hoja: +1.75 (B2) a +3.00; sobre 1.96 en 41 de 43) | -2.07 frente a S2
+  parejas repetidas  A: Voynich -0.42 (±0.32; mitades -0.39 y -0.46) | S1 -0.86 (-1.28 a -0.54), z +2.02 | S2 -0.43 (-0.83 a +0.03) | S2 desordenado -1.13 | latin en claro +1.77 | camino de S1 a S2: 101 %
+  parejas repetidas  B: Voynich +0.19 (±0.11; mitades +0.12 y +0.27) | S1 -0.39 (-0.56 a -0.17), z +5.76 | S2 +0.16 (-0.04 a +0.37) | S2 desordenado -0.43 | latin en claro +2.40 | camino de S1 a S2: 107 %
+  parejas repetidas  A y B juntas: z +5.50 frente a S1 (quitando una hoja: +4.97 (T6) a +6.08; sobre 1.96 en 43 de 43) | +0.25 frente a S2
+== SIN PARECIDO, descontando el enlace de dos signos con dos: SEÑAL
+  orden propio       A: Voynich -0.28 (±0.19; mitades -0.15 y -0.42) | S1 -0.53 (-0.77 a -0.29), z +1.69 | S2 +0.03 (-0.25 a +0.35) | S2 desordenado -0.67 | latin en claro +2.15 | camino de S1 a S2: 44 %
+  orden propio       B: Voynich -0.08 (±0.11; mitades -0.04 y -0.12) | S1 -0.29 (-0.51 a -0.04), z +1.70 | S2 +0.22 (+0.05 a +0.55) | S2 desordenado -0.50 | latin en claro +2.15 | camino de S1 a S2: 41 %
+  orden propio       A y B juntas: z +2.40 frente a S1 (quitando una hoja: +1.78 (B2) a +2.88; sobre 1.96 en 42 de 43) | -2.84 frente a S2
+  parejas repetidas  A: Voynich -0.20 (±0.23; mitades -0.15 y -0.25) | S1 -0.55 (-0.80 a -0.35), z +2.35 | S2 -0.00 (-0.23 a +0.29) | S2 desordenado -0.69 | latin en claro +1.74 | camino de S1 a S2: 64 %
+  parejas repetidas  B: Voynich +0.11 (±0.09; mitades -0.05 y +0.27) | S1 -0.32 (-0.48 a -0.16), z +4.64 | S2 +0.26 (+0.11 a +0.47) | S2 desordenado -0.40 | latin en claro +1.96 | camino de S1 a S2: 74 %
+  parejas repetidas  A y B juntas: z +4.95 frente a S1 (quitando una hoja: +4.35 (B2) a +5.60; sobre 1.96 en 43 de 43) | -1.91 frente a S2
+== SIN PARECIDO, con lo esperado igualado palabra a palabra: SEÑAL
+  orden propio       A: Voynich -0.41 (±0.19; mitades -0.25 y -0.56) | S1 -0.61 (-0.86 a -0.36), z +1.38 | S2 -0.05 (-0.33 a +0.27) | S2 desordenado -0.72 | latin en claro +2.38 | camino de S1 a S2: 36 %
+  orden propio       B: Voynich -0.13 (±0.11; mitades -0.12 y -0.14) | S1 -0.44 (-0.65 a -0.17), z +2.43 | S2 +0.10 (-0.09 a +0.44) | S2 desordenado -0.55 | latin en claro +2.53 | camino de S1 a S2: 57 %
+  orden propio       A y B juntas: z +2.69 frente a S1 (quitando una hoja: +1.98 (B2) a +3.01; sobre 1.96 en 43 de 43) | -2.58 frente a S2
+  parejas repetidas  A: Voynich -0.29 (±0.22; mitades -0.26 y -0.31) | S1 -0.64 (-0.92 a -0.42), z +2.56 | S2 -0.11 (-0.34 a +0.13) | S2 desordenado -0.79 | latin en claro +1.81 | camino de S1 a S2: 67 %
+  parejas repetidas  B: Voynich +0.12 (±0.09; mitades +0.05 y +0.20) | S1 -0.41 (-0.57 a -0.26), z +6.00 | S2 +0.18 (+0.00 a +0.40) | S2 desordenado -0.49 | latin en claro +2.10 | camino de S1 a S2: 91 %
+  parejas repetidas  A y B juntas: z +6.05 frente a S1 (quitando una hoja: +5.20 (B2) a +6.30; sobre 1.96 en 43 de 43) | -1.15 frente a S2
+== CON PARECIDO, menos el propio texto barajado (informa): SOLO PAREJAS
+  orden propio       A: Voynich +0.16 (±0.49; mitades +0.16 y +0.16) | S1 -0.07 (-0.59 a +0.51), z +0.82 | S2 +0.61 (+0.07 a +1.24) | S2 desordenado -0.14 | latin en claro +4.24 | camino de S1 a S2: 34 %
+  orden propio       B: Voynich -0.01 (±0.24; mitades -0.23 y +0.21) | S1 -0.04 (-0.33 a +0.27), z +0.16 | S2 +0.46 (+0.03 a +0.94) | S2 desordenado -0.04 | latin en claro +4.74 | camino de S1 a S2: 5 %
+  orden propio       A y B juntas: z +0.69 frente a S1 (quitando una hoja: +0.17 (E2) a +1.55; sobre 1.96 en 0 de 43) | -2.31 frente a S2
+  parejas repetidas  A: Voynich +0.73 (±0.57; mitades +0.37 y +1.10) | S1 +0.13 (-0.34 a +0.47), z +2.60 | S2 +0.68 (+0.25 a +1.26) | S2 desordenado +0.00 | latin en claro +2.59 | camino de S1 a S2: 109 %
+  parejas repetidas  B: Voynich +0.46 (±0.22; mitades +0.50 y +0.42) | S1 +0.14 (-0.29 a +0.48), z +1.48 | S2 +0.73 (+0.29 a +1.17) | S2 desordenado -0.02 | latin en claro +2.54 | camino de S1 a S2: 54 %
+  parejas repetidas  A y B juntas: z +2.88 frente a S1 (quitando una hoja: +2.60 (F2) a +4.18; sobre 1.96 en 43 de 43) | -0.66 frente a S2
+VEREDICTO: SOLO PAREJAS 

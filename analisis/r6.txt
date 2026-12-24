@@ -1,0 +1,9 @@
+informacion por el ORDEN (real - barajado dentro de linea)
+Voy A         n=6347 palabra->palabra +0.0946 bits (z=6.3) | letra final->inicial +0.1402 bits (z=38.2)
+Voy B         n=14175 palabra->palabra +0.1536 bits (z=12.9) | letra final->inicial +0.2403 bits (z=122.1)
+Latin         n=14000 palabra->palabra +0.1850 bits (z=13.6) | letra final->inicial +0.0341 bits (z=22.5)
+Italiano      n=14000 palabra->palabra +0.3137 bits (z=23.0) | letra final->inicial +0.1370 bits (z=76.2)
+Espanol       n=14000 palabra->palabra +0.2993 bits (z=24.1) | letra final->inicial +0.0544 bits (z=32.9)
+Ingles medio  n=14000 palabra->palabra +0.2615 bits (z=19.4) | letra final->inicial +0.0555 bits (z=26.3)
+Voy B final->inicial, observado/esperado: altos [('r->a', 3.68, 391), ('l->k', 3.07, 190), ('y->q', 1.69, 1891), ('n->C', 1.65, 633), ('n->y', 1.61, 110), ('l->t', 1.6, 52)] bajos [('s->q', 0.23, 12), ('n->t', 0.19, 7), ('n->l', 0.18, 23), ('y->a', 0.13, 47), ('n->r', 0.09, 3), ('n->k', 0.06, 4)]
+Sukhotin (vocales): VoyA ['o', 'a', 'y', 'n', 'e', 'c'] VoyB ['e', 'o', 'a', 'y', 'n', 'f'] {'Latin': ['e', 'i', 'u', 'a', 'o'], 'Italiano': ['e', 'o', 'a', 'i', 'u', 'h'], 'Espanol': ['e', 'a', 'o', 'i', 'u'], 'Ingles medio': ['e', 'a', 'o', 'i', 'u', 't', 'y']}

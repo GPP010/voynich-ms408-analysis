@@ -1,0 +1,40 @@
+== C1. ¿Se concentran al cierre? razon de probabilidades cierre/interior
+ -m: conjunta 14.9 (12.32 a 18.50) | Bot2 20.9/1.6 % x16.4 (10.50 a 27.16) | Baln 7.7/0.0 % x294.2 (142.30 a 949.10) | N1 29.4/1.1 % x37.0 (23.38 a 110.82) | Q2 19.7/0.0 % x207.8 (98.45 a 330.45) | Rec 23.7/0.6 % x49.9 (37.34 a 67.70) | f58 27.8/3.7 % x9.9 (7.48 a 16.22) | O-S 13.0/1.4 % x10.6 (6.46 a 18.40) | A-G 9.3/1.8 % x5.7 (4.32 a 8.40)
+ -ly: conjunta 5.7 (4.97 a 6.64) | Bot2 2.4/2.2 % x1.2 (0.60 a 1.90) | Baln 12.9/1.1 % x13.5 (10.54 a 17.83) | N1 2.8/0.3 % x9.2 (1.98 a 29.02) | Q2 8.2/1.0 % x8.8 (3.13 a 18.47) | Rec 5.0/0.4 % x14.0 (9.30 a 20.35) | f58 12.7/10.5 % x1.3 (1.07 a 1.57) | O-S 5.8/1.8 % x3.5 (2.03 a 5.29) | A-G 3.2/1.4 % x2.4 (1.62 a 3.33)
+== C3. Ultimo renglon del parrafo frente a los demas
+ -m: razon conjunta 0.50 (0.38 a 0.68) | Bot2 7.7/23.3 % | Baln 1.2/8.5 % | N1 21.4/30.9 % | Q2 0.0/25.0 % | Rec 9.5/28.6 % | f58 0.0/30.6 % | O-S 11.8/13.2 % | A-G 11.5/9.0 %
+ -ly: razon conjunta 0.96 (0.73 a 1.30) | Bot2 0.0/2.9 % | Baln 6.0/13.8 % | N1 3.6/2.7 % | Q2 7.7/8.3 % | Rec 4.2/5.3 % | f58 14.3/12.5 % | O-S 9.8/5.1 % | A-G 3.6/3.1 %
+== C2. ¿Mismas raices?
+ raiz entera (vocal incluida): afinidad/techo 0.70 p=0.001 -> distintas | Bot2 1.50 p=0.973 (n=52,6) | Baln 0.40 p=0.001 (n=59,99) | N1 0.88 p=0.353 (n=52,5) | Q2 0.00 p=0.086 (n=12,5) | Rec 1.01 p=0.543 (n=242,51) | f58 0.87 p=0.380 (n=22,10) | O-S 0.95 p=0.412 (n=45,20) | A-G 0.74 p=0.008 (n=100,34)
+ solo lo que precede a la vocal: afinidad/techo 0.91 p=0.006 -> sin decidir | Bot2 1.36 p=0.901 (n=52,6) | Baln 0.70 p=0.001 (n=59,99) | N1 0.90 p=0.332 (n=52,5) | Q2 1.17 p=1.000 (n=12,5) | Rec 1.04 p=0.746 (n=242,51) | f58 0.91 p=0.418 (n=22,10) | O-S 1.10 p=0.705 (n=45,20) | A-G 1.04 p=0.702 (n=100,34)
+ solo la vocal: afinidad/techo 0.88 p=0.001 -> sin decidir | Bot2 1.02 p=0.765 (n=52,6) | Baln 0.81 p=0.001 (n=59,99) | N1 0.91 p=0.029 (n=52,5) | Q2 0.72 p=0.021 (n=12,5) | Rec 0.95 p=0.003 (n=242,51) | f58 0.99 p=0.595 (n=22,10) | O-S 0.95 p=0.046 (n=45,20) | A-G 0.84 p=0.001 (n=100,34)
+ vocal delante:  Bot2 -m a47 o2 otra3; -ly a4 o1 otra1 | Baln -m a47 o11 otra1; -ly a21 o61 otra17 | N1 -m a44 o6 otra2; -ly a2 o3 otra0 | Q2 -m a12 o0 otra0; -ly a2 o1 otra2 | Rec -m a202 o19 otra21; -ly a27 o11 otra13 | f58 -m a17 o2 otra3; -ly a9 o1 otra0 | O-S -m a30 o11 otra4; -ly a10 o10 otra0 | A-G -m a60 o36 otra4; -ly a3 o28 otra3
+VEREDICTO C1 {'m': True, 'ly': True} C2 distintas C3 {'m': True, 'ly': False} -> SIN DECIDIR
+
+== Regla de reescritura: a igual prefijo (hasta la ultima a/o), cambio al cierre en puntos por renglon
+                 l      r     in      s   nada     dy      y   otro      m     ly
+ Bot2         -4.1  -13.1   -4.9    0.2   -1.0    0.3   -0.1    6.4   17.0   -0.6
+ Baln         -4.1   -5.1   -9.3   -0.3   -0.0    0.0   -0.0    2.2    7.5    9.2
+ N1          -12.1  -16.0   -7.0   -0.4    0.1    1.7    0.6    4.5   26.2    2.3
+ Q2           -3.2  -12.1  -12.7   -0.4    1.4   -0.1   -0.0    3.8   19.7    3.7
+ Rec          -3.8   -8.5  -15.4    0.3   -1.4    0.8   -0.0    4.4   20.3    3.3
+ f58          -9.6   -9.4  -10.8    0.2   -0.8    0.5   -0.0    7.1   20.8    1.9
+ O-S          -9.6   -4.3   -8.7   -0.6   -2.0    0.8   -0.3   10.4    9.8    4.5
+ A-G          -6.4   -6.0   -4.9    0.6   -2.1    2.4    0.1    8.1    6.7    1.6
+ todo         -5.7   -7.4   -9.3    0.1   -1.2    1.1    0.0    5.7   12.9    3.8
+ parte de lo ganado por -m y -ly que pierde cada cola (IC 90 %)
+ Bot2   n=58 -r 0.80 (0.60 a 1.05) -in 0.30 (0.09 a 0.50) -l 0.25 (0.10 a 0.37)
+ Baln   n=158 -in 0.56 (0.43 a 0.72) -r 0.31 (0.20 a 0.41) -l 0.25 (0.13 a 0.37)
+ N1     n=57 -r 0.56 (0.42 a 0.71) -l 0.42 (0.28 a 0.57) -in 0.24 (0.11 a 0.38)
+ Q2     n=17 -in 0.54 (0.16 a 1.08) -r 0.52 (0.29 a 0.86) -l 0.14 (-0.22 a 0.47)
+ Rec    n=293 -in 0.65 (0.57 a 0.74) -r 0.36 (0.30 a 0.44) -l 0.16 (0.09 a 0.23)
+ f58    n=32 -in 0.48 (0.48 a 0.57) -l 0.42 (0.32 a 0.42) -r 0.42 (0.38 a 0.52)
+ O-S    n=65 -l 0.67 (0.38 a 1.09) -in 0.61 (0.29 a 1.02) -r 0.30 (0.10 a 0.48)
+ A-G    n=134 -l 0.78 (0.56 a 1.05) -r 0.72 (0.53 a 0.99) -in 0.60 (0.39 a 0.83)
+ todo   n=999 -in 0.56 (0.50 a 0.62) -r 0.44 (0.40 a 0.50) -l 0.34 (0.28 a 0.40)
+VEREDICTO reescritura: NO HAY UNA TERMINACION FIJA | primera en cada zona con n>=40: ['r', 'in', 'r', 'in', 'l', 'l']
+
+== En mitad del renglon
+ -m: penultima 1.80% (n=3787) antepenultima 1.14% (n=3684) resto 0.74% (n=17807) | antes de un dibujo 2.6% (n=692) | antes de espacio dudoso 0.5% (n=2006), firme 0.9%
+ -ly: penultima 1.72% (n=3787) antepenultima 1.55% (n=3684) resto 1.07% (n=17807) | antes de un dibujo 5.6% (n=692) | antes de espacio dudoso 0.4% (n=2006), firme 1.2%
+python3 -B corre19a.py  33.33s user 0.31s system 656% cpu 5.121 total

@@ -1,0 +1,34 @@
+== robustez: totales por semilla no guardados por medida; puntos por huella segun la tolerancia minima (0,10 / 0,15 / 0,20), protocolo y sin submedidas no informativas
+A1 lat  CFFPFCP 2.75 | CFFPFCP 3.12 | CFFCFCP 3.38 | CFFPFCF 2.25 | CFFPFCF 2.62 | CFFCFCF 2.88 | total por semilla 2.62-3.38
+A1 lat* PFFCFCP 3.25 | CFFCFCP 3.75 | CFFCFCP 3.75 | PFFCFCF 2.75 | CFFCFCF 3.25 | CFFCFCF 3.25 | total por semilla 3.12-3.88
+A1 ita  PFFCFCP 2.88 | CFFCFCP 3.12 | CFFCFCP 3.38 | PFFCFCF 2.38 | CFFCFCF 2.62 | CFFCFCF 2.88 | total por semilla 2.62-3.12
+A1 ita* PFFCFCP 3.25 | CFFCFCP 3.62 | CFFCFCP 3.75 | PFFCFCF 2.75 | CFFCFCF 3.12 | CFFCFCF 3.25 | total por semilla 3.38-3.75
+B lat  FPFFFPP 1.88 | PPFFFPP 2.12 | PPFFFPP 2.12 | FPFFFPF 1.38 | PPFFFPF 1.62 | PPFFFPF 1.62 | total por semilla 1.75-2.00
+B lat* FPFFCPP 2.75 | FPFFCPP 2.75 | FPFFCPP 2.75 | FPFFCPF 2.25 | FPFFCPF 2.25 | FPFFCPF 2.25 | total por semilla 2.62-2.88
+B ita  PPFFFPC 2.62 | PPFFFPC 2.62 | PPFFFPC 2.62 | PPFFFPC 2.62 | PPFFFPC 2.62 | PPFFFPC 2.62 | total por semilla 2.62-3.12
+B ita* FPFFCPC 3.38 | FPFFCPC 3.38 | FPFFCPC 3.38 | FPFFCPC 3.38 | FPFFCPC 3.38 | FPFFCPC 3.38 | total por semilla 3.25-3.38
+C lat  FFFFFFC 1.54 | FFFFFPC 1.79 | FFFFFPC 1.79 | FFFFFFC 1.54 | FFFFFPC 1.79 | FFFFFPC 1.79 | total por semilla 1.04-1.96
+C lat* FFFFCPC 2.88 | FFFFCPC 2.88 | FFFFCPC 2.88 | FFFFCPC 2.88 | FFFFCPC 2.88 | FFFFCPC 2.88 | total por semilla 2.25-3.38
+C ita  FFFFFFC 1.88 | FFFFFPC 2.12 | FFFFFPC 2.12 | FFFFFFC 1.88 | FFFFFPC 2.12 | FFFFFPC 2.12 | total por semilla 1.75-2.38
+C ita* FFFFCCC 3.38 | FFFFCCC 3.38 | FFFFCCC 3.38 | FFFFCCC 3.38 | FFFFCCC 3.38 | FFFFCCC 3.38 | total por semilla 3.25-3.50
+D1 -  PFFFCCP 3.12 | CFFFCCP 3.25 | CFFPCCP 3.62 | PFFFCCF 2.62 | CFFFCCF 2.75 | CFFPCCF 3.12 | total por semilla 3.25-3.25
+D1 -* PFFFCCP 3.38 | CFFFCCP 3.50 | CFFPCCP 3.75 | PFFFCCF 2.88 | CFFFCCF 3.00 | CFFPCCF 3.25 | total por semilla 3.50-3.75
+D2 -  PFFFFCC 2.62 | PFFFFCC 2.62 | PFFFFCC 2.62 | PFFFFCC 2.62 | PFFFFCC 2.62 | PFFFFCC 2.62 | total por semilla 2.38-2.62
+D2 -* PFFFCCC 3.62 | PFFFCCC 3.62 | PFFFCCC 3.62 | PFFFCCC 3.62 | PFFFCCC 3.62 | PFFFCCC 3.62 | total por semilla 3.38-3.62
+D3 -  PPFCFCP 3.00 | PPFCFCP 3.25 | CPFCFCP 3.62 | PPFCFCF 2.50 | PPFCFCF 2.75 | CPFCFCF 3.12 | total por semilla 2.88-3.88
+D3 -* PPFPCCP 4.00 | PPFPCCP 4.12 | CPFCCCP 4.62 | PPFPCCF 3.50 | PPFPCCF 3.62 | CPFCCCF 4.12 | total por semilla 3.75-4.62
+
+== % de palabras (5-8 signos) que no reaparecen en el texto, tamano 31561
+Voynich, texto corrido 23% (n 15169) | seccion P 26%
+A1 Naibbe (latin): 9% (n 17906); probabilidad de ver 26 o mas de 29 = 2.6e-24
+D2 autocita: 2% (n 23828); probabilidad de ver 26 o mas de 29 = 2.8e-43
+D3 rejilla: 7% (n 14122); probabilidad de ver 26 o mas de 29 = 5.3e-28
+Markov-2: 20% (n 14128); probabilidad de ver 26 o mas de 29 = 2.4e-15
+D1 Timm (10832 palabras): 21% (n 4456); probabilidad de ver 26 o mas de 29 = 5.5e-15
+B silabas (3+ letras, no comparables por longitud)
+latin claro palabras de 5-8 letras que no reaparecen: 20%
+italiano claro palabras de 5-8 letras que no reaparecen: 25%
+
+== rotulos de Farmaceutica de 5-8 signos: % que no aparece en el texto corrido (parrafos H,P,B,S)
+recipientes n 30 ausentes 27 90%
+fragmentos de planta n 128 ausentes 79 62%

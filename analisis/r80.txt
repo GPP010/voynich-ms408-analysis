@@ -1,0 +1,15 @@
+total de 9 con tolerancia 0,10 | 0,15 | 0,20 | dudosos unidos || por semilla (min-max) || huellas 3+5+7 y pruebas 8+9
+Naibbe enc., latin                 4.10 | 4.22 | 4.22 | 4.22 || 3.98-5.00 || 0.85
+Naibbe enc., recetario             4.47 | 4.84 | 4.84 | 4.22 || 4.14-4.94 || 1.59
+Naibbe + cierre, latin             4.64 | 4.89 | 4.89 | 4.77 || 4.58-5.38 || 1.64
+Naibbe + cierre, recetario         4.42 | 4.79 | 4.79 | 4.79 || 4.60-5.24 || 1.67
+Naibbe + cierre + e+d, latin       5.17 | 5.29 | 5.42 | 5.00 || 4.95-5.74 || 1.79
+Naibbe + cierre + e+d, recetario   4.78 | 5.15 | 5.15 | 5.03 || 4.75-5.15 || 1.65
+Piezas, todos los pares            7.24 | 7.49 | 7.49 | 7.37 || 7.02-7.52 || 3.87
+Piezas, 16 terminaciones           5.88 | 6.13 | 6.38 | 5.88 || 5.93-6.16 || 2.38
+Piezas sin pesos                   4.46 | 4.83 | 5.08 | 4.71 || 4.33-4.98 || 1.83
+Voynich barajado por bloque        5.62 | 5.62 | 5.62 | 5.50 || 5.60-5.88 || 2.12
+Barajado + union + cierre          7.14 | 7.14 | 7.27 | 7.14 || 6.77-7.29 || 3.14
+pesos por bloque en Piezas-pares {'E': 138, 'L': 116, 'H2': 95, 'B2': 121, 'S3': 149} total 619 | contextos de la base comun: 334 | palabras de ajuste 16007 | Naibbe + cierre + e+d: 15 (tres tasas por bloque) | Piezas-16: 80 + 10 | barajado: todas las palabras
+Voynich de prueba: % de palabras ya vistas en el ajuste 81
+Piezas-pares, huella 3 por submedida: {('A', 'uni'): None, ('A', 'ini'): 0.0, ('B', 'uni'): 0.5, ('B', 'ini'): 0.0}  Naibbe: {('A', 'uni'): None, ('A', 'ini'): 1.0, ('B', 'uni'): 1.0, ('B', 'ini'): 0.0}

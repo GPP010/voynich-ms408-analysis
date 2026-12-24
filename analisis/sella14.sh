@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.." && { date -u +%Y-%m-%dT%H:%M:%SZ; shasum -a 256 protocolo_seccion14.md analisis/piezas14.py analisis/rotulos14.py analisis/duelo14.py analisis/modelos13.py analisis/huella.py; } > protocolo_seccion14.sha256.txt

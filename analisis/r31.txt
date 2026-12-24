@@ -1,0 +1,51 @@
+== 1. permutacion de etiquetas dentro de folio (3000 o 5000), dos colas, y peor caso al quitar un folio (IC99 superior)
+C1 y|k - y|o       todos    -0.63 p=0.0003 | peor IC99 superior -0.450 sin f76r; con todos -0.497
+C1 y|k - y|o       seguros  -0.55 p=0.0003 | peor IC99 superior -0.370 sin f76r; con todos -0.406
+C2 y|l - y|o       todos    -0.32 p=0.0003 | peor IC99 superior -0.184 sin f76r; con todos -0.220
+C2 y|l - y|o       seguros  -0.30 p=0.0003 | peor IC99 superior -0.151 sin f111r; con todos -0.195
+C3 y|a - y|o       todos    -0.23 p=0.0067 | peor IC99 superior -0.013 sin f58r; con todos -0.054
+C3 y|a - y|o       seguros  -0.24 p=0.0013 | peor IC99 superior -0.013 sin f58r; con todos -0.054
+C4 n|a - n|o       todos    -0.21 p=0.0148 | peor IC99 superior +0.115 sin f108r; con todos +0.002
+C4 n|a - n|o       seguros  -0.21 p=0.0118 | peor IC99 superior +0.088 sin f108r; con todos -0.014
+C5 o|l - y,r,l|l   todos    -0.53 p=0.0002 | peor IC99 superior -0.312 sin f104r; con todos -0.369
+C5 o|l - y,r,l|l   seguros  -0.41 p=0.0010 | peor IC99 superior -0.001 sin f108r; con todos -0.156
+
+== 2. ajuste por posicion en el renglon (cuadratica), letra izquierda, letra derecha, longitud de la palabra siguiente y RENGLON
+  x|k - x|o: -0.43 [-0.50,-0.36]
+  x|l - x|o: -0.19 [-0.24,-0.14]
+  x|a - x|o: -0.26 [-0.34,-0.20]
+  x|q - x|o: -0.29 [-0.33,-0.25]
+  x|C - x|o: -0.11 [-0.16,-0.08]
+  x|S - x|o: -0.15 [-0.20,-0.11]
+
+== 3. seleccion del transcriptor: todas las uniones y-X / o-l, con y sin espacio transcrito (D_nuc)
+yo sin espacio 3: 0.41 | dudoso 2: 0.69 | seguro 293: 1.53 | espacios por debajo de 0,6: 1%; de 0,8: 2% | sin espacio con hueco >0,6: 0 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [0, 2, 3, 3, 10, 32, 63, 79, 46, 39, 9, 5]
+yk sin espacio 42: 0.36 | dudoso 13: 0.59 | seguro 47: 1.00 | espacios por debajo de 0,6: 17%; de 0,8: 40% | sin espacio con hueco >0,6: 3 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [2, 26, 21, 17, 21, 6, 5, 2, 2, 0, 0, 0]
+yl sin espacio 2: 0.37 | dudoso 7: 0.83 | seguro 122: 1.18 | espacios por debajo de 0,6: 2%; de 0,8: 10% | sin espacio con hueco >0,6: 0 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [0, 2, 2, 11, 27, 40, 22, 11, 11, 5, 0, 0]
+ya sin espacio 2: 0.60 | dudoso 0 | seguro 22: 1.32 | espacios por debajo de 0,6: 0%; de 0,8: 5% | sin espacio con hueco >0,6: 1 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [0, 0, 1, 2, 4, 4, 3, 5, 4, 1, 0, 0]
+ol sin espacio 489: 0.35 | dudoso 17: 0.62 | seguro 14: 0.95 | espacios por debajo de 0,6: 23%; de 0,8: 71% | sin espacio con hueco >0,6: 19 >0,8: 3 | histograma de todas (0 a 2,4 de 0,2) [44, 306, 127, 31, 5, 2, 4, 1, 0, 0, 0, 0]
+no sin espacio 3: 0.39 | dudoso 4: 0.64 | seguro 130: 1.44 | espacios por debajo de 0,6: 3%; de 0,8: 8% | sin espacio con hueco >0,6: 0 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [0, 2, 5, 7, 15, 19, 28, 17, 19, 8, 5, 6]
+na sin espacio 2: 0.43 | dudoso 1: 0.65 | seguro 33: 1.19 | espacios por debajo de 0,6: 0%; de 0,8: 12% | sin espacio con hueco >0,6: 0 >0,8: 0 | histograma de todas (0 a 2,4 de 0,2) [0, 1, 1, 4, 8, 8, 8, 3, 0, 1, 1, 1]
+  C con umbral comun: solo uniones con hueco > u, haya o no espacio transcrito
+  u 0.6 C1 y|k - -0.57 [-0.67,-0.48] n 53 C2 y|l - -0.31 [-0.38,-0.24] n 127 C3 y|a - -0.28 [-0.44,-0.13] n 23 C4 n|a - -0.23 [-0.39,-0.06] n 34 C5 o|l - -0.45 [-0.56,-0.32] n 43
+  u 0.8 C1 y|k - -0.41 [-0.52,-0.30] n 36 C2 y|l - -0.28 [-0.35,-0.20] n 116 C3 y|a - -0.22 [-0.37,-0.09] n 21 C4 n|a - -0.21 [-0.39,-0.04] n 30 C5 o|l - -0.28 [-0.58,-0.04] n 12
+
+== 4. por mano (D_nuc)
+C1 y|k - y|o mano 1 (A): -0.30 [-0.55,-0.05] (24/23) | mano 3 (A): -0.82 [-1.12,-0.49] (3/29) | mano 2 (B): -0.79 [-0.93,-0.61] (12/68) | mano 3 (B): -0.63 [-0.76,-0.49] (17/162) | mano 5 (B): -0.78 [-0.98,-0.53] (4/13)
+C2 y|l - y|o mano 1 (A): -0.11 [-0.34,+0.12] (1/23) | mano 2 (B): -0.40 [-0.54,-0.26] (51/68) | mano 3 (B): -0.28 [-0.37,-0.19] (74/162) | mano 5 (B): -0.22 [-0.40,+0.05] (3/13)
+C3 y|a - y|o mano 3 (A): -0.27 [-0.58,-0.03] (5/29) | mano 2 (B): -0.20 [-0.67,+0.13] (4/68) | mano 3 (B): -0.14 [-0.32,+0.03] (11/162) | mano 5 (B): -0.72 [-0.99,-0.49] (2/13)
+C4 n|a - n|o mano 3 (A): -0.27 [-0.53,-0.01] (1/13) | mano 2 (B): -0.41 [-0.84,+0.01] (7/32) | mano 3 (B): -0.14 [-0.29,+0.04] (25/66)
+C5 o|l - y,r,l|l mano 2 (B): -0.53 [-0.89,-0.22] (3/55) | mano 3 (B): -0.53 [-0.68,-0.39] (23/101)
+
+== 5. o-l dentro de palabra frente a otras izquierdas ante l
+  ol 489 0.35
+  yl 2 0.37
+  rl 1 0.76
+  ll 3 0.53
+  al 393 0.3
+
+== 6. o|l y y|k: ¿espacios o cola ancha de los huecos internos? proporcion de uniones de cada pareja con hueco grande, haya o no espacio transcrito
+  parejas (n>=150) con menos del 1 % de espacios: 18 ; proporcion >0,6 / >0,8 / >1,0: 2.5% 0.4% 0.1% | por pareja >0,8: mediana 0.3%, max 2.3%
+  las de cola mas larga: {'Co': (216, 0.023), 'ar': (352, 0.017), 'qo': (556, 0.009), 'Se': (267, 0.007), 'Ce': (469, 0.006), 'te': (164, 0.006)}
+  ol n 520 8.3% 2.3% 1.3% por folio >0,8: {'f58r': '0/73', 'f1r': '0/26', 'f56r': '1/15', 'f8r': '1/20', 'f21v': '2/15', 'f99v': '2/76', 'f76r': '0/74', 'f75r': '0/59', 'f104r': '4/61', 'f108r': '1/47', 'f111r': '1/41', 'f48v': '0/13'}
+  yk n 102 52.0% 35.3% 14.7% por folio >0,8: {'f58r': '1/11', 'f1r': '10/12', 'f56r': '7/10', 'f8r': '5/6', 'f21v': '0/1', 'f99v': '0/2', 'f76r': '0/6', 'f75r': '3/12', 'f104r': '2/7', 'f108r': '1/12', 'f111r': '6/13', 'f48v': '1/10'}

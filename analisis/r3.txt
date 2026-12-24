@@ -1,0 +1,41 @@
+Permutacion corregida: 40 palabras por pagina, solo interior de linea
+Mano 2: Botanica vs Balnearia: 20 vs 19, dif=0.0738, p=0.0010
+Mano 3: Botanica vs Recetas: 5 vs 22, dif=0.0521, p=0.0010
+Mano 1: Botanica vs Farmaceutica: 66 vs 16, dif=0.0417, p=0.0010
+Botanica B: mano 2 vs mano 3: 20 vs 5, dif=0.0302, p=0.0030
+Botanica: A vs B: 66 vs 31, dif=0.0787, p=0.0010
+B: Balnearia(m2) vs Recetas(m3): 19 vs 22, dif=0.0488, p=0.0010
+
+Palabras caracteristicas a mano fija
+Mano2 Bot|Baln 
+  + ar(42/13) aiin(48/28) chdy(25/15) okar(20/11) s(23/16) or(41/49) kar(15/7) oky(13/5) cheky(16/10) okaiin(23/22) 
+  - ol(17/181) shedy(18/179) qokain(3/127) qokeedy(6/114) qol(1/81) qokal(4/75) shey(2/70) qokeey(3/57) qokedy(21/118) lchedy(1/36)
+Mano1 Bot|Farm 
+  + chy(87/5) cthy(57/2) chor(117/18) y(48/2) dy(53/4) shol(62/7) cthol(37/2) chol(194/42) cthor(32/1) cho(42/4) 
+  - okeol(6/27) cheol(23/32) qokeol(4/22) okeey(5/21) qokeey(6/18) aiin(22/27) cheody(5/15) ol(39/33) qokeody(1/14) okey(3/11)
+
+Palabras unicas (1 aparicion): 1a palabra de pag. botanica 0.57 (n=127); 1a de parrafo en otras secciones 0.50 (n=482); 2a palabra 0.22; inicio de linea 0.17; interior 0.10
+letra inicial de pag. botanica [('p', 61), ('t', 29), ('k', 24), ('f', 8), ('o', 4), ('c', 1)]
+tras quitar la gallow inicial, existe como otra palabra: 0.6614173228346457  (parrafos no botanicos: 0.7614107883817427 )
+ejemplos [('f1v', 'kchsy'), ('f2r', 'kydainy'), ('f2v', 'kooiin'), ('f3r', 'tsheos'), ('f3v', 'koaiin'), ('f4r', 'kodalchy'), ('f4v', 'pchooiin'), ('f5r', 'kchody'), ('f5v', 'k'), ('f6r', 'foar'), ('f6v', 'koary'), ('f7r', 'fchodaiin'), ('f7v', 'polyshy'), ('f8r', 'pshol')]
+
+Rotulos: % que aparece en texto botanico / en el resto del texto corrido / unico
+Farm: fragmentos de planta   n=189 bot=0.38 resto=0.51 unico=0.46 o-inicial=0.53
+Farm: recipientes            n=36 bot=0.06 resto=0.08 unico=0.92 o-inicial=0.53
+Zodiaco                      n=310 bot=0.42 resto=0.51 unico=0.39 o-inicial=0.72
+Estrellas                    n=74 bot=0.45 resto=0.49 unico=0.43 o-inicial=0.64
+Ninfas/tubos                 n=107 bot=0.51 resto=0.66 unico=0.27 o-inicial=0.65
+(control) texto farm.        n=1885 bot=0.75 resto=0.83 unico=0.17 o-inicial=0.20
+rotulos de planta que salen en solo 1-2 paginas botanicas: [('orol', ['f53r', 'f55r']), ('opchor', ['f13r', 'f49r']), ('oram', ['f33v']), ('otchar', ['f45r', 'f8v']), ('sodar', ['f53r']), ('chtchy', ['f42v', 'f47r']), ('chols', ['f27r', 'f5v']), ('doly', ['f43v']), ('arody', ['f40v']), ('cheocthy', ['f57r', 'f8r']), ('otaly', ['f94r']), ('osain', ['f10r', 'f94r']), ('olkor', ['f95r1', 'f95r2']), ('okody', ['f39v', 'f6v']), ('okeos', ['f31v', 'f40v']), ('arol', ['f40v']), ('sarol', ['f39v']), ('okos', ['f13v']), ('olsy', ['f5r']), ('okeeos', ['f26v']), ('otaldy', ['f95v1']), ('otoly', ['f37r', 'f48v']), ('cpheor', ['f17v', 'f96r']), ('chokam', ['f52r']), ('okcheor', ['f93r'])]
+rotulos repetidos en fragmentos: [('okol', 4), ('otoldy', 3), ('otoky', 2), ('otaly', 2), ('otor', 2), ('okaiin', 2), ('chor', 2), ('okeody', 2)]
+zodiaco mas repetidos [('otaly', 6), ('otal', 5), ('otar', 4), ('okeey', 4), ('okal', 4), ('okaly', 4), ('okeody', 3), ('otaldar', 2), ('arar', 2), ('okeoly', 2)] distintos 259
+{'f70v2': 32, 'f70v1': 24, 'f71r': 17, 'f71v': 20, 'f72r1': 22, 'f72r2': 29, 'f72r3': 39, 'f72v3': 32, 'f72v2': 30, 'f72v1': 28, 'f73r': 29, 'f73v': 28}
+
+Concentracion de vocabulario (6000 palabras, bloques de 200)
+Botanica A       info palabra-bloque excedente = 0.099 bits/palabra
+Balnearia B      info palabra-bloque excedente = 0.143 bits/palabra
+Recetas B        info palabra-bloque excedente = 0.143 bits/palabra
+Latin            info palabra-bloque excedente = 0.086 bits/palabra
+Italiano         info palabra-bloque excedente = 0.042 bits/palabra
+Espanol          info palabra-bloque excedente = 0.089 bits/palabra
+Ingles medio     info palabra-bloque excedente = 0.176 bits/palabra

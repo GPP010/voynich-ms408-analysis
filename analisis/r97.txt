@@ -1,0 +1,25 @@
+1. Aciertos entre 1000: IC 95 % sin perder palabras (mitades de hojas al azar, corregido por tamaño)
+   Piezas, todos los pares - Barajado + reglas: +611 (558 a 664) de 4560 formas nuevas
+   Piezas, todos los pares - Barajado, un signo cambiado: +563 (505 a 621) de 4560 formas nuevas
+   Piezas, todos los pares - Naibbe, todas las tablas: +429 (366 a 492) de 4560 formas nuevas
+   Piezas, todos los pares - Naibbe, 20 cambios: +483 (412 a 554) de 4560 formas nuevas
+   Piezas parca - Barajado + reglas: +557 (513 a 601) de 4560 formas nuevas
+   Piezas parca - Barajado, un signo cambiado: +509 (454 a 564) de 4560 formas nuevas
+   Piezas parca - Naibbe, todas las tablas: +375 (324 a 426) de 4560 formas nuevas
+   Piezas parca - Naibbe, 20 cambios: +429 (368 a 490) de 4560 formas nuevas
+2. Parte de las palabras nuevas que cada modelo puede formar sin el escape: {'Pt': 92, 'P20': 92, 'P0': 92, 'Vm': 3, 'V1': 70, 'Nt': 26, 'N20': 25, 'N0': 24}
+3. Bits solo en las palabras nuevas que TODOS los modelos inventores (Piezas, un signo, Naibbe) pueden formar
+   970 {'Pt': 12.78, 'P20': 12.93, 'P0': 13.32, 'Vm': 22.01, 'V1': 15.68, 'Nt': 14.07, 'N20': 14.4, 'N0': 15.6}
+4. ¿Añade algo parecerse a una palabra conocida? Mezcla de Piezas y otro, pesos estimados fuera
+   Piezas + V1: 17.36 bits frente a 17.56 de Piezas sola; peso de V1 0.11
+   Piezas + P0: 17.54 bits frente a 17.56 de Piezas sola; peso de P0 0.17
+   Piezas + Nt: 17.51 bits frente a 17.56 de Piezas sola; peso de Nt 0.04
+5. Por variedad y parte: ventaja de Piezas (todos | parca) sobre un signo cambiado y sobre Naibbe con todas las tablas
+   A0 n=658 +3.66 +6.11 +3.49 +5.94
+   A1 n=744 +4.16 +5.71 +4.13 +5.68
+   A2 n=554 +3.39 +6.25 +3.06 +5.92
+   B0 n=1190 +4.60 +7.22 +4.59 +7.21
+   B1 n=1057 +4.73 +8.03 +4.65 +7.95
+   B2 n=671 +4.56 +7.45 +4.42 +7.31
+6. Largo de las nuevas 5.8 ; ejemplos acertados por Piezas y por nadie mas ['qokeedaiin', 'Sekaiin', 'qety', 'dolCedy', 'rody', 'oeky', 'pSdy', 'Seodar', 'tees', 'op', 'okalCedy', 'qokas', 'ColCedy', 'otaiir', 'lCdaiin']
+   sus fallos mas altos ['qeky', 'pCy', 'Ceeedy', 'Seeedy', 'qom', 'qokeeky', 'ySdy', 'tCeedy', 'pain', 'sSeedy', 'okl', 'okeeky']

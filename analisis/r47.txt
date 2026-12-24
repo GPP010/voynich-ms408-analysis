@@ -1,0 +1,48 @@
+fuera ('A mano1 H/P', 24, 'espacio') sin O2 Ip +0.111 It +0.114 E +0.0031 (nulo -0.0002) p=0.025 parte entera 3%
+fuera ('A mano1 H/P', 25, 'espacio') sin S1 Ip +0.069 It +0.071 E +0.0016 (nulo -0.0001) p=0.050 parte entera 2%
+fuera ('A mano1 H/P', 26, 'espacio') sin S2 Ip +0.098 It +0.098 E +0.0001 (nulo -0.0005) p=0.350 parte entera 0%
+fuera ('B mano2 H/B', 0, 'espacio') sin D2 Ip +0.151 It +0.157 E +0.0062 (nulo -0.0008) p=0.025 parte entera 4%
+fuera ('B mano2 H/B', 1, 'espacio') sin E1 Ip +0.120 It +0.129 E +0.0087 (nulo -0.0012) p=0.025 parte entera 7%
+fuera ('B mano2 H/B', 2, 'espacio') sin E2 Ip +0.115 It +0.123 E +0.0083 (nulo -0.0008) p=0.025 parte entera 7%
+fuera ('B mano2 H/B', 3, 'espacio') sin F3 Ip +0.134 It +0.140 E +0.0056 (nulo -0.0013) p=0.025 parte entera 4%
+fuera ('B mano2 H/B', 4, 'espacio') sin G2 Ip +0.129 It +0.140 E +0.0118 (nulo -0.0010) p=0.025 parte entera 8%
+fuera ('B mano2 H/B', 5, 'espacio') sin M1 Ip +0.140 It +0.149 E +0.0099 (nulo -0.0008) p=0.025 parte entera 7%
+fuera ('B mano2 H/B', 6, 'espacio') sin M2 Ip +0.133 It +0.144 E +0.0117 (nulo -0.0010) p=0.025 parte entera 8%
+fuera ('B mano2 H/B', 7, 'espacio') sin M3 Ip +0.118 It +0.128 E +0.0098 (nulo -0.0007) p=0.025 parte entera 8%
+fuera ('B mano2 H/B', 8, 'espacio') sin M4 Ip +0.136 It +0.146 E +0.0095 (nulo -0.0010) p=0.025 parte entera 7%
+fuera ('B mano2 H/B', 9, 'espacio') sin M5 Ip +0.127 It +0.137 E +0.0101 (nulo -0.0008) p=0.025 parte entera 7%
+celso ('A mano1 H/P', 'celso5', 'celso7', 'tercios') Ip +0.099 It +0.133 E +0.0338 (nulo +0.0020) p=0.050 parte entera 25%
+celso ('A mano1 H/P', 'celso5', 'celso7', 'mitades') Ip +0.114 It +0.131 E +0.0165 (nulo +0.0004) p=0.050 parte entera 13%
+celso ('A mano1 H/P', 'celso2', 'celso7', 'tercios') Ip +0.025 It +0.033 E +0.0079 (nulo -0.0000) p=0.050 parte entera 24%
+celso ('A mano1 H/P', 'celso2', 'celso7', 'mitades') Ip +0.028 It +0.035 E +0.0065 (nulo +0.0013) p=0.050 parte entera 19%
+celso ('A mano1 H/P', 'celso2', 'celso5', 'tercios') Ip +0.072 It +0.108 E +0.0352 (nulo +0.0002) p=0.050 parte entera 33%
+celso ('A mano1 H/P', 'celso2', 'celso5', 'mitades') Ip +0.100 It +0.114 E +0.0139 (nulo +0.0006) p=0.050 parte entera 12%
+celso ('A mano1 H/P', 'celso3', 'celso8', 'tercios') Ip +0.089 It +0.097 E +0.0079 (nulo +0.0000) p=0.050 parte entera 8%
+celso ('A mano1 H/P', 'celso3', 'celso8', 'mitades') Ip +0.094 It +0.098 E +0.0034 (nulo +0.0000) p=0.050 parte entera 4%
+celso ('A mano1 H/P', 'celso4', 'celso5', 'tercios') Ip +0.044 It +0.065 E +0.0213 (nulo +0.0019) p=0.050 parte entera 33%
+celso ('A mano1 H/P', 'celso4', 'celso5', 'mitades') Ip +0.063 It +0.072 E +0.0096 (nulo +0.0012) p=0.050 parte entera 13%
+celso ('B mano2 H/B', 'celso5', 'celso7', 'tercios') Ip +0.090 It +0.124 E +0.0341 (nulo -0.0006) p=0.050 parte entera 28%
+celso ('B mano2 H/B', 'celso5', 'celso7', 'mitades') Ip +0.117 It +0.134 E +0.0173 (nulo +0.0004) p=0.050 parte entera 13%
+celso ('B mano2 H/B', 'celso2', 'celso7', 'tercios') Ip +0.051 It +0.064 E +0.0125 (nulo +0.0007) p=0.050 parte entera 20%
+celso ('B mano2 H/B', 'celso2', 'celso7', 'mitades') Ip +0.063 It +0.066 E +0.0027 (nulo -0.0006) p=0.050 parte entera 4%
+celso ('B mano2 H/B', 'celso2', 'celso5', 'tercios') Ip +0.171 It +0.217 E +0.0467 (nulo +0.0010) p=0.050 parte entera 21%
+celso ('B mano2 H/B', 'celso2', 'celso5', 'mitades') Ip +0.198 It +0.221 E +0.0228 (nulo +0.0053) p=0.050 parte entera 10%
+celso ('B mano2 H/B', 'celso3', 'celso8', 'tercios') Ip +0.041 It +0.054 E +0.0122 (nulo +0.0006) p=0.050 parte entera 23%
+celso ('B mano2 H/B', 'celso3', 'celso8', 'mitades') Ip +0.054 It +0.056 E +0.0029 (nulo +0.0010) p=0.050 parte entera 5%
+celso ('B mano2 H/B', 'celso4', 'celso5', 'tercios') Ip +0.144 It +0.184 E +0.0394 (nulo -0.0003) p=0.050 parte entera 21%
+celso ('B mano2 H/B', 'celso4', 'celso5', 'mitades') Ip +0.156 It +0.188 E +0.0318 (nulo +0.0010) p=0.050 parte entera 17%
+azar ('H', 0) Ip -0.022 It -0.024 E -0.0022 (nulo -0.0010) p=0.975 parte entera -222453040%
+azar ('H', 1) Ip -0.032 It -0.035 E -0.0028 (nulo -0.0008) p=1.000 parte entera -277290471%
+azar ('H', 2) Ip +0.002 It +0.001 E -0.0016 (nulo -0.0008) p=0.875 parte entera -184%
+azar ('H', 3) Ip -0.011 It -0.011 E -0.0006 (nulo -0.0009) p=0.325 parte entera -59819773%
+azar ('H', 4) Ip -0.026 It -0.028 E -0.0023 (nulo -0.0009) p=0.975 parte entera -233588731%
+azar ('H', 5) Ip -0.030 It -0.032 E -0.0022 (nulo -0.0008) p=1.000 parte entera -222310077%
+Sey Bot. [0, 0, 3, 1, 0] Baln. [27, 12, 13, 7, 27]
+Sedy Bot. [5, 1, 10, 12, 1] Baln. [57, 41, 47, 38, 35]
+Cedy Bot. [8, 7, 11, 16, 5] Baln. [39, 41, 41, 37, 26]
+Sol Bot. [0, 2, 1, 7, 0] Baln. [1, 2, 3, 5, 3]
+dol Bot. [0, 0, 0, 0, 0] Baln. [10, 3, 4, 7, 4]
+Ceody Bot. [4, 0, 0, 3, 1] Baln. [0, 0, 0, 0, 0]
+s Bot. [15, 3, 7, 6, 2] Baln. [4, 6, 7, 4, 4]
+Ceky Bot. [3, 3, 6, 2, 3] Baln. [2, 1, 3, 3, 1]
+qokal Bot. [0, 1, 2, 0, 1] Baln. [16, 16, 36, 7, 27]

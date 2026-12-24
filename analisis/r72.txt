@@ -1,0 +1,6 @@
+parte de la distancia a B que cubre cada regla (100 = aprender el bloque entero)
+  f58   apagar/encender e->d 16%  | solo peso de -edy 28%  | pesos de 16 terminaciones 58%  | pesos de todos los pares 87%  | distancia 0.63 bits/palabra; factor e->d 0.082
+  O-S   apagar/encender e->d 22%  | solo peso de -edy 16%  | pesos de 16 terminaciones 43%  | pesos de todos los pares 88%  | distancia 1.17 bits/palabra; factor e->d 0.019
+  A-G   apagar/encender e->d 5%  | solo peso de -edy 11%  | pesos de 16 terminaciones 26%  | pesos de todos los pares 80%  | distancia 1.92 bits/palabra; factor e->d 0.009
+  Baln  apagar/encender e->d 9%  | solo peso de -edy 12%  | pesos de 16 terminaciones 38%  | pesos de todos los pares 93%  | distancia 0.56 bits/palabra; factor e->d 1.954
+python3 -B regla18.py  13.05s user 0.30s system 681% cpu 1.960 total

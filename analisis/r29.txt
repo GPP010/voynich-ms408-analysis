@@ -1,0 +1,39 @@
+MB por Mpx en los 8 medidos: media 0.225 min 0.208 max 0.235
+
+LOTE reducido 10 MB 23.6 (21.9-24.8)
+  f58r   A 3 Recetas       1006188 2.35  41 y|a 5 y|k 2 y|o 28 y|q 13 y|ch 22 n|a 1 n|o 12 n|q 1 n|ch 8 xl 1
+  f1r    A 1 Solo texto    1006076 2.52  28 y|k 10 y|o 11 y|ch 9 n|k 1 n|o 11 n|ch 17
+  f56r   A 1 Botanica      1006184 2.33  19 y|k 7 y|o 1 y|q 3 y|ch 15
+  f8r    A 1 Botanica      1006090 2.22  21 y|k 5 y|l 1 y|o 3 y|q 1 y|ch 12 n|a 1 n|ch 10 xl 1
+  f21v   A 1 Botanica      1006115 2.41   8 y|q 4 y|ch 6 n|o 1 n|ch 3 ol 4 ol? 1
+  f76r   B 2 Solo texto    1006210 2.37  47 y|a 4 y|k 3 y|l 31 y|o 50 y|q 83 y|ch 53 n|a 5 n|o 22 n|q 4 n|ch 44 ol 1 ol? 1 xl 39
+  f75r   B 2 Balnearia     1006208 2.41  53 y|k 5 y|l 20 y|o 23 y|q 86 y|ch 13 n|a 2 n|o 12 n|q 2 n|ch 28 ol 2 ol? 2 xl 22
+  f104r  B 3 Recetas       1006256 2.29  45 y|a 4 y|k 3 y|l 6 y|o 35 y|q 52 y|ch 21 n|a 7 n|l 2 n|o 24 n|q 12 n|ch 26 ol 9 ol? 6 xl 11
+  f111r  B 3 Recetas       1006266 2.23  54 y|a 2 y|k 6 y|l 51 y|o 53 y|q 77 y|ch 58 n|a 11 n|k 1 n|l 1 n|o 18 n|q 2 n|ch 47 ol 8 ol? 5 xl 70
+  f48v   B 5 Botanica      1006169 2.50  11 y|a 2 y|k 3 y|l 3 y|o 13 y|q 2 y|ch 12 n|o 3 n|ch 2 xl 3
+   A lin 117 {'y|a': 5, 'y|k': 24, 'y|l': 1, 'y|o': 43, 'y|q': 21, 'y|ch': 64, 'n|a': 2, 'n|k': 1, 'n|l': 0, 'n|o': 24, 'n|q': 1, 'n|ch': 38, 'ol': 4, 'ol?': 1, 'xl': 2}
+     potencia efecto entero, error x1,5 {'ya': 0.48, 'yk': 0.98, 'yl': 0.09, 'na': 0.15, 'ol': 0.13} | mitad, x1,5 {'ya': 0.16, 'yk': 0.53, 'yl': 0.05, 'na': 0.07, 'ol': 0.06}
+   B lin 210 {'y|a': 12, 'y|k': 20, 'y|l': 111, 'y|o': 174, 'y|q': 300, 'y|ch': 157, 'n|a': 25, 'n|k': 1, 'n|l': 3, 'n|o': 79, 'n|q': 20, 'n|ch': 147, 'ol': 20, 'ol?': 14, 'xl': 145}
+     potencia efecto entero, error x1,5 {'ya': 0.87, 'yk': 1.0, 'yl': 1.0, 'na': 0.78, 'ol': 0.95} | mitad, x1,5 {'ya': 0.34, 'yk': 0.7, 'yl': 0.66, 'na': 0.28, 'ol': 0.44}
+   todo lin 327 {'y|a': 17, 'y|k': 44, 'y|l': 112, 'y|o': 217, 'y|q': 321, 'y|ch': 221, 'n|a': 27, 'n|k': 2, 'n|l': 3, 'n|o': 103, 'n|q': 21, 'n|ch': 185, 'ol': 24, 'ol?': 15, 'xl': 147}
+     potencia efecto entero, error x1,5 {'ya': 0.95, 'yk': 1.0, 'yl': 1.0, 'na': 0.84, 'ol': 0.97} | mitad, x1,5 {'ya': 0.45, 'yk': 0.93, 'yl': 0.71, 'na': 0.31, 'ol': 0.49}
+
+LOTE propuesto 12 MB 28.2 (26.1-29.6)
+  f58r   A 3 Recetas       1006188 2.35  41 y|a 5 y|k 2 y|o 28 y|q 13 y|ch 22 n|a 1 n|o 12 n|q 1 n|ch 8 xl 1
+  f1r    A 1 Solo texto    1006076 2.52  28 y|k 10 y|o 11 y|ch 9 n|k 1 n|o 11 n|ch 17
+  f56r   A 1 Botanica      1006184 2.33  19 y|k 7 y|o 1 y|q 3 y|ch 15
+  f8r    A 1 Botanica      1006090 2.22  21 y|k 5 y|l 1 y|o 3 y|q 1 y|ch 12 n|a 1 n|ch 10 xl 1
+  f21v   A 1 Botanica      1006115 2.41   8 y|q 4 y|ch 6 n|o 1 n|ch 3 ol 4 ol? 1
+  f99v   A 1 Farmaceutica  1006247 2.33  19 y|o 9 y|q 12 y|ch 3 n|o 7 n|q 3 n|ch 4 ol 1
+  f76r   B 2 Solo texto    1006210 2.37  47 y|a 4 y|k 3 y|l 31 y|o 50 y|q 83 y|ch 53 n|a 5 n|o 22 n|q 4 n|ch 44 ol 1 ol? 1 xl 39
+  f75r   B 2 Balnearia     1006208 2.41  53 y|k 5 y|l 20 y|o 23 y|q 86 y|ch 13 n|a 2 n|o 12 n|q 2 n|ch 28 ol 2 ol? 2 xl 22
+  f104r  B 3 Recetas       1006256 2.29  45 y|a 4 y|k 3 y|l 6 y|o 35 y|q 52 y|ch 21 n|a 7 n|l 2 n|o 24 n|q 12 n|ch 26 ol 9 ol? 6 xl 11
+  f108r  B 3 Recetas       1006264 2.25  50 y|a 5 y|k 4 y|l 17 y|o 77 y|q 80 y|ch 38 n|a 6 n|o 22 n|q 3 n|ch 18 ol 6 ol? 2 xl 23
+  f111r  B 3 Recetas       1006266 2.23  54 y|a 2 y|k 6 y|l 51 y|o 53 y|q 77 y|ch 58 n|a 11 n|k 1 n|l 1 n|o 18 n|q 2 n|ch 47 ol 8 ol? 5 xl 70
+  f48v   B 5 Botanica      1006169 2.50  11 y|a 2 y|k 3 y|l 3 y|o 13 y|q 2 y|ch 12 n|o 3 n|ch 2 xl 3
+   A lin 136 {'y|a': 5, 'y|k': 24, 'y|l': 1, 'y|o': 52, 'y|q': 33, 'y|ch': 67, 'n|a': 2, 'n|k': 1, 'n|l': 0, 'n|o': 31, 'n|q': 4, 'n|ch': 42, 'ol': 5, 'ol?': 1, 'xl': 2}
+     potencia efecto entero, error x1,5 {'ya': 0.49, 'yk': 0.99, 'yl': 0.09, 'na': 0.15, 'ol': 0.13} | mitad, x1,5 {'ya': 0.16, 'yk': 0.58, 'yl': 0.05, 'na': 0.07, 'ol': 0.06}
+   B lin 260 {'y|a': 17, 'y|k': 24, 'y|l': 128, 'y|o': 251, 'y|q': 380, 'y|ch': 195, 'n|a': 31, 'n|k': 1, 'n|l': 3, 'n|o': 101, 'n|q': 23, 'n|ch': 165, 'ol': 26, 'ol?': 16, 'xl': 168}
+     potencia efecto entero, error x1,5 {'ya': 0.96, 'yk': 1.0, 'yl': 1.0, 'na': 0.87, 'ol': 0.98} | mitad, x1,5 {'ya': 0.45, 'yk': 0.79, 'yl': 0.77, 'na': 0.34, 'ol': 0.53}
+   todo lin 396 {'y|a': 22, 'y|k': 48, 'y|l': 129, 'y|o': 303, 'y|q': 413, 'y|ch': 262, 'n|a': 33, 'n|k': 2, 'n|l': 3, 'n|o': 132, 'n|q': 27, 'n|ch': 207, 'ol': 31, 'ol?': 17, 'xl': 170}
+     potencia efecto entero, error x1,5 {'ya': 0.99, 'yk': 1.0, 'yl': 1.0, 'na': 0.91, 'ol': 0.99} | mitad, x1,5 {'ya': 0.55, 'yk': 0.96, 'yl': 0.8, 'na': 0.38, 'ol': 0.59}

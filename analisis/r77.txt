@@ -1,0 +1,143 @@
+Naibbe enc., latin {0: {'k': 2, 'arr': 1, 'capa': 0}, 1: {'k': 4, 'arr': 1, 'capa': 0}, 2: {'k': 4, 'arr': 1, 'capa': 0}}
+Naibbe + cierre, recetario {0: {'k': 4, 'arr': 1}, 1: {'k': 4, 'arr': 1}, 2: {'k': 4, 'arr': 1}}
+Naibbe + cierre, latin {0: {'k': 4, 'arr': 1}, 1: {'k': 4, 'arr': 1}, 2: {'k': 4, 'arr': 1}}
+Naibbe + cierre + e+d, recetario {0: {'k': 4, 'arr': 1, 'ed': 1}, 1: {'k': 4, 'arr': 1, 'ed': 1}, 2: {'k': 4, 'arr': 1, 'ed': 1}}
+Naibbe + cierre + e+d, latin {0: {'k': 4, 'arr': 1, 'ed': 1}, 1: {'k': 4, 'arr': 1, 'ed': 1}, 2: {'k': 4, 'arr': 1, 'ed': 1}}
+Naibbe enc., recetario {0: {'k': 4, 'arr': 1, 'capa': 0}, 1: {'k': 4, 'arr': 1, 'capa': 0}, 2: {'k': 4, 'arr': 1, 'capa': 0}}
+Piezas sin pesos {0: {'k': 2, 'solo': 1, 'modo': 'base'}, 1: {'k': 2, 'solo': 1, 'modo': 'base'}, 2: {'k': 4, 'solo': 1, 'modo': 'base'}}
+Piezas, 16 terminaciones {0: {'k': 2, 'solo': 0, 'modo': '16'}, 1: {'k': 4, 'solo': 1, 'modo': '16'}, 2: {'k': 2, 'solo': 1, 'modo': '16'}}
+Barajado + union + cierre {0: {'k': 2, 'solo': 1}, 1: {'k': 2, 'solo': 1}, 2: {'k': 2, 'solo': 1}}
+Piezas, todos los pares {0: {'k': 4, 'solo': 0, 'modo': 'pares'}, 1: {'k': 4, 'solo': 1, 'modo': 'pares'}, 2: {'k': 4, 'solo': 1, 'modo': 'pares'}}
+
+                                    1    2    3    4    5    6    7   suma7   8    9   total  cumple3 cumple7 (de 8)  copia%
+Naibbe enc., latin                 1.00 0.88 0.50 0.75 0.00 0.75 0.00   3.88  0.00 0.35  4.22   0 0   69   CCPCFCF|FF
+Naibbe enc., recetario             1.00 0.75 0.67 0.75 0.00 0.75 0.50   4.42  0.00 0.43  4.84   0 0   69   CCPCFCP|FP
+Naibbe + cierre, latin             1.00 0.75 0.67 0.75 0.25 0.75 0.00   4.17  0.00 0.72  4.89   0 0   69   CCPCFCF|FP
+Naibbe + cierre, recetario         1.00 0.62 0.67 0.75 0.25 0.75 0.00   4.04  0.00 0.75  4.79   0 0   68   CPPCFCF|FC
+Naibbe + cierre + e+d, latin       0.88 0.88 0.67 0.75 0.25 1.00 0.00   4.42  0.00 0.88  5.29   0 0   68   CCPCFCF|FC
+Naibbe + cierre + e+d, recetario   1.00 0.75 0.50 0.75 0.25 1.00 0.00   4.25  0.00 0.90  5.15   0 0   68   CCPCFCF|FC
+Piezas, todos los pares            0.88 1.00 0.17 0.75 0.75 1.00 1.00   5.54  1.00 0.95  7.49   0 8   85   CCFCCCC|CC
+Piezas, 16 terminaciones           1.00 1.00 0.33 0.75 0.75 1.00 0.50   5.33  0.00 0.80  6.13   0 0   85   CCFCCCP|FC
+Piezas sin pesos                   0.75 0.75 0.33 1.00 0.75 0.50 0.00   4.08  0.00 0.75  4.83   0 0   85   CCFCCPF|FC
+Voynich barajado por bloque        1.00 0.50 0.00 1.00 0.00 1.00 1.00   4.50  0.50 0.62  5.62   0 8   100   CPFCFCC|PP
+Barajado + union + cierre          1.00 1.00 0.17 1.00 0.50 1.00 1.00   5.67  0.50 0.97  7.14   0 8   99   CCFCPCC|PC
+
+== A                                 h2    rig    esp    rho    uni    ini   proh    ren cierre    sec
+VOYNICH                            2.31   0.73  76.85   0.71   0.11   0.08   0.45   0.04   2.28   0.25
+cero                               3.21   0.24  64.02   0.16   0.09   0.00   0.25   0.00   0.21   0.00
+Naibbe enc., latin                 2.27   0.66  83.14   0.65   0.20   0.08   0.52   0.00   0.31   0.04
+Naibbe enc., recetario             2.29   0.66  83.19   0.70   0.20   0.08   0.53   0.00   0.17   0.05
+Naibbe + cierre, latin             2.28   0.66  82.65   0.66   0.24   0.08   0.52   0.01   1.28   0.04
+Naibbe + cierre, recetario         2.30   0.66  83.45   0.69   0.19   0.08   0.52   0.01   1.19   0.03
+Naibbe + cierre + e+d, latin       2.32   0.65  82.58   0.65   0.23   0.06   0.50   0.01   1.20   0.04
+Naibbe + cierre + e+d, recetario   2.33   0.66  83.03   0.67   0.19   0.06   0.52   0.01   1.16   0.01
+Piezas, todos los pares            2.20   0.79  75.87   0.77   0.37   0.02   0.44   0.01   2.45   0.18
+Piezas, 16 terminaciones           2.25   0.78  75.97   0.73   0.29   0.03   0.47   0.01   2.67   0.09
+Piezas sin pesos                   2.16   0.81  78.87   0.67   0.21   0.03   0.46   0.02   3.00  -0.02
+Voynich barajado por bloque        2.29   0.73  78.65   0.05  -0.00  -0.00   0.45   0.00   0.34   0.32
+Barajado + union + cierre          2.25   0.75  75.29   0.77   0.19   0.01   0.45   0.01   1.81   0.28
+
+== B                                 h2    rig    esp    rho    uni    ini   proh    ren cierre    sec
+VOYNICH                            2.07   0.77  84.30   0.57   0.22   0.12   0.49   0.06   5.12   0.30
+cero                               3.21   0.22  64.37   0.30   0.07   0.00   0.26   0.00   0.18   0.00
+Naibbe enc., latin                 2.17   0.72  86.37   0.66   0.18   0.04   0.51   0.00   0.18  -0.00
+Naibbe enc., recetario             2.21   0.71  85.78   0.68   0.22   0.05   0.51  -0.00   0.21   0.00
+Naibbe + cierre, latin             2.19   0.72  86.02   0.69   0.22   0.05   0.51   0.02   2.29   0.00
+Naibbe + cierre, recetario         2.22   0.71  85.69   0.70   0.21   0.05   0.51   0.02   2.12   0.00
+Naibbe + cierre + e+d, latin       2.19   0.72  86.13   0.67   0.22   0.04   0.51   0.02   2.32   0.02
+Naibbe + cierre + e+d, recetario   2.22   0.71  85.62   0.69   0.20   0.04   0.51   0.02   2.10   0.01
+Piezas, todos los pares            2.01   0.88  82.00   0.66   0.29   0.04   0.43   0.05   5.04   0.20
+Piezas, 16 terminaciones           2.09   0.84  81.93   0.66   0.21   0.03   0.44   0.05   5.18   0.10
+Piezas sin pesos                   2.16   0.82  79.96   0.69   0.21   0.02   0.45   0.06   4.51   0.00
+Voynich barajado por bloque        2.07   0.77  84.84   0.09   0.00   0.00   0.50  -0.00   0.20   0.38
+Barajado + union + cierre          2.09   0.80  82.31   0.63   0.17   0.02   0.47   0.05   3.12   0.40
+
+AB comun/div  Voynich 0.90/3.01 Naibbe enc., latin 0.96/2.02 | Naibbe enc., recetario 0.96/2.11 | Naibbe + cierre, latin 0.96/2.05 | Naibbe + cierre, recetario 0.96/2.04 | Naibbe + cierre + e+d, latin 0.95/3.27 | Naibbe + cierre + e+d, recetario 0.95/3.32 | Piezas, todos los pares 0.92/3.81 | Piezas, 16 terminaciones 0.96/3.53 | Piezas sin pesos 0.97/-0.57 | Voynich barajado por bloque 0.88/3.52 | Barajado + union + cierre 0.88/3.47
+
+Plano (piezas, palabra entera). Voynich {'A mano1 H/P': (0.116, 0.002), 'B mano2 H/B': (0.141, 0.011)}
+  Naibbe enc., latin                 -0.007 -0.0007 | -0.009 -0.0013
+  Naibbe enc., recetario             -0.005 +0.0003 | -0.007 -0.0010
+  Naibbe + cierre, latin             -0.006 -0.0004 | -0.006 -0.0009
+  Naibbe + cierre, recetario         -0.005 +0.0001 | -0.007 -0.0014
+  Naibbe + cierre + e+d, latin       -0.008 -0.0003 | -0.002 +0.0004
+  Naibbe + cierre + e+d, recetario   -0.007 -0.0002 | -0.001 +0.0001
+  Piezas, todos los pares            0.075 +0.0021 | 0.155 +0.0061
+  Piezas, 16 terminaciones           0.030 +0.0010 | 0.053 +0.0062
+  Piezas sin pesos                   -0.010 -0.0016 | -0.010 -0.0012
+  Voynich barajado por bloque        0.100 +0.0127 | 0.195 +0.0466
+  Barajado + union + cierre          0.101 +0.0142 | 0.207 +0.0415
+
+Prueba 9 por bloque (E L H2 B2 S3)
+  e+d Voynich 0.1 0.5 15.8 28.2 19.0
+     Naibbe enc., latin                  16.5  16.0  21.8  21.4  21.4  0.40
+     Naibbe enc., recetario              15.5  14.8  20.9  21.5  21.1  0.60
+     Naibbe + cierre, latin              16.3  15.7  21.6  20.8  21.2  0.40
+     Naibbe + cierre, recetario          15.5  15.0  21.0  21.2  20.9  0.50
+     Naibbe + cierre + e+d, latin         1.2   1.5  19.4  26.6  20.2  1.00
+     Naibbe + cierre + e+d, recetario     1.0   1.0  19.7  26.8  20.4  1.00
+     Piezas, todos los pares              0.1   0.3  19.7  38.2  22.3  0.90
+     Piezas, 16 terminaciones             2.6   2.3  19.8  33.2  20.2  1.00
+     Piezas sin pesos                    17.1  15.7  16.8  16.4  17.1  0.50
+     Voynich barajado por bloque          0.1   0.4  16.4  28.9  18.9  1.00
+     Barajado + union + cierre            0.1   0.4  16.1  31.7  19.3  1.00
+  -m al cierre Voynich 5.8 9.2 16.6 7.5 23.1
+     Naibbe enc., latin                   0.0  -0.4   0.6  -0.2  -0.3  0.00
+     Naibbe enc., recetario              -0.0  -0.7  -0.5  -0.0  -0.2  0.00
+     Naibbe + cierre, latin               5.5   8.7  13.3   6.4  20.5  1.00
+     Naibbe + cierre, recetario           5.3   8.5  14.2   5.9  21.7  1.00
+     Naibbe + cierre + e+d, latin         4.8   7.5  13.7   6.5  20.8  1.00
+     Naibbe + cierre + e+d, recetario     4.6   7.8  14.3   6.6  20.8  1.00
+     Piezas, todos los pares              5.4   9.5  15.2   7.2  22.3  1.00
+     Piezas, 16 terminaciones             5.6   9.6  15.6   7.3  22.8  1.00
+     Piezas sin pesos                     5.2   9.4  15.3   7.1  22.9  1.00
+     Voynich barajado por bloque         -0.4  -0.3  -0.0  -0.0   0.1  0.00
+     Barajado + union + cierre            5.4   9.6  15.4   7.4  23.6  1.00
+  -l(d)y al cierre Voynich 2.3 3.6 1.9 13.1 4.6
+     Naibbe enc., latin                   0.0  -0.2  -0.4  -0.2  -0.1  0.50
+     Naibbe enc., recetario              -0.2  -0.2  -0.0   0.2   0.2  0.50
+     Naibbe + cierre, latin               2.4   2.7   1.6  11.8   3.9  1.00
+     Naibbe + cierre, recetario           2.1   3.4   1.6  12.6   4.1  1.00
+     Naibbe + cierre + e+d, latin         1.7   2.6   1.9  11.3   4.4  1.00
+     Naibbe + cierre + e+d, recetario     2.2   2.4   1.3  11.4   4.2  1.00
+     Piezas, todos los pares              2.3   4.0   1.0  12.4   4.5  1.00
+     Piezas, 16 terminaciones             2.5   3.3   1.8  12.7   4.8  1.00
+     Piezas sin pesos                     2.4   3.4   2.5  13.5   4.5  1.00
+     Voynich barajado por bloque         -0.3   0.4   0.2  -0.1   0.2  0.50
+     Barajado + union + cierre            2.4   3.6   2.3  12.7   4.5  1.00
+  d- interior Voynich 79.9 56.6 32.8 39.7 19.1
+     Naibbe enc., latin                  50.9  53.8  45.6  46.3  43.7  0.50
+     Naibbe enc., recetario              38.5  38.9  30.8  29.7  30.6  0.60
+     Naibbe + cierre, latin              49.3  51.9  42.8  46.7  43.8  0.50
+     Naibbe + cierre, recetario          37.0  38.8  28.7  28.1  30.2  0.50
+     Naibbe + cierre + e+d, latin        50.1  51.0  44.9  46.8  42.8  0.50
+     Naibbe + cierre + e+d, recetario    38.7  41.3  31.4  29.7  30.2  0.60
+     Piezas, todos los pares             73.9  56.7  27.1  27.0  12.4  0.90
+     Piezas, 16 terminaciones            43.3  36.6  42.6  27.8  42.0  0.20
+     Piezas sin pesos                    38.7  34.3  37.2  34.7  35.6  0.50
+     Voynich barajado por bloque         80.1  56.6  38.3  45.5  25.6  1.00
+     Barajado + union + cierre           85.3  68.4  34.8  33.2  18.1  0.90
+
+% de 200 remuestreos del Voynich en que cada modelo supera al liston (7 huellas)
+  Naibbe enc., latin                 9% (-0.40)
+  Naibbe enc., recetario             18% (-0.29)
+  Naibbe + cierre, latin             28% (-0.17)
+  Naibbe + cierre, recetario         20% (-0.29)
+  Naibbe + cierre + e+d, latin       46% (-0.03)
+  Naibbe + cierre + e+d, recetario   19% (-0.22)
+  Piezas, todos los pares            77% (+0.28)
+  Piezas, 16 terminaciones           71% (+0.28)
+  Piezas sin pesos                   6% (-0.50)
+  Barajado + union + cierre          100% (+0.84)
+Piezas, todos los pares frente a Naibbe + cierre + e+d, latin: gana en 100%, pierde en 0%, diferencia +1.39
+Piezas, 16 terminaciones frente a Naibbe + cierre + e+d, latin: gana en 72%, pierde en 28%, diferencia +0.23
+  Naibbe enc., latin                 sigue | falla: [5, 7] | nuevas: falla falla
+  Naibbe enc., recetario             sigue | falla: [5] | nuevas: falla parcial
+  Naibbe + cierre, latin             sigue | falla: [5, 7] | nuevas: falla parcial
+  Naibbe + cierre, recetario         sigue | falla: [5, 7] | nuevas: falla cumple
+  Naibbe + cierre + e+d, latin       sigue | falla: [5, 7] | nuevas: falla cumple
+  Naibbe + cierre + e+d, recetario   sigue | falla: [5, 7] | nuevas: falla cumple
+  Piezas, todos los pares            sigue | falla: [3] | nuevas: cumple cumple
+  Piezas, 16 terminaciones           sigue | falla: [3] | nuevas: falla cumple
+  Piezas sin pesos                   sigue | falla: [3, 7] | nuevas: falla cumple
+  Voynich barajado por bloque        sigue | falla: [3, 5] | nuevas: parcial parcial
+  Barajado + union + cierre          sigue | falla: [3] | nuevas: parcial cumple

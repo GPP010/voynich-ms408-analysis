@@ -1,0 +1,11 @@
+('P', 'dos') 1.00 0.88 0.67 1.00 0.75 1.00 1.00 1.00 0.95 total 8.24 | uni B 0.221 ini A 0.044 ini B 0.078 | huella 3 por semilla [0.67, 0.67, 0.67, 0.67, 0.5, 0.67, 0.67, 0.67] | qo+g -3.2 o+g -8.4 motivos True | correlacion A 0.81 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.57, 0.714), (('A', 'ini'), 0.044, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'ini'), 0.078, 0.123)]
+('P', 'clase') 1.00 0.88 0.67 1.00 0.75 1.00 1.00 1.00 0.95 total 8.24 | uni B 0.216 ini A 0.039 ini B 0.080 | huella 3 por semilla [0.5, 0.5, 0.67, 0.5, 0.5, 0.67, 0.67, 0.5] | qo+g -3.6 o+g -7.5 motivos True | correlacion A 0.96 B 1.00
+    fuera de tolerancia: [(('A', 'rho'), 0.557, 0.714), (('A', 'ini'), 0.039, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'ini'), 0.08, 0.123)]
+('V', 'dos') 1.00 0.88 0.67 1.00 0.75 1.00 1.00 0.25 1.00 total 7.54 | uni B 0.219 ini A 0.043 ini B 0.081 | huella 3 por semilla [0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67, 0.67] | qo+g -3.2 o+g -8.8 motivos True | correlacion A 0.83 B 0.94
+    fuera de tolerancia: [(('A', 'ini'), 0.043, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.464, 0.573), (('B', 'ini'), 0.081, 0.123)]
+('V', 'clase') 1.00 0.88 0.67 1.00 0.75 1.00 1.00 0.25 1.00 total 7.54 | uni B 0.221 ini A 0.038 ini B 0.084 | huella 3 por semilla [0.5, 0.5, 0.5, 0.67, 0.67, 0.67, 0.5, 0.5] | qo+g -4.0 o+g -8.1 motivos True | correlacion A 0.94 B 1.00
+    fuera de tolerancia: [(('A', 'ini'), 0.038, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.459, 0.573), (('B', 'ini'), 0.084, 0.123)]
+Ultimo signo al cierre frente al interior, puntos ['y', 'n', 'l', 'r', 'm', 'o', 's', 'd']
+  A Voynich [  4.6   6.7 -10.7  -8.7   6.5  -4.1   1.1   2.9] | Piezas [ 2.4 -1.8 -4.1 -2.9  6.4  0.4 -0.2 -0.1]
+  B Voynich [-3.9 -6.4 -1.8 -5.3 16.8 -1.1  0.4  0.5] | Piezas [ 7.7 -9.9 -7.2 -6.3 16.2 -0.1 -0.1 -0.2]

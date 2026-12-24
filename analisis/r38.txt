@@ -1,0 +1,54 @@
+submedidas que NO distinguen el Voynich del cero (excluidas): [('B', 'sec')]
+
+== 1. puntuacion corregida (sin submedidas no informativas), reserva
+                1    2    3    4    5    6    7   total | sin 1,2,4
+Voynich ajuste  1.00 0.88 0.88 1.00 1.00 1.00 1.00  6.75 | 3.88  C C C C C C C
+A1 lat          1.00 0.38 0.00 0.50 0.00 0.75 0.00  2.62 | 0.75  C F F P F C F
+A1 lat *        1.00 0.38 0.00 0.75 0.38 0.75 0.00  3.25 | 1.12  C F F C F C F
+A1 ita          0.75 0.38 0.00 0.75 0.00 0.75 0.00  2.62 | 0.75  C F F C F C F
+A1 ita *        0.88 0.38 0.00 0.75 0.38 0.75 0.00  3.12 | 1.12  C F F C F C F
+A3 lat          0.88 0.12 0.00 0.00 0.00 1.00 0.00  2.00 | 1.00  C F F F F C F
+A3 lat *        0.88 0.12 0.00 0.00 0.62 0.75 0.00  2.38 | 1.38  C F F F P C F
+A3 ita          0.88 0.12 0.00 0.00 0.00 1.00 0.00  2.00 | 1.00  C F F F F C F
+A3 ita *        0.88 0.12 0.00 0.00 0.50 1.00 0.00  2.50 | 1.50  C F F F P C F
+A2 lat          0.00 0.25 0.00 0.00 0.00 0.50 0.00  0.75 | 0.50  F F F F F P F
+A2 lat *        0.00 0.25 0.00 0.00 1.00 0.50 0.00  1.75 | 1.50  F F F F C P F
+A2 ita          0.00 0.25 0.00 0.00 0.00 0.50 0.00  0.75 | 0.50  F F F F F P F
+A2 ita *        0.00 0.38 0.00 0.00 1.00 0.50 0.00  1.88 | 1.50  F F F F C P F
+B lat           0.50 0.62 0.00 0.00 0.00 0.50 0.00  1.62 | 0.50  P P F F F P F
+B lat *         0.25 0.50 0.00 0.00 1.00 0.50 0.00  2.25 | 1.50  F P F F C P F
+B ita           0.50 0.62 0.00 0.00 0.00 0.50 1.00  2.62 | 1.50  P P F F F P C
+B ita *         0.25 0.62 0.00 0.00 1.00 0.50 1.00  3.38 | 2.50  F P F F C P C
+C lat           0.12 0.17 0.00 0.00 0.00 0.50 1.00  1.79 | 1.50  F F F F F P C
+C lat *         0.25 0.12 0.00 0.00 1.00 0.50 1.00  2.88 | 2.50  F F F F C P C
+C ita           0.25 0.25 0.12 0.00 0.00 0.50 1.00  2.12 | 1.62  F F F F F P C
+C ita *         0.25 0.25 0.12 0.00 1.00 0.75 1.00  3.38 | 2.88  F F F F C C C
+D2 -            0.50 0.12 0.00 0.25 0.00 0.75 1.00  2.62 | 1.75  P F F F F C C
+D2 - *          0.50 0.12 0.00 0.25 1.00 0.75 1.00  3.62 | 2.75  P F F F C C C
+D3 -            0.50 0.50 0.00 0.75 0.00 1.00 0.00  2.75 | 1.00  P P F C F C F
+D3 - *          0.62 0.50 0.00 0.50 1.00 1.00 0.00  3.62 | 2.00  P P F P C C F
+D1 -            0.75 0.12 0.00 0.25 0.88 0.75 0.00  2.75 | 1.62  C F F F C C F
+D1 - *          0.75 0.38 0.00 0.25 0.88 0.75 0.00  3.00 | 1.62  C F F F C C F
+claro lat       0.00 0.00 0.00 0.00 0.00 0.50 1.00  1.50 | 1.50  F F F F F P C
+claro lat *     0.00 0.00 0.00 0.00 1.00 0.50 1.00  2.50 | 2.50  F F F F C P C
+claro ita       0.00 0.00 0.25 0.00 0.00 0.75 1.00  2.00 | 2.00  F F F F F C C
+claro ita *     0.00 0.00 0.25 0.00 1.00 0.75 1.00  3.00 | 3.00  F F F F C C C
+markov2 -       1.00 0.50 0.00 1.00 0.00 1.00 0.00  3.50 | 1.00  C P F C F C F
+markov2 - *     1.00 0.50 0.00 1.00 0.50 1.00 0.00  4.00 | 1.50  C P F C P C F
+barajado -      1.00 0.50 0.00 1.00 0.00 1.00 0.00  3.50 | 1.00  C P F C F C F
+barajado - *    1.00 0.50 0.00 1.00 0.50 1.00 0.00  4.00 | 1.50  C P F C P C F
+
+== 1b. objetivo con dudosos unidos: huellas que cambian de veredicto
+   A1 ita {4: ('cumple', 'parcial')}
+   B ita {2: ('parcial', 'falla')}
+   D3 - {1: ('parcial', 'cumple')}
+   markov2 - {2: ('parcial', 'falla')}
+   barajado - {2: ('parcial', 'falla')}
+
+== 2. variante de cada familia con menor h2 y mayor masa prohibida, pliegos de ajuste (Voynich A/B h2 2.31/2.08, proh 0.46/0.49)
+   A2 h2 min [3.0, 'A', 'ita', "{'h': 2, 'dis': 1}", 0.29, 0.41, 90.31] | proh max 0.31
+   B h2 min [2.49, 'A', 'ita', "{'pos': 2, 'fus': 0, 'hom': 0}", 0.17, 1.58, 99.94] | proh max 0.36
+   C h2 min [2.65, 'A', 'ita', "{'k': 3, 'modo': 'posicion', 'abr': 0, 'ini': 1}", 0.18, 1.53, 95.75] | proh max 0.19
+
+== 4. e precedida de C,S,k,t,p,f,K,T,P,F,e (%)
+{'Voynich A': 93.8, 'Voynich B': 97.9, 'A1A': 86.4, 'A1B': 86.6, 'A3A': 83.5, 'A3B': 88.5, 'D1A': 99.1, 'D1B': 95.0, 'D2A': 81.5, 'D2B': 82.4, 'D3A': 94.9, 'D3B': 97.2}

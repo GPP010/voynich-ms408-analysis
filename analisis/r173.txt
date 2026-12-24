@@ -1,0 +1,13 @@
+agua: kappa 1.00; Counter({'verde': 12, 'azul': 6, 'sin': 1}); clase «verde» frente al resto: 12 de 19; repartos dentro de pliego 432
+escena: kappa 0.90; Counter({'piscina': 12, 'tina': 3, 'tubos': 3}); clase «piscina» frente al resto: 12 de 18; repartos dentro de pliego 36
+   NO MEDIBLE, declarado antes del cruce
+ninfa, tina: kappa 1.00 en 297; 292 etiquetas que casan; clase menor 0.27; varia dentro de rueda y anillo 1
+ninfa, tocado: kappa 0.99 en 245; 239 etiquetas que casan; clase menor 0.21; varia dentro de rueda y anillo 38
+ninfa, vestida: kappa 1.00 en 291; 286 etiquetas que casan; clase menor 0.13; varia dentro de rueda y anillo 8
+rasgo elegido: tina
+agua: p 0.88146; palabras -0.90, piezas -0.67 desviaciones | clases Counter({1: 12, 0: 7}) | DESCARTADA AL NIVEL MEDIDO
+    {'sin pliego 1': 0.8227, 'sin pliego 2': 0.6781, 'sin pliego 3': 0.781, 'sin pliego 4': 0.8912, 'sin pliego 5': 0.5147, 'sin ed ni -ly': 0.859, 'con margenes': 0.7105}
+anillo: p 0.08618; palabras +1.77, piezas -0.97 desviaciones | clases Counter({0: 194, 1: 99}) | DESCARTADA AL NIVEL MEDIDO
+    {'sin f70v2': 0.0126, 'sin f70v1': 0.1411, 'sin f71r': 0.0629, 'sin f71v': 0.2366, 'sin f72r1': 0.1076, 'sin f72r2': 0.0368, 'sin f72r3': 0.1348, 'sin f72v3': 0.1308, 'sin f72v2': 0.1768, 'sin f72v1': 0.0914, 'sin f73r': 0.1617, 'sin f73v': 0.1549, 'sin ed ni -ly': 0.1354, 'igual longitud': 0.2555}
+ninfa: tina: p 1.00000; palabras -0.45, piezas -0.81 desviaciones | clases Counter({0: 213, 1: 79}) | DESCARTADA AL NIVEL MEDIDO
+    {'sin f70v2': 0.8369, 'sin f70v1': 1.0, 'sin f71r': 0.917, 'sin f71v': 1.0, 'sin f72r1': 0.8306, 'sin f72r2': 1.0, 'sin f72r3': 1.0, 'sin f72v3': 0.9142, 'sin f72v2': 1.0, 'sin f72v1': 0.8376, 'sin f73r': 1.0, 'sin f73v': 1.0, 'sin ed ni -ly': 1.0}

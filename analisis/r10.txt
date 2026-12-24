@@ -1,0 +1,43 @@
+=== PARTICION PRINCIPAL (semilla 408) ===
+reglas elegidas por validacion interna: 12 de 12
+   * ('suf', 'ol', 'edy', 0.5)
+   * ('suf', 'o', 'dy', 1.0)
+   * ('suf', 'Cor', 'ar', 1.0)
+   * ('pre', 'd', '', 0.5)
+   * ('pre', 'Co', 'o', 1.0)
+   * ('suf', 'Cy', 'Cdy', 0.5)
+   * ('pre', 'T', 'C', 1.0)
+   * ('suf', 'ey', 'dy', 0.5)
+   * ('suf', 'Cy', 'ar', 0.5)
+   * ('gli', 's', '', 0.5)
+   * ('suf', 'eor', 'edy', 1.0)
+   * ('suf', 'd', 'dy', 1.0)
+entreno: JSD 0.590 -> 0.401
+  identidad          JSD=0.620 (   0% del hueco)  bits/palabra=16.53 (   0%)
+  solo frecuencias   JSD=0.605 (   7% del hueco)  bits/palabra=16.81 (  -7%)
+  reglas             JSD=0.497 (  60% del hueco)  bits/palabra=14.29 (  59%)
+  techo B            JSD=0.415 ( 100% del hueco)  bits/palabra=12.77 ( 100%)
+  reglas+frec        JSD=0.519 (  49% del hueco)  bits/palabra=14.84 (  45%)
+
+=== TODAS LAS PARTICIONES: % del hueco A-B cerrado en folios reservados, media [min,max] ===
+Voynich A->B (n=12) k=[12, 12, 12, 2, 12, 12, 12, 12, 12, 9, 11, 12]
+   JSD ident 0.614 techo 0.396 | frec    4 [-2,12] reglas   55 [25,65] ambas   50 [31,64]
+   bits ident 15.62 techo 12.23 | frec   -7 [-12,2] reglas   58 [34,69] ambas   46 [31,57]
+(pos) A->A con 4 reglas ocultas (n=4) k=[11, 11, 12, 12]
+   JSD ident 0.595 techo 0.461 | frec  -36 [-46,-15] reglas   85 [67,95] ambas   48 [34,54]
+   bits ident 18.63 techo 13.40 | frec  -11 [-20,-0] reglas   84 [74,90] ambas   73 [64,81]
+(nulo) A->A misma variedad (n=4) k=[12, 2, 4, 12]
+   JSD ident 0.402 techo 0.396 | frec  319 [-113,529] reglas   11 [-71,127] ambas  324 [-76,554]
+   bits ident 12.31 techo 12.17 | frec -237 [-1050,509] reglas   65 [-135,546] ambas -206 [-1098,823]
+Italiano->Espanol (emparentadas) (n=4) k=[11, 11, 12, 6]
+   JSD ident 0.822 techo 0.319 | frec   11 [9,15] reglas   27 [26,28] ambas   41 [38,42]
+   bits ident 23.64 techo 13.40 | frec   -8 [-11,-5] reglas  -17 [-23,-10] ambas  -20 [-28,-9]
+Latin->Italiano (madre-hija) (n=4) k=[12, 12, 12, 12]
+   JSD ident 0.905 techo 0.374 | frec   14 [7,23] reglas   29 [28,31] ambas   37 [36,40]
+   bits ident 24.87 techo 14.01 | frec    0 [-1,1] reglas   14 [-7,25] ambas   11 [-11,22]
+Ingles medio->Espanol (lejanas) (n=4) k=[12, 12, 12, 12]
+   JSD ident 0.952 techo 0.319 | frec    8 [6,11] reglas   38 [37,40] ambas   43 [37,45]
+   bits ident 25.26 techo 13.40 | frec   -1 [-5,1] reglas  -56 [-80,-42] ambas  -56 [-78,-45]
+
+estabilidad de reglas (de 12 particiones): [(('suf', 'ol', 'edy'), 12), (('pre', 'd', ''), 11), (('suf', 'o', 'dy'), 9), (('suf', 'Cy', 'ar'), 8), (('pre', 'Co', 'Ce'), 7), (('suf', 'Cor', 'Cdy'), 6), (('pre', 'Co', 'o'), 5), (('gli', 'C', ''), 5), (('suf', 'Cor', 'ar'), 4), (('suf', 'Cy', 'Cdy'), 4), (('gli', 's', ''), 4), (('suf', 'eor', 'edy'), 4), (('pre', 'T', 'ok'), 4), (('pre', 'T', 'C'), 3), (('pre', 'T', 'ot'), 3), (('gli', 'S', 'C'), 3)]
+control + recuperadas: [[('gli', 'o', 'a'), ('suf', 'y', 'ar'), ('suf', 'al', 'edy'), ('suf', 'dy', 'dar'), ('suf', 'd', ''), ('suf', 'ol', 'ar'), ('gli', 'K', 'k'), ('suf', 'Sy', ''), ('gli', 's', ''), ('pre', 'Ce', 'Se'), ('suf', 'ky', 'r')], [('gli', 'o', 'a'), ('suf', 'y', 'ar'), ('gli', 'C', ''), ('gli', 't', 'k'), ('suf', 'ol', 'edy'), ('suf', 'dy', 'dar'), ('gli', 'p', 't'), ('suf', 'ey', 'am'), ('suf', 'd', 's'), ('suf', 'eor', 'om'), ('pre', 'So', '')], [('gli', 'o', 'a'), ('suf', 'y', 'ar'), ('gli', 'C', ''), ('suf', 'ol', 'edy'), ('suf', 'dy', 'dar'), ('pre', 'y', ''), ('gli', 't', 'k'), ('pre', 'k', ''), ('pre', 'do', 'Sa')], [('gli', 'o', 'a'), ('suf', 'y', 'ar'), ('gli', 'C', ''), ('gli', 'e', ''), ('suf', 'ol', 'edy'), ('gli', 't', 'k'), ('suf', 'dy', 'dar'), ('suf', 'al', 'am'), ('gli', 's', ''), ('suf', 'o', 'edy'), ('suf', 'an', 'al'), ('suf', 'm', 'r')]]

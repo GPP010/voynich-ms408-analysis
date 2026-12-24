@@ -1,0 +1,23 @@
+referencias: intra 0 ±0.20 | firme 1.15 ±0.39
+DEBILES (incremento) n=205 media 0.59 | dBIC {'normal': 15.7, 'gamma': 2.3, 'dos': 0.0, 'refs': 321.3, 'firme_despl': 18.4} | dos campanas: 44% en 0.41±0.15, 56% en 0.72±0.41 | refs: 23% intra | firme desplazado -0.58 | Silverman p 0.681 | ajuste a la mezcla de referencias: KS 0.40 p 0.000
+  solo seguros n=146 media 0.70 | dBIC {'normal': 1.8, 'gamma': 0.5, 'dos': 0.0, 'refs': 177.7, 'firme_despl': 8.5} | dos campanas: 29% en 0.50±0.11, 71% en 0.78±0.38 | refs: 8% intra | firme desplazado -0.46 | Silverman p 0.415 | ajuste a la mezcla de referencias: KS 0.42 p 0.000
+  solo r|a n=113 media 0.65 | dBIC {'normal': 4.6, 'gamma': 0.0, 'dos': 2.9, 'refs': 137.1, 'firme_despl': 5.1} | dos campanas: 36% en 0.42±0.14, 64% en 0.78±0.42 | refs: 18% intra | firme desplazado -0.52 | Silverman p 0.718 | ajuste a la mezcla de referencias: KS 0.37 p 0.000
+  sin r|a n=92 media 0.51 | dBIC {'normal': 4.8, 'gamma': 0.0, 'dos': 7.6, 'refs': 185.7, 'firme_despl': 12.4} | dos campanas: 51% en 0.40±0.15, 49% en 0.62±0.37 | refs: 30% intra | firme desplazado -0.64 | Silverman p 0.731 | ajuste a la mezcla de referencias: KS 0.44 p 0.000
+FIRMES (contraste) n=387 media 1.15 | dBIC {'normal': 25.2, 'gamma': 46.3, 'dos': 38.6, 'refs': 0.2, 'firme_despl': 0.0} | dos campanas: 44% en 1.14±0.28, 56% en 1.16±0.46 | refs: 0% intra | firme desplazado +0.00 | Silverman p 0.193
+r.a y s.a, con y sin espacio transcrito n=205 media 0.83 | dBIC {'normal': 13.4, 'gamma': 0.0, 'dos': 6.9, 'refs': 121.5, 'firme_despl': 9.1} | dos campanas: 82% en 0.67±0.31, 18% en 1.54±0.24 | refs: 55% intra | firme desplazado -0.78 | Silverman p 0.841
+l.a y l.k, idem n=176 media 0.45 | dBIC {'normal': 30.9, 'gamma': 5.5, 'dos': 0.0, 'refs': 90.3, 'firme_despl': 48.5} | dos campanas: 63% en 0.28±0.14, 37% en 0.74±0.29 | refs: 85% intra | firme desplazado -1.00 | Silverman p 0.422
+control positivo, mezcla real 47/53 con n=205: deteccion {'silver': 0.98, 'dos<normal,gamma': 1.0, 'refs mejor': 1.0}
+potencia con 0.1 de intra: 1.0
+potencia con 0.2 de intra: 1.0
+potencia con 0.3 de intra: 1.0
+== comparacion directa: misma letra siguiente
+r,s,l|a frente a n,y,d|a: 1.01 (n 148, dudosos 24%) frente a 0.99 (n 41, dudosos 5%) dif +0.03 [-0.07,+0.13]
+  solo seguros: 1.13 (n 112, dudosos 0%) frente a 1.01 (n 39, dudosos 0%) dif +0.12 [+0.01,+0.22]
+l|k frente a y,r,n|k: 0.82 (n 36, dudosos 33%) frente a 0.89 (n 38, dudosos 8%) dif -0.07 [-0.18,+0.04]
+  solo seguros: 0.89 (n 24, dudosos 0%) frente a 0.91 (n 35, dudosos 0%) dif -0.01 [-0.13,+0.10]
+o|l frente a y,l,r|l: 0.73 (n 21, dudosos 52%) frente a 1.07 (n 85, dudosos 7%) dif -0.34 [-0.46,-0.22]
+n,y|a frente a n,y|o: 0.98 (n 36, dudosos 3%) frente a 1.33 (n 292, dudosos 1%) dif -0.35 [-0.45,-0.24]
+r,s,l|a frente a r,s,l|o: 1.01 (n 148, dudosos 24%) frente a 1.22 (n 207, dudosos 7%) dif -0.20 [-0.29,-0.12]
+y|k frente a y|o: 0.85 (n 29, dudosos 10%) frente a 1.39 (n 159, dudosos 1%) dif -0.54 [-0.64,-0.43]
+r,s,l|a frente a firmes: 1.01 (n 148, dudosos 24%) frente a 1.24 (n 592, dudosos 1%) dif -0.23 [-0.30,-0.16]
+base aditiva: debil 0.32, firme 0.25; incrementos 0.64 y 1.00; indice 0.64; n intra con y a la izquierda 97 con n 3

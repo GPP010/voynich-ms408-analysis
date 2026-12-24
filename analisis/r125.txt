@@ -1,0 +1,44 @@
+== Voynich A (27 hojas): AGRUPACION CON ORDEN DEBIL | agrupacion intermedia, orden debil
+   1 agrupacion en la pagina             0.80 ± 0.14 (error, quitando hojas) | Piezas -0.22 a 0.25 | mensaje desde 1.14 | bloques -0.25 a 1.12 | MEDIO
+   2a otro parrafo, misma pagina         0.51 ± 0.13 (error, quitando hojas) | Piezas -0.36 a 0.39 | mensaje desde 0.98 | bloques -0.27 a 1.17 | PLANO
+   2b otra cara o folio del pliego       0.44 ± 0.11 (error, quitando hojas) | Piezas -0.08 a 0.11 | mensaje desde 0.24 | bloques -0.16 a 0.26 | ALTO
+   3a parejas repetidas                  0.57 ± 0.12 (error, quitando hojas) | Piezas -0.19 a 0.17 | mensaje desde 1.50 | bloques 0.25 a 0.61 | 
+   3b trios repetidos                    0.49 ± 0.53 (error, quitando hojas) | Piezas -1.98 a 0.99 | mensaje desde 2.38 | bloques -1.13 a 1.77 | 
+   4a palabras clave por 100 pag.        1.92 ± 3.89 (error, quitando hojas) | Piezas -0.84 a 1.99 | mensaje desde 4.52 | bloques -0.78 a 5.30 | PLANO
+   4b freno del vocabulario %            0.13 ± 1.86 (error, quitando hojas) | Piezas -1.21 a 1.62 | mensaje desde 0.63 | bloques -1.08 a 1.42 | PLANO
+   5 distancia entre repeticiones        0.24 ± 0.05 (error, quitando hojas) | Piezas -0.05 a 0.02 | mensaje desde 0.24 | bloques -0.04 a 0.17 | ALTO
+   6 iguales frente a parecidas          0.21 ± 0.15 (error, quitando hojas) | Piezas -0.30 a 0.30 | mensaje desde 0.45 | bloques -0.27 a 0.66 | 
+   frente a Piezas con habitos de pagina (97,5 %): {'1 agrupacion e': (0.8, 1.01), '2a otro parraf': (0.51, 0.9), '2b otra cara o': (0.44, 0.21), '3a parejas rep': (0.57, 0.14), '3b trios repet': (0.49, 0.57), '4a palabras cl': (1.92, 6.6), '4b freno del v': (0.13, 0.65), '5 distancia en': (0.24, 0.16), '6 iguales fren': (0.21, 0.58)}
+   iguales 0.86, parecidas 0.65 | Heaps [0.73 0.75] tipos [2142, 1280] una vez [0.69 0.72] | parejas y trios vistos/esperados [1533.  1035.4   15.    10.4] | claves vistas/azar/paginas [  3.    0.9 111. ]
+   perfil (renglon, parrafo, pagina, folio, pliego): [2.22 1.08 0.51 0.58 0.33] | por distancia [3.83 3.29 2.44 1.85 1.63 1.43 1.06 1.05 0.99 0.93 0.97]
+   veredicto quitando cada hoja: {'AGRUPACION CON ORDEN DEBIL': 27}
+   ('tope', 0.0025)      0.85    0.49    0.50    0.57    0.49    1.94    0.20    0.25    0.18 AGRUPACION CON ORDEN DEBIL
+   ('tope', 0.01)        0.79    0.58    0.41    0.57    0.49    1.94    0.20    0.23    0.21 AGRUPACION CON ORDEN DEBIL
+   ('bordes', 0)         0.61    0.31    0.48    0.52    0.64    0.81   -0.59    0.21    0.13 AGRUPACION CON ORDEN DEBIL
+   ('sin', 'E')          0.56    0.27    0.39    0.67    0.67    8.56   -2.44    0.28    0.11 AGRUPACION CON ORDEN DEBIL
+   ('solo', 'E')         1.11    0.89    0.61    0.55    0.39   -0.09    0.89    0.22    0.35 AGRUPACION CON ORDEN DEBIL
+   ('sin', 'L')          1.11    0.89    0.61    0.55    0.39   -0.09    0.89    0.22    0.35 AGRUPACION CON ORDEN DEBIL
+   ('solo', 'L')         0.56    0.27    0.39    0.67    0.67    8.56   -2.44    0.28    0.11 AGRUPACION CON ORDEN DEBIL
+== Voynich B (16 hojas): AGRUPACION CON ORDEN DEBIL | agrupacion intermedia, orden debil
+   1 agrupacion en la pagina             0.78 ± 0.09 (error, quitando hojas) | Piezas -0.07 a 0.08 | mensaje desde 0.98 | bloques -0.05 a 1.23 | MEDIO
+   2a otro parrafo, misma pagina         0.77 ± 0.11 (error, quitando hojas) | Piezas -0.12 a 0.10 | mensaje desde 0.81 | bloques -0.08 a 1.25 | MEDIO
+   2b otra cara o folio del pliego       0.32 ± 0.09 (error, quitando hojas) | Piezas -0.05 a 0.06 | mensaje desde 0.09 | bloques -0.12 a 0.10 | ALTO
+   3a parejas repetidas                  0.59 ± 0.10 (error, quitando hojas) | Piezas -0.06 a 0.05 | mensaje desde 1.48 | bloques 0.43 a 0.72 | 
+   3b trios repetidos                    1.02 ± 0.41 (error, quitando hojas) | Piezas -0.52 a 0.21 | mensaje desde 2.63 | bloques 0.16 a 1.70 | 
+   4a palabras clave por 100 pag.       18.40 ± 9.70 (error, quitando hojas) | Piezas -5.87 a 6.62 | mensaje desde 60.87 | bloques -5.37 a 69.71 | PLANO
+   4b freno del vocabulario %            0.32 ± 0.64 (error, quitando hojas) | Piezas -1.53 a 0.82 | mensaje desde 1.75 | bloques -0.96 a 2.63 | PLANO
+   5 distancia entre repeticiones        0.23 ± 0.04 (error, quitando hojas) | Piezas -0.03 a 0.01 | mensaje desde 0.29 | bloques -0.02 a 0.26 | MEDIO
+   6 iguales frente a parecidas          0.32 ± 0.05 (error, quitando hojas) | Piezas -0.10 a 0.13 | mensaje desde 0.40 | bloques -0.07 a 0.75 | 
+   frente a Piezas con habitos de pagina (97,5 %): {'1 agrupacion e': (0.78, 0.81), '2a otro parraf': (0.77, 0.78), '2b otra cara o': (0.32, 0.28), '3a parejas rep': (0.59, 0.11), '3b trios repet': (1.02, 0.42), '4a palabras cl': (18.4, 29.75), '4b freno del v': (0.32, 0.86), '5 distancia en': (0.23, 0.2), '6 iguales fren': (0.32, 0.41)}
+   iguales 0.82, parecidas 0.50 | Heaps [0.71 0.79 0.78] tipos [1395, 951, 2963] una vez [0.66 0.71 0.69] | parejas y trios vistos/esperados [4250.  2814.9   76.    37. ] | claves vistas/azar/paginas [16.   4.8 61. ]
+   perfil (renglon, parrafo, pagina, folio, pliego): [1.61 0.82 0.77 0.45 0.25] | por distancia [2.85 2.36 1.78 1.67 1.61 1.57 1.39 1.15 0.99 0.95 0.94]
+   veredicto quitando cada hoja: {'AGRUPACION CON ORDEN DEBIL': 16}
+   ('tope', 0.0025)      0.82    0.81    0.35    0.59    1.02   18.65    0.35    0.24    0.29 AGRUPACION CON ORDEN DEBIL
+   ('tope', 0.01)        0.75    0.73    0.32    0.59    1.02   18.65    0.35    0.24    0.30 AGRUPACION CON ORDEN DEBIL
+   ('bordes', 0)         0.90    0.86    0.42    0.69    0.93   20.16    0.26    0.28    0.37 AGRUPACION CON ORDEN DEBIL
+   ('sin', 'B2')         0.83    0.84    0.37    0.78    0.98   21.19    0.38    0.23    0.31 AGRUPACION CON ORDEN DEBIL
+   ('solo', 'B2')        0.69    0.62    0.20    0.45    1.01   13.03    0.22    0.25    0.34 AGRUPACION CON ORDEN DEBIL
+   ('sin', 'H2')         0.81    0.78    0.30    0.58    1.05   20.06    0.37    0.24    0.34 AGRUPACION CON ORDEN DEBIL
+   ('solo', 'H2')        0.58    0.66    0.45    0.88    0.11   15.75   -0.00    0.21    0.05 AGRUPACION CON ORDEN DEBIL
+   ('sin', 'S3')         0.67    0.63    0.27    0.49    0.97   14.42    0.18    0.24    0.28 AGRUPACION CON ORDEN DEBIL
+   ('solo', 'S3')        0.87    0.85    0.36    0.76    1.08   26.14    0.41    0.23    0.35 AGRUPACION CON ORDEN DEBIL

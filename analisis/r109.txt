@@ -1,0 +1,35 @@
+
+lugar beta 0.0: {'SOLO CORTE': 47, 'CAIDA CON EL HUECO': 1} {'CAUSA SIN DECIDIR': 47, 'LA DISTANCIA ACTUA': 1}
+   bruto fuerza por tramo [0.98 0.97 0.98 0.99] pendiente 0.02 (de -0.13 a 0.16)
+   limpio fuerza por tramo [1.01 1.   1.01 1.  ] pendiente -0.01 (de -0.18 a 0.17)
+   soltura fuerza por tramo [1.   1.01 1.  ] pendiente -0.01 (de -1.26 a 1.07)
+   ancho del IC de la pendiente limpia 0.41, soltura 3.39; muy ancho/estrecho 1.00
+
+lugar beta -0.35: {'SOLO CORTE': 9, 'CAIDA CON EL HUECO': 39} {'CAUSA SIN DECIDIR': 47, 'LA DISTANCIA ACTUA': 1}
+   bruto fuerza por tramo [1.09 1.   0.92 0.82] pendiente -0.29 (de -0.44 a -0.16)
+   limpio fuerza por tramo [1.15 1.04 0.97 0.85] pendiente -0.34 (de -0.48 a -0.16)
+   soltura fuerza por tramo [1.01 1.01 0.98] pendiente -0.39 (de -1.57 a 0.71)
+   ancho del IC de la pendiente limpia 0.39, soltura 3.38; muy ancho/estrecho 0.75
+
+lugar beta -0.7: {'CAIDA CON EL HUECO': 48} {'CAUSA SIN DECIDIR': 40, 'LA DISTANCIA ACTUA': 8}
+   bruto fuerza por tramo [1.22 1.03 0.88 0.64] pendiente -0.61 (de -0.77 a -0.50)
+   limpio fuerza por tramo [1.3  1.09 0.95 0.69] pendiente -0.70 (de -0.84 a -0.57)
+   soltura fuerza por tramo [1.02 0.99 0.95] pendiente -0.82 (de -2.11 a 0.34)
+   ancho del IC de la pendiente limpia 0.41, soltura 3.37; muy ancho/estrecho 0.53
+
+pareja beta -0.35: {'CAIDA CON EL HUECO': 42, 'SOLO CORTE': 6} {'CAUSA SIN DECIDIR': 46, 'LA DISTANCIA ACTUA': 1, 'LA DISTANCIA NO ACTUA': 1}
+   bruto fuerza por tramo [1.14 0.98 0.91 0.82] pendiente -0.33 (de -0.46 a -0.20)
+   limpio fuerza por tramo [1.21 1.03 0.95 0.85] pendiente -0.40 (de -0.57 a -0.23)
+   soltura fuerza por tramo [1.   1.01 1.  ] pendiente -0.00 (de -1.16 a 1.08)
+   ancho del IC de la pendiente limpia 0.41, soltura 3.42; muy ancho/estrecho 0.71
+
+pareja beta -0.7: {'CAIDA CON EL HUECO': 48} {'CAUSA SIN DECIDIR': 46, 'LA DISTANCIA ACTUA': 1, 'LA DISTANCIA NO ACTUA': 1}
+   bruto fuerza por tramo [1.31 1.   0.86 0.67] pendiente -0.65 (de -0.77 a -0.52)
+   limpio fuerza por tramo [1.44 1.09 0.92 0.7 ] pendiente -0.79 (de -1.00 a -0.64)
+   soltura fuerza por tramo [1.   1.01 1.  ] pendiente 0.02 (de -1.09 a 0.99)
+   ancho del IC de la pendiente limpia 0.41, soltura 3.39; muy ancho/estrecho 0.50
+
+o- ante horca, B, anchos barajados: % por cuartil [74.5 73.7 70.6 75.2] n [220. 213. 218. 210.] error tipico de la diferencia 4.0 puntos
+dudoso inventado (sin diferencia): fuerzas [1.02 0.86] n (369, 738) anchos [0.83 0.89] error tipico de la diferencia 0.12
+qo tras -y, inventado, beta 0.0 : log razon por tramo [1.66 1.71 1.69 1.7 ] pendiente 0.04 (de -0.65 a 0.57) {'SOLO CORTE': 21, 'NO CONCLUYENTE': 3}
+qo tras -y, inventado, beta -0.7 : log razon por tramo [2.17 1.89 1.6  1.15] pendiente -1.20 (de -1.80 a -0.57) {'CAIDA CON EL HUECO': 22, 'SOLO CORTE': 2}

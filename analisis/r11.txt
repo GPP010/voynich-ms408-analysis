@@ -1,0 +1,57 @@
+1) TRANSFERENCIA EXTERNA: reglas aprendidas en Botanica, aplicadas a Farmaceutica A (seccion y paginas nunca usadas)
+  -> Recetas B: JSD ident 0.570 reglas 0.500 techo 0.347 = 31% | bits 14.92 14.32 12.20 = 22%
+  -> Balnearia B: JSD ident 0.601 reglas 0.499 techo 0.216 = 27% | bits 13.81 12.44 10.18 = 38%
+
+2) PALABRAS NUEVAS: formas generadas que no estan en A ni en B de entreno; cuantas existen en B reservado / en cualquier B
+  B reservado: reglas 2.5% de 770; reglas al azar con finales frecuentes de B 0.9%; p=0.003
+  cualquier B: reglas 18.7% de 770; reglas al azar con finales frecuentes de B 7.0%; p=0.003
+
+3) RAIZ A RAIZ: correlacion de Spearman entre frecuencia A(raiz+X) y B(raiz+Y); puesto de Y entre los finales posibles
+  suf ol->edy: raices=185 rho=0.60 (p=0.002); sin cambiar rho=0.50; puesto 1/29; mejores [('edy', 0.6), ('eey', 0.58), ('ey', 0.54), ('or', 0.53)]
+  suf o->dy: raices=137 rho=0.31 (p=0.002); sin cambiar rho=0.38; puesto 12/29; mejores [('ey', 0.56), ('eey', 0.53), ('edy', 0.53), ('or', 0.48)]
+  suf Cor->ar: raices=41 rho=0.82 (p=0.002); sin cambiar rho=0.67; puesto 1/30; mejores [('ar', 0.82), ('Cdy', 0.71), ('Cey', 0.71), ('al', 0.7)]
+  pre d->(nada): raices=224 rho=0.58 (p=0.002); sin cambiar rho=0.57; puesto 1/20; mejores [('(nada)', 0.58), ('l', 0.52), ('ol', 0.51), ('lk', 0.51)]
+  pre Co->o: raices=181 rho=0.51 (p=0.002); sin cambiar rho=0.42; puesto 1/21; mejores [('o', 0.51), ('S', 0.48), ('(nada)', 0.47), ('qo', 0.47)]
+  suf Cy->Cdy: raices=100 rho=0.54 (p=0.002); sin cambiar rho=0.45; puesto 7/30; mejores [('ar', 0.69), ('eey', 0.63), ('ain', 0.61), ('am', 0.58)]
+  pre T->C: raices=63 rho=0.52 (p=0.002); sin cambiar rho=0.54; puesto 10/21; mejores [('ot', 0.67), ('k', 0.64), ('Ce', 0.63), ('S', 0.62)]
+  suf ey->dy: raices=175 rho=0.53 (p=0.002); sin cambiar rho=0.67; puesto 6/29; mejores [('edy', 0.65), ('ol', 0.6), ('or', 0.56), ('eey', 0.56)]
+  suf Cy->ar: raices=100 rho=0.69 (p=0.002); sin cambiar rho=0.45; puesto 1/30; mejores [('ar', 0.69), ('eey', 0.63), ('ain', 0.61), ('am', 0.58)]
+  suf eor->edy: raices=48 rho=0.55 (p=0.002); sin cambiar rho=0.46; puesto 4/30; mejores [('ol', 0.63), ('eey', 0.63), ('eo', 0.59), ('edy', 0.55)]
+  suf d->dy: raices=100 rho=0.36 (p=0.004); sin cambiar rho=0.27; puesto 6/29; mejores [('l', 0.52), ('r', 0.44), ('ky', 0.43), ('kar', 0.42)]
+
+4) -ol y -edy por raiz: apariciones (por 10 000 palabras)
+  C    A: ol   272 edy    0 | B: ol    29 edy  188
+  S    A: ol   128 edy    0 | B: ol    38 edy  104
+  qok  A: ol    29 edy    0 | B: ol    29 edy  118
+  ok   A: ol    28 edy    0 | B: ol     9 edy   72
+  ot   A: ol    38 edy    0 | B: ol     3 edy   66
+  k    A: ol    30 edy    0 | B: ol     6 edy   38
+  t    A: ol    15 edy    0 | B: ol    12 edy   26
+  d    A: ol    55 edy    0 | B: ol    12 edy    0
+  T    A: ol    58 edy    0 | B: ol     0 edy   12
+  K    A: ol    18 edy    0 | B: ol     3 edy    3
+  Ce   A: ol    33 edy    0 | B: ol    26 edy    6
+  Se   A: ol    21 edy    0 | B: ol    12 edy   23
+  yk   A: ol    11 edy    0 | B: ol     3 edy   26
+  l    A: ol     1 edy    0 | B: ol     3 edy    0
+  daiin/aiin  A 486/48  B 211/205
+  dain/ain  A 102/3  B 32/35
+  dar/ar  A 85/25  B 142/176
+  dal/al  A 54/15  B 64/40
+  dor/or  A 45/73  B 17/199
+  dol/ol  A 55/75  B 12/104
+
+5) CONTINUO O DOS BLOQUES: % de palabras en -edy por pagina (paginas con 40+ palabras)
+  Botanica     A n= 95 min 0.0 mediana 0.0 max 1.6 | paginas en 2-6%: 0
+  Botanica     B n= 32 min 3.3 mediana 11.5 max 37.1 | paginas en 2-6%: 5
+  Botanica     - n=  1 min 11.1 mediana 11.1 max 11.1 | paginas en 2-6%: 0
+  Farmaceutica A n= 16 min 0.0 mediana 0.0 max 2.4 | paginas en 2-6%: 2
+  Recetas      A n=  2 min 0.5 mediana 1.1 max 1.1 | paginas en 2-6%: 0
+  Recetas      B n= 23 min 7.5 mediana 14.1 max 29.0 | paginas en 2-6%: 0
+  Balnearia    B n= 19 min 10.4 mediana 27.7 max 36.4 | paginas en 2-6%: 0
+  Solo texto   A n=  1 min 0.0 mediana 0.0 max 0.0 | paginas en 2-6%: 0
+  Solo texto   B n=  5 min 3.6 mediana 14.3 max 21.4 | paginas en 2-6%: 1
+  Cosmologica  B n=  3 min 8.3 mediana 11.9 max 15.9 | paginas en 2-6%: 0
+  Cosmologica  - n=  2 min 0.0 mediana 3.6 max 3.6 | paginas en 2-6%: 1
+  Astronomica  - n=  3 min 0.0 mediana 0.0 max 2.3 | paginas en 2-6%: 1
+  por mano en Botanica B: {'2': 13.4, '3': 8.8, '5': 17.6}

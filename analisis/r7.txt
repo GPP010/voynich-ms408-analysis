@@ -1,0 +1,19 @@
+Voy A beta=1.0: union real 0.191 / simulada 0.209; MI palabra real 5.736 / simulada 5.693
+Voy A beta=1.35: union real 0.191 / simulada 0.262; MI palabra real 5.736 / simulada 5.673
+Voy A beta=1.7: union real 0.191 / simulada 0.317; MI palabra real 5.736 / simulada 5.687
+Voy A beta=2.1: union real 0.191 / simulada 0.366; MI palabra real 5.736 / simulada 5.706
+Voy B beta=1.0: union real 0.267 / simulada 0.270; MI palabra real 4.812 / simulada 4.723
+Voy B beta=1.35: union real 0.267 / simulada 0.354; MI palabra real 4.812 / simulada 4.751
+Voy B beta=1.7: union real 0.267 / simulada 0.418; MI palabra real 4.812 / simulada 4.767
+Voy B beta=2.1: union real 0.267 / simulada 0.474; MI palabra real 4.812 / simulada 4.770
+rotulos planta: en Botanica 0.381 en muestra igual de Balnearia+Recetas 0.382
+rotulos f n 189 long 5.93 unicos long 5-8: 0.53 135
+rotulos c n 36 long 6.94 unicos long 5-8: 0.9 29
+texto farm. long 5-8 unicos 0.18 tipos: 0.37
+recipientes: ['otorchety', 'otaldy', 'ofyskydal', 'okalyd', 'otoram', 'daramdal', 'okchshy', 'ykyd', 'ykocfhy', 'odory', 'otold', 'korainy', 'okain', 'yorain', 'choeesy', 'otory', 'opaloiiry', 'okoraldy', 'koeeorain', 'okaradag', 'oparal', 'tsholdy', 'yteoldy', 'okaramy', 'okoldody', 'darolaly', 'oralas', 'daarod', 'okolaly', 'ddardsh', 'kodaiig', 'loeekadag', 'porshols', 'soaimy', 'okolky', 'keoraiiin']
+coma= ' ' n 34863 h2 2.236
+coma= '' n 32403 h2 2.254
+Latin cifra real coincidencia de clave entre mitades 18 /18
+Latin Voynich B coincidencia de clave entre mitades 1 /18
+Italiano cifra real coincidencia de clave entre mitades 18 /18
+Italiano Voynich B coincidencia de clave entre mitades 7 /18

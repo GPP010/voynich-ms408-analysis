@@ -1,0 +1,33 @@
+
+corte eva
+  recipientes            nuevas 27/30  -0.73 desv. p=0.0005
+  plantas                nuevas 79/128  -0.73 desv. p=0.0005
+  zodiaco                nuevas 124/239  -0.42 desv. p=0.0005
+  balnearia              nuevas 33/85  -0.44 desv. p=0.0115
+  astronomia             nuevas 54/84  -0.31 desv. p=0.0240
+  nuevas de Botanica A   nuevas 955/955  -0.26 desv. p=0.0005
+
+corte tercios
+  recipientes            nuevas 27/30  -0.12 desv. p=0.2699
+  plantas                nuevas 79/128  -0.61 desv. p=0.0005
+  zodiaco                nuevas 124/239  -0.33 desv. p=0.0020
+  balnearia              nuevas 33/85  -0.18 desv. p=0.1539
+  astronomia             nuevas 54/84  -0.44 desv. p=0.0020
+  nuevas de Botanica A   nuevas 955/955  -0.22 desv. p=0.0005
+
+corte mitades
+  recipientes            nuevas 27/30  -0.58 desv. p=0.0035
+  plantas                nuevas 79/128  -0.57 desv. p=0.0005
+  zodiaco                nuevas 124/239  -0.35 desv. p=0.0005
+  balnearia              nuevas 33/85  -0.35 desv. p=0.0395
+  astronomia             nuevas 54/84  -0.58 desv. p=0.0010
+  nuevas de Botanica A   nuevas 955/955  -0.28 desv. p=0.0005
+
+% de palabras nuevas de 5-8 signos que son dos palabras frecuentes (>=5 casos, >=2 signos) pegadas, igualando longitud con las de referencia
+  recipientes            n=27 41% | referencia 38% (95 %: 19-56)
+  plantas                n=79 42% | referencia 38% (95 %: 28-48)
+  zodiaco                n=124 49% | referencia 38% (95 %: 31-47)
+  balnearia              n=33 55% | referencia 37% (95 %: 21-55)
+  astronomia             n=54 26% | referencia 38% (95 %: 26-52)
+  nuevas de Botanica A   n=955 37% | referencia 37% (95 %: 34-40)
+recipientes: [('otorCety', ['otor+Cety']), ('okalyd', []), ('otoram', ['ot+oram']), ('daramdal', ['daram+dal']), ('okCSy', []), ('ykoFy', []), ('odory', ['od+ory']), ('otold', []), ('korainy', []), ('yorain', []), ('Coeesy', []), ('okoraldy', ['okor+aldy']), ('okaradag', []), ('oparal', ['opar+al']), ('tSoldy', ['tSo+ldy']), ('yteoldy', []), ('okaramy', []), ('okoldody', ['okol+dody']), ('darolaly', []), ('oralas', ['oral+as']), ('daarod', []), ('okolaly', ['okol+aly']), ('ddardS', []), ('kodaiig', []), ('porSols', []), ('soaimy', []), ('okolky', ['ok+olky'])]

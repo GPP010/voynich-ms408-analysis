@@ -1,0 +1,48 @@
+A 1 Botanica f21v {'lin': 8, 'pal': 58, 'deb': 6, 'deb_dud': 1, 'fir': 8, 'rs_aiin': 0, 'y_daiin': 1, 'd_ini': 0}
+A 1 Botanica f54v {'lin': 16, 'pal': 93, 'deb': 6, 'deb_dud': 2, 'fir': 13, 'rs_aiin': 1, 'y_daiin': 0, 'd_ini': 2}
+A 1 Botanica f1v {'lin': 10, 'pal': 92, 'deb': 10, 'deb_dud': 6, 'fir': 4, 'rs_aiin': 0, 'y_daiin': 0, 'd_ini': 0}
+A 1 Botanica f23v {'lin': 12, 'pal': 95, 'deb': 4, 'deb_dud': 2, 'fir': 14, 'rs_aiin': 0, 'y_daiin': 0, 'd_ini': 0}
+A 1 Botanica f51r {'lin': 15, 'pal': 89, 'deb': 4, 'deb_dud': 1, 'fir': 16, 'rs_aiin': 0, 'y_daiin': 0, 'd_ini': 1}
+A 1 Farmaceutica f101r {'lin': 10, 'pal': 227, 'deb': 12, 'deb_dud': 2, 'fir': 43, 'rs_aiin': 5, 'y_daiin': 4, 'd_ini': 2}
+A 1 Farmaceutica f89v2 {'lin': 12, 'pal': 165, 'deb': 10, 'deb_dud': 2, 'fir': 29, 'rs_aiin': 5, 'y_daiin': 4, 'd_ini': 1}
+A 1 Farmaceutica f99r {'lin': 18, 'pal': 158, 'deb': 9, 'deb_dud': 3, 'fir': 29, 'rs_aiin': 2, 'y_daiin': 5, 'd_ini': 1}
+A 1 Farmaceutica f102v2 {'lin': 17, 'pal': 168, 'deb': 9, 'deb_dud': 4, 'fir': 36, 'rs_aiin': 3, 'y_daiin': 0, 'd_ini': 1}
+A 1 Farmaceutica f89r2 {'lin': 14, 'pal': 212, 'deb': 8, 'deb_dud': 2, 'fir': 47, 'rs_aiin': 5, 'y_daiin': 5, 'd_ini': 3}
+A 1 Solo texto f1r {'lin': 28, 'pal': 215, 'deb': 6, 'deb_dud': 1, 'fir': 39, 'rs_aiin': 1, 'y_daiin': 4, 'd_ini': 4}
+A 3 Recetas f58v {'lin': 39, 'pal': 375, 'deb': 40, 'deb_dud': 14, 'fir': 88, 'rs_aiin': 6, 'y_daiin': 1, 'd_ini': 3}
+A 3 Recetas f58r {'lin': 41, 'pal': 378, 'deb': 39, 'deb_dud': 14, 'fir': 65, 'rs_aiin': 5, 'y_daiin': 3, 'd_ini': 0}
+B 2 Balnearia f80v {'lin': 44, 'pal': 376, 'deb': 21, 'deb_dud': 6, 'fir': 155, 'rs_aiin': 2, 'y_daiin': 3, 'd_ini': 0}
+B 2 Balnearia f76v {'lin': 41, 'pal': 400, 'deb': 16, 'deb_dud': 7, 'fir': 147, 'rs_aiin': 7, 'y_daiin': 5, 'd_ini': 2}
+B 2 Balnearia f78r {'lin': 41, 'pal': 290, 'deb': 16, 'deb_dud': 7, 'fir': 102, 'rs_aiin': 4, 'y_daiin': 5, 'd_ini': 2}
+B 2 Balnearia f79v {'lin': 42, 'pal': 356, 'deb': 11, 'deb_dud': 5, 'fir': 166, 'rs_aiin': 4, 'y_daiin': 1, 'd_ini': 2}
+B 2 Balnearia f80r {'lin': 43, 'pal': 436, 'deb': 11, 'deb_dud': 6, 'fir': 189, 'rs_aiin': 2, 'y_daiin': 2, 'd_ini': 0}
+B 2 Botanica f34r {'lin': 15, 'pal': 149, 'deb': 17, 'deb_dud': 5, 'fir': 33, 'rs_aiin': 3, 'y_daiin': 2, 'd_ini': 0}
+B 2 Botanica f39v {'lin': 14, 'pal': 146, 'deb': 17, 'deb_dud': 2, 'fir': 34, 'rs_aiin': 9, 'y_daiin': 0, 'd_ini': 2}
+B 2 Botanica f39r {'lin': 16, 'pal': 157, 'deb': 14, 'deb_dud': 2, 'fir': 33, 'rs_aiin': 8, 'y_daiin': 1, 'd_ini': 1}
+B 2 Botanica f40v {'lin': 19, 'pal': 105, 'deb': 13, 'deb_dud': 2, 'fir': 34, 'rs_aiin': 2, 'y_daiin': 3, 'd_ini': 0}
+B 2 Botanica f55v {'lin': 12, 'pal': 105, 'deb': 13, 'deb_dud': 5, 'fir': 36, 'rs_aiin': 6, 'y_daiin': 1, 'd_ini': 1}
+B 2 Cosmologica f86v3 {'lin': 36, 'pal': 281, 'deb': 24, 'deb_dud': 8, 'fir': 92, 'rs_aiin': 9, 'y_daiin': 4, 'd_ini': 0}
+B 2 Cosmologica f85r2 {'lin': 22, 'pal': 108, 'deb': 10, 'deb_dud': 6, 'fir': 31, 'rs_aiin': 7, 'y_daiin': 0, 'd_ini': 1}
+B 2 Cosmologica f86v4 {'lin': 5, 'pal': 49, 'deb': 7, 'deb_dud': 3, 'fir': 14, 'rs_aiin': 2, 'y_daiin': 1, 'd_ini': 1}
+B 2 Solo texto f86v5 {'lin': 39, 'pal': 390, 'deb': 53, 'deb_dud': 10, 'fir': 102, 'rs_aiin': 17, 'y_daiin': 2, 'd_ini': 2}
+B 2 Solo texto f86v6 {'lin': 45, 'pal': 490, 'deb': 44, 'deb_dud': 18, 'fir': 143, 'rs_aiin': 12, 'y_daiin': 0, 'd_ini': 2}
+B 2 Solo texto f76r {'lin': 47, 'pal': 561, 'deb': 26, 'deb_dud': 10, 'fir': 205, 'rs_aiin': 7, 'y_daiin': 4, 'd_ini': 3}
+B 2 Solo texto f85r1 {'lin': 35, 'pal': 347, 'deb': 21, 'deb_dud': 8, 'fir': 119, 'rs_aiin': 8, 'y_daiin': 2, 'd_ini': 1}
+B 3 Botanica f94v {'lin': 12, 'pal': 97, 'deb': 6, 'deb_dud': 3, 'fir': 34, 'rs_aiin': 1, 'y_daiin': 1, 'd_ini': 1}
+B 3 Botanica f95v1 {'lin': 13, 'pal': 118, 'deb': 6, 'deb_dud': 4, 'fir': 36, 'rs_aiin': 2, 'y_daiin': 1, 'd_ini': 0}
+B 3 Botanica f94r {'lin': 9, 'pal': 79, 'deb': 5, 'deb_dud': 3, 'fir': 26, 'rs_aiin': 0, 'y_daiin': 0, 'd_ini': 1}
+B 3 Botanica f95v2 {'lin': 7, 'pal': 60, 'deb': 2, 'deb_dud': 0, 'fir': 22, 'rs_aiin': 2, 'y_daiin': 1, 'd_ini': 2}
+B 3 Botanica f95r1 {'lin': 11, 'pal': 102, 'deb': 0, 'deb_dud': 0, 'fir': 40, 'rs_aiin': 0, 'y_daiin': 1, 'd_ini': 1}
+B 3 Recetas f113v {'lin': 49, 'pal': 502, 'deb': 62, 'deb_dud': 22, 'fir': 165, 'rs_aiin': 12, 'y_daiin': 1, 'd_ini': 5}
+B 3 Recetas f105v {'lin': 38, 'pal': 399, 'deb': 55, 'deb_dud': 5, 'fir': 107, 'rs_aiin': 11, 'y_daiin': 7, 'd_ini': 2}
+B 3 Recetas f104v {'lin': 44, 'pal': 477, 'deb': 53, 'deb_dud': 14, 'fir': 164, 'rs_aiin': 11, 'y_daiin': 3, 'd_ini': 1}
+B 3 Recetas f111r {'lin': 54, 'pal': 624, 'deb': 53, 'deb_dud': 18, 'fir': 200, 'rs_aiin': 11, 'y_daiin': 4, 'd_ini': 6}
+B 3 Recetas f113r {'lin': 51, 'pal': 529, 'deb': 52, 'deb_dud': 17, 'fir': 151, 'rs_aiin': 14, 'y_daiin': 2, 'd_ini': 2}
+B 4 Cosmologica fRos {'lin': 11, 'pal': 39, 'deb': 2, 'deb_dud': 2, 'fir': 12, 'rs_aiin': 0, 'y_daiin': 1, 'd_ini': 0}
+B 5 Botanica f48v {'lin': 11, 'pal': 128, 'deb': 8, 'deb_dud': 3, 'fir': 25, 'rs_aiin': 3, 'y_daiin': 1, 'd_ini': 0}
+B 5 Botanica f48r {'lin': 9, 'pal': 89, 'deb': 5, 'deb_dud': 0, 'fir': 20, 'rs_aiin': 1, 'y_daiin': 0, 'd_ini': 1}
+B 5 Botanica f66v {'lin': 13, 'pal': 114, 'deb': 5, 'deb_dud': 0, 'fir': 17, 'rs_aiin': 0, 'y_daiin': 2, 'd_ini': 0}
+B 5 Botanica f41v {'lin': 7, 'pal': 65, 'deb': 2, 'deb_dud': 1, 'fir': 23, 'rs_aiin': 1, 'y_daiin': 2, 'd_ini': 1}
+B 5 Botanica f57r {'lin': 11, 'pal': 87, 'deb': 2, 'deb_dud': 0, 'fir': 17, 'rs_aiin': 0, 'y_daiin': 1, 'd_ini': 0}
+B 5 Solo texto f66r {'lin': 32, 'pal': 294, 'deb': 13, 'deb_dud': 5, 'fir': 52, 'rs_aiin': 1, 'y_daiin': 3, 'd_ini': 2}
+B ? Recetas f115r {'lin': 45, 'pal': 461, 'deb': 39, 'deb_dud': 5, 'fir': 147, 'rs_aiin': 4, 'y_daiin': 2, 'd_ini': 2}

@@ -1,0 +1,6 @@
+todos: razon 0.34, pendiente prevista -0.11, propia -0.61
+quitando un folio, razon distancia/habito de 0.07 (sin f104r, 0.13) a 0.65 (sin f105v, -0.26)
+folios que la suben de 1/3: [('f108r', 0.33), ('f111r', 0.35), ('f75r', 0.35), ('f8r', 0.36), ('f56r', 0.36), ('f48v', 0.39), ('f58v', 0.41), ('f1v', 0.41), ('f58r', 0.42), ('f76r', 0.53), ('f76v', 0.54), ('f1r', 0.62), ('f105v', 0.65)]
+Voynich ({'primera': {'sd': 0, 'rk': 0, 'rt': 0}, 'interior': {'sd': 0, 'rk': 0, 'rt': 0}, 'ultima': {'sd': 0, 'rk': 0, 'rt': 0}}, {'primera': 1946, 'interior': 6546, 'ultima': 1781}) []
+sin c {'primera': {'sd': 1, 'rk': 0, 'rt': 0}, 'interior': {'sd': 2, 'rk': 0, 'rt': 0}, 'ultima': {'sd': 0, 'rk': 0, 'rt': 0}} [('CpCesd', 1), ('Csdy', 1), ('orCsdy', 1)] []
+con c {'primera': {'sd': 0, 'rk': 0, 'rt': 0}, 'interior': {'sd': 6, 'rk': 1, 'rt': 0}, 'ultima': {'sd': 1, 'rk': 0, 'rt': 0}} [('opCsd', 1), ('dpCsdar', 1), ('Cesd', 1), ('oteeesd', 1), ('ykCsdaiin', 1), ('Csd', 1), ('Tesdy', 1)] [('ekorkCy', 1)]

@@ -1,0 +1,53 @@
+dudosos    L -0.41 | parejas de A-G: media +0.00 desv 0.25 min -0.70 max +0.64 | parejas tan extremas o mas: 31 de 231
+m_cierre   L +0.08 | parejas de A-G: media -0.25 desv 0.89 min -3.86 max +1.32 | parejas tan extremas o mas: 217 de 231
+horca_1a   L +0.42 | parejas de A-G: media -0.03 desv 0.40 min -1.05 max +0.85 | parejas tan extremas o mas: 70 de 231
+d_inicial  L -1.45 | parejas de A-G: media +0.01 desv 0.47 min -1.04 max +1.42 | parejas tan extremas o mas: 0 de 231
+raros      L +0.19 | parejas de A-G: media -0.03 desv 0.25 min -0.50 max +0.61 | parejas tan extremas o mas: 128 de 231
+
+d- por hoja: A1 +0.54(90) A2 -0.14(74) A3 -0.84(78) A4 -0.39(50) B1 -0.19(60) B2 -0.47(80) B3 +0.71(61) B4 +0.57(31) C1 -0.14(91) C2 +0.20(87) C3 +0.66(89) C4 -0.71(89) D1 +1.63(71) D3 +0.50(81) D4 -0.25(68) E3 -0.57(66) E4 +1.03(64) F2 -0.94(111) F4 +0.02(67) G1 +0.14(113) G3 -1.04(67) G4 +0.36(51)
+   L {'O1': '-1.77', 'Q1': '-1.02'}
+   P {'O2': '-0.78', 'S1': '-0.99', 'S2': '-1.45'}
+   H2 {'D2': '-1.52', 'E1': '-1.67', 'E2': '-2.14', 'F3': '-1.55', 'G2': '-1.87'}
+por raiz, % con d- (casos), E | L | P | Botanica B
+   aiin 94 (306) | 89 (9) | 78 (95) | 48 (77)
+   Col 2 (168) | 12 (8) | 0 (35) | 0 (6)
+   Cor 7 (121) | 0 (5) | 0 (20) | 0 (4)
+   y 76 (84) | 0 (1) | 100 (8) | 78 (23)
+   ol 51 (49) | 25 (8) | 34 (41) | 0 (15)
+   Cy 18 (84) | 50 (2) | 0 (3) | 0 (6)
+   or 48 (46) | 0 (6) | 22 (32) | 5 (39)
+   Sol 0 (70) | 0 (7) | 0 (7) | 0 (8)
+   Cey 6 (52) | 0 (1) | 0 (19) | 0 (12)
+   ar 80 (55) | 67 (3) | 80 (15) | 46 (68)
+   ain 100 (52) | 100 (2) | 70 (10) | 27 (11)
+   al 86 (35) | 100 (2) | 84 (25) | 64 (14)
+   So 6 (48) | 0 (1) | 0 (7) | 0 (1)
+   Ceol 6 (17) | 0 (6) | 0 (33) | 0 (5)
+
+efecto de la letra anterior en A-G (log-razon frente a y): {'y': 0.0, 'l': -0.3, 'n': -0.92, 'r': -1.84, 's': -3.32}
+   E: pendiente de la regla 1.28 ± 0.12 (1 = como en A-G)
+   L: pendiente de la regla 1.47 ± 0.86 (1 = como en A-G)
+   P: pendiente de la regla 2.01 ± 0.25 (1 = como en A-G)
+   H2: pendiente de la regla 2.83 ± 0.30 (1 = como en A-G)
+   B2: pendiente de la regla 2.00 ± 0.21 (1 = como en A-G)
+   S3: pendiente de la regla 2.31 ± 0.21 (1 = como en A-G)
+  d- sin ultima palabra ni raices C/S {'L': '-1.82±0.54 (43)', 'P': '-1.00±0.36 (285)', 'H2': '-1.86±0.30 (333)'}
+  d- solo raices C/S {'L': '-0.18±0.81 (62)', 'P': '-4.01±2.02 (238)', 'H2': '-2.39±0.97 (206)'}
+  d- raiz aiin/ain {'L': '-1.55±1.10 (11)', 'P': '-1.79±0.40 (105)', 'H2': '-3.10±0.39 (88)'}
+
+hojas por nota de piezas: [('G3', 0.47), ('C1', 0.35), ('G4', 0.3), ('A3', 0.19), ('C2', 0.12), ('E3', 0.07)] 
+hojas por nota de habitos: [('G3', 1.2), ('A3', 1.04), ('E3', 0.47), ('C4', 0.46), ('B2', 0.46), ('F2', 0.43)]
+por hojas: r=+0.46 p=0.012
+  sin G3 r=+0.32
+distancia de f51/f54 en piezas: a A-G 0.89, a O+Q 0.82, a Farmaceutica 0.93
+  hoja A2 {'dudosos': '+0.20±0.32', 'm_cierre': '-3.25±2.25', 'horca_1a': '-0.75±0.55', 'd_inicial': '-0.14±0.61', 'raros': '-0.18±0.37'}
+  hoja A3 {'dudosos': '-0.29±0.32', 'm_cierre': '+1.10±0.65', 'horca_1a': '-0.13±0.53', 'd_inicial': '-0.84±0.62', 'raros': '-0.04±0.32'}
+  hoja G3 {'dudosos': '-0.13±0.33', 'm_cierre': '+1.27±0.63', 'horca_1a': '+0.60±0.55', 'd_inicial': '-1.04±0.56', 'raros': '-0.27±0.35'}
+  hoja D1 {'dudosos': '+0.23±0.32', 'm_cierre': '-1.34±1.12', 'horca_1a': '-0.04±0.56', 'd_inicial': '+1.63±0.57', 'raros': '-0.55±0.45'}
+  eje A-G (0) -> Botanica B (1) en habitos: L 0.62 ± 0.22
+  eje A-G (0) -> Botanica B (1) en habitos: P 0.47 ± 0.15
+
+piezas sin d- ni extremos de renglon frente a habitos, por hoja: r=+0.35 p=0.056; puesto de G3 en esas piezas 1, en habitos 1
+  sin G3 r=+0.17
+  solo d- frente a esas piezas r=-0.29
+  L por folio, d- observado/esperado: {'f87': (5, 7.7, 25), 'f90': (5, 11.7, 36), 'f93': (7, 8.3, 25), 'f96': (4, 6.7, 19)}

@@ -1,0 +1,69 @@
+== raices de f58: observado, esperado si nada cambia, esperado si solo se borra -edy
+  *       q_edy 0.08  obs  204  igual  123.1  borrado  132.7
+  (nada)  q_edy 0.00  obs   89  igual   82.0  borrado   95.3
+  C       q_edy 0.23  obs   52  igual   64.9  borrado   58.3
+  qok     q_edy 0.22  obs   51  igual   62.2  borrado   56.8
+  ot      q_edy 0.19  obs   27  igual   43.9  borrado   41.6
+  ok      q_edy 0.15  obs   44  igual   41.5  borrado   41.2
+  S       q_edy 0.28  obs   27  igual   35.5  borrado   30.0
+  d       q_edy 0.01  obs   32  igual   21.7  borrado   25.1
+  qot     q_edy 0.19  obs    9  igual   20.0  borrado   18.9
+  lk      q_edy 0.19  obs    0  igual   17.3  borrado   16.3
+  k       q_edy 0.22  obs   12  igual   16.0  borrado   14.6
+  lC      q_edy 0.45  obs    1  igual    9.2  borrado    5.9
+  s       q_edy 0.00  obs    5  igual    8.5  borrado    9.9
+  t       q_edy 0.17  obs   13  igual    8.0  borrado    7.8
+  r       q_edy 0.00  obs    0  igual    7.4  borrado    8.7
+  olk     q_edy 0.25  obs    4  igual    7.3  borrado    6.4
+  Ced     q_edy 0.00  obs    1  igual    6.5  borrado    7.5
+  l       q_edy 0.00  obs    1  igual    5.8  borrado    6.8
+  qokC    q_edy 0.33  obs    1  igual    5.2  borrado    4.1
+  opC     q_edy 0.37  obs    3  igual    5.2  borrado    3.8
+  CK      q_edy 0.05  obs    0  igual    5.0  borrado    5.5
+  yk      q_edy 0.22  obs   16  igual    4.7  borrado    4.3
+  ol      q_edy 0.04  obs    7  igual    4.7  borrado    5.2
+  q       q_edy 0.00  obs    1  igual    4.3  borrado    5.0
+  qo      q_edy 0.24  obs    6  igual    4.0  borrado    3.5
+  yt      q_edy 0.22  obs   10  igual    4.0  borrado    3.6
+== familias de terminacion, % de todas las palabras
+  edy   f58:  0.8 Q2:  8.8 Rec: 14.5 Bot2: 13.4 Baln: 25.6 O-S:  0.4 A-G:  0.1
+  ey    f58:  4.7 Q2:  2.6 Rec:  5.4 Bot2:  3.5 Baln:  7.5 O-S:  6.8 A-G:  4.3
+  eey   f58:  2.8 Q2:  2.3 Rec:  7.7 Bot2:  2.3 Baln:  4.6 O-S:  6.5 A-G:  2.4
+  y     f58: 17.5 Q2: 13.3 Rec:  8.1 Bot2: 12.8 Baln: 11.4 O-S:  9.3 A-G: 19.8
+  dy    f58:  3.2 Q2: 10.2 Rec:  2.6 Bot2:  8.6 Baln:  4.1 O-S:  2.0 A-G:  2.9
+  ody   f58:  1.9 Q2:  3.6 Rec:  2.5 Bot2:  3.7 Baln:  0.1 O-S:  6.5 A-G:  2.7
+  ol    f58:  4.9 Q2:  4.9 Rec:  3.7 Bot2:  3.1 Baln:  9.1 O-S: 10.5 A-G: 11.8
+  eol   f58:  1.5 Q2:  0.4 Rec:  2.0 Bot2:  1.1 Baln:  1.7 O-S:  8.1 A-G:  1.2
+  or    f58:  5.6 Q2:  5.6 Rec:  3.2 Bot2:  4.6 Baln:  3.7 O-S:  9.9 A-G: 10.6
+  al    f58: 15.3 Q2:  5.1 Rec:  6.4 Bot2:  3.5 Baln:  6.1 O-S:  3.7 A-G:  2.6
+  ar    f58: 14.1 Q2: 10.9 Rec:  8.1 Bot2: 11.2 Baln:  5.1 O-S:  4.0 A-G:  4.1
+  ain   f58: 10.3 Q2: 23.1 Rec: 19.7 Bot2: 14.6 Baln: 13.8 O-S: 12.3 A-G: 17.3
+  m     f58:  6.1 Q2:  2.3 Rec:  2.9 Bot2:  3.5 Baln:  0.9 O-S:  2.6 A-G:  2.7
+  o     f58:  1.1 Q2:  0.8 Rec:  3.3 Bot2:  1.9 Baln:  0.9 O-S:  4.8 A-G:  6.2
+  s     f58:  4.8 Q2:  2.3 Rec:  2.2 Bot2:  4.6 Baln:  1.6 O-S:  6.9 A-G:  3.9
+  otro  f58:  5.5 Q2:  3.9 Rec:  7.7 Bot2:  7.5 Baln:  3.9 O-S:  5.7 A-G:  7.3
+== exceso de cada terminacion en f58 segun la raiz acepte -edy o no (obs/esp a igual raiz y posicion, esperado con -edy quitada)
+  raices sin -edy (q<0,04) 312 y:71/35 dy:20/13 ody:3/4 ol:10/20 or:17/23 al:38/28 ar:47/29 ain:42/85 m:25/19 o:2/10 s:18/11 otro:16/33
+  raices con -edy (q>=0,10) 383 ey:28/35 eey:19/60 y:45/23 dy:3/15 ody:11/19 ol:26/13 eol:11/18 or:25/13 al:76/23 ar:50/34 ain:32/76 m:17/6 o:6/18 s:13/10 otro:21/21
+== hueco ocupado por clases: vocal+liquida (ol,eol,or,al,ar) y su vocal
+  f58/M3B: liquidas 0.68; con o 0.17; con a 0.51; nasales 0.10; en -y 0.18
+  f58/Q2: liquidas 0.52; con o 0.17; con a 0.34; nasales 0.12; en -y 0.21
+  f58/Rec: liquidas 0.67; con o 0.17; con a 0.50; nasales 0.09; en -y 0.19
+  A-G/Bot2: liquidas 0.54; con o 0.51; con a 0.03; nasales 0.14; en -y 0.21
+  A-G/Rec: liquidas 0.52; con o 0.51; con a 0.01; nasales 0.09; en -y 0.36
+  O-S/Bot2: liquidas 0.62; con o 0.61; con a 0.01; nasales 0.01; en -y 0.24
+  O-S/Rec: liquidas 0.67; con o 0.67; con a 0.00; nasales 0.02; en -y 0.21
+  Bot2/Baln: liquidas 0.11; con o 0.06; con a 0.05; nasales 0.09; en -y 0.52
+== e+d: % de palabras con ed no final en -edy; con -edy; con od; con e; con banco C/S
+  f58   ed fuera de -edy 0.13  -edy 0.8  od 4.0  -dy sin e 4.5  con e 22.4  ee 5.9  e sin contar -edy 21.8  C/S 32.0  fin en vocal+l/r 41.5
+  Q2    ed fuera de -edy 3.57  -edy 8.8  od 7.1  -dy sin e 13.3  con e 23.9  ee 5.8  e sin contar -edy 16.5  C/S 40.6  fin en vocal+l/r 26.9
+  Rec   ed fuera de -edy 4.52  -edy 14.5  od 5.3  -dy sin e 5.0  con e 45.9  ee 18.7  e sin contar -edy 36.7  C/S 38.3  fin en vocal+l/r 23.4
+  Bot2  ed fuera de -edy 2.42  -edy 13.4  od 6.0  -dy sin e 11.0  con e 34.1  ee 7.7  e sin contar -edy 23.9  C/S 35.9  fin en vocal+l/r 23.5
+  Baln  ed fuera de -edy 2.44  -edy 25.6  od 0.3  -dy sin e 3.4  con e 47.5  ee 13.4  e sin contar -edy 29.4  C/S 37.2  fin en vocal+l/r 25.7
+  O-S   ed fuera de -edy 0.13  -edy 0.4  od 11.7  -dy sin e 8.0  con e 42.9  ee 13.2  e sin contar -edy 42.6  C/S 36.4  fin en vocal+l/r 36.2
+  A-G   ed fuera de -edy 0.04  -edy 0.1  od 7.0  -dy sin e 4.2  con e 15.6  ee 4.5  e sin contar -edy 15.5  C/S 48.7  fin en vocal+l/r 30.3
+== f58: las que si llevan ed Counter({'Sedy': 1, 'aleedy': 1, 'lCedy': 1, 'Cedal': 1, 'SopalCedy': 1, 'qokCedy': 1, 'olCedy': 1})
+== recto / vuelto de f58
+  term. edy:0.5/1.1 ey:3.7/5.6 eey:1.3/4.3 y:19.6/15.3 dy:4.8/1.6 ody:2.4/1.3 ol:5.6/4.3 eol:1.9/1.1 or:5.8/5.4 al:14.6/16.1 ar:15.4/12.9 ain:8.0/12.6 m:7.7/4.6 o:0.3/1.9 s:4.8/4.8 otro:3.7/7.2
+  raices (nada):43/46 C:34/18 qok:8/43 ok:9/35 d:14/18 ot:17/10 S:14/13 al:8/9 yk:5/11 dal:8/7 qokal:8/6 t:4/9 k:4/8 yt:7/3 okal:4/6 qot:1/8 otal:6/2 Cok:4/4 ol:5/2 qo:2/4 s:5/0 tC:2/3 Sol:3/1 K:2/2
+  palabras [('ar', 26), ('okal', 15), ('dal', 11), ('aiin', 11), ('qokal', 10), ('daiin', 9), ('s', 8), ('al', 8), ('otal', 8), ('Col', 8), ('qokar', 8), ('or', 7), ('y', 6), ('Cal', 6), ('qokaly', 6), ('qokair', 6), ('qokeey', 6), ('tal', 5), ('qokaiin', 5), ('air', 5), ('Sol', 5), ('okaly', 5), ('okar', 5), ('Car', 4), ('otar', 4), ('dy', 4), ('alam', 4), ('Seey', 4), ('Ceal', 4), ('ol', 4)]

@@ -1,0 +1,5 @@
+bits por palabra nunca vista en la mitad de ajuste (de ninguna variedad): S1 | S2 | palabra conocida con un signo cambiado
+  A: 2214 palabras | 23.00 | 22.98 | 22.20 | S2 menos S1 -0.01 (-0.02 a -0.01); un signo menos S1 -0.80 (-1.25 a -0.28) | en la bolsa 52 %
+  A: aciertos por texto (palabras nuevas distintas que el modelo escribe y el Voynich tambien, de 1975): S1 149 ± 9 de 1640 escritas (9.1 %) | S2 157 ± 11 de 1741 escritas (9.0 %)
+  B: 3223 palabras | 23.81 | 23.77 | 22.69 | S2 menos S1 -0.05 (-0.08 a -0.02); un signo menos S1 -1.12 (-1.53 a -0.69) | en la bolsa 53 %
+  B: aciertos por texto (palabras nuevas distintas que el modelo escribe y el Voynich tambien, de 2876): S1 256 ± 14 de 2771 escritas (9.2 %) | S2 263 ± 12 de 2841 escritas (9.2 %)

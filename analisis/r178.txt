@@ -1,0 +1,6 @@
+tamano x1 | S2, con mensaje                        trios utiles [3315, 5827] de [4637, 8251] | detecta 5/20, z media +1.26
+tamano x1 | Celso cifrado, tablas fijas (Naibbe)   trios utiles [2560, 4944] de [4637, 8251] | detecta 9/20, z media +1.43
+tamano x1 | S1, sin mensaje                        trios utiles [3448, 5854] de [4637, 8251] | detecta 1/12, z media +0.13
+tamano x1 | S2 desordenado                         trios utiles [3300, 5741] de [4637, 8251] | detecta 1/8, z media +0.22
+tamano x1 | Autocopia de Timm                      trios utiles [3604, 6376] de [4668, 8355] | detecta 0/8, z media +1.17
+tamano x1 | Celso en claro, dos libros             trios utiles [2644, 5129] de [4668, 8355] | detecta 9/10, z media +4.12

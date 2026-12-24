@@ -1,0 +1,46 @@
+{'A mano1 H/P': ([357, 306, 401, 248, 330, 310, 256, 145, 404, 354, 339, 334, 270, 315, 295, 294, 304, 410, 344, 448, 373, 281, 470, 379], [910, 823, 573]), 'B mano2 H/B': ([392, 395, 569, 576, 419], [1435, 992, 1225, 1042, 1546])}
+A mano1 H/P claro   Celso libros distintos  5/7   Ip 0.103 (nulo 0.094 c=1.0) It 0.138 | E 0.0342 nulo 0.0012±0.0014 p=0.025 | exclusivas 16.3% nulo 8.5±0.6 p=0.025
+A mano1 H/P claro   Celso libros distintos  7/5   Ip 0.049 (nulo 0.080 c=1.0) It 0.078 | E 0.0283 nulo 0.0012±0.0019 p=0.025 | exclusivas 13.5% nulo 7.5±0.5 p=0.025
+A mano1 H/P claro   Celso libros distintos  2/7   Ip 0.024 (nulo 0.033 c=1.0) It 0.034 | E 0.0097 nulo 0.0001±0.0006 p=0.025 | exclusivas 7.8% nulo 6.4±0.4 p=0.025
+A mano1 H/P claro   Celso libros distintos  2/5   Ip 0.077 (nulo 0.090 c=1.0) It 0.112 | E 0.0351 nulo 0.0010±0.0017 p=0.025 | exclusivas 15.6% nulo 7.9±0.6 p=0.025
+A mano1 H/P claro   Celso libros distintos  3/8   Ip 0.081 (nulo 0.079 c=1.0) It 0.089 | E 0.0072 nulo -0.0000±0.0015 p=0.025 | exclusivas 12.4% nulo 7.5±0.6 p=0.025
+A mano1 H/P claro   Celso libros distintos  6/7   Ip 0.038 (nulo 0.048 c=1.0) It 0.053 | E 0.0145 nulo 0.0009±0.0007 p=0.025 | exclusivas 10.5% nulo 6.8±0.6 p=0.025
+A mano1 H/P claro   Celso libros distintos  4/5   Ip 0.042 (nulo 0.075 c=1.0) It 0.065 | E 0.0231 nulo 0.0015±0.0015 p=0.025 | exclusivas 12.4% nulo 7.8±0.5 p=0.025
+A mano1 H/P claro   Celso libros distintos  7/8   Ip 0.016 (nulo 0.039 c=1.0) It 0.015 | E -0.0010 nulo -0.0000±0.0007 p=0.975 | exclusivas 6.3% nulo 6.1±0.5 p=0.400
+A mano1 H/P claro   Recetario ini/fin             Ip 0.000 (nulo 0.017 c=1.0) It -0.000 | E -0.0004 nulo -0.0008±0.0006 p=0.300 | exclusivas 3.7% nulo 3.5±0.4 p=0.250
+A mano1 H/P claro   Celso mismo libro       7     Ip -0.022 (nulo 0.009 c=1.0) It -0.025 | E -0.0028 nulo -0.0010±0.0006 p=1.000 | exclusivas 4.1% nulo 5.0±0.4 p=0.975
+A mano1 H/P claro   Celso mismo libro       5     Ip -0.038 (nulo 0.018 c=1.0) It -0.046 | E -0.0087 nulo -0.0007±0.0007 p=1.000 | exclusivas 4.7% nulo 5.4±0.3 p=1.000
+A mano1 H/P claro   Celso mismo libro       3     Ip -0.026 (nulo 0.006 c=1.0) It -0.030 | E -0.0045 nulo -0.0013±0.0005 p=1.000 | exclusivas 3.2% nulo 4.7±0.4 p=1.000
+A mano1 H/P silabas Celso libros distintos  5/7   Ip 0.017 (nulo 0.019 c=1.0) It 0.033 | E 0.0163 nulo -0.0017±0.0010 p=0.025 | exclusivas 4.5% nulo 3.2±0.3 p=0.025
+A mano1 H/P silabas Celso libros distintos  2/7   Ip -0.003 (nulo 0.005 c=1.0) It -0.001 | E 0.0019 nulo -0.0019±0.0011 p=0.025 | exclusivas 3.1% nulo 2.6±0.3 p=0.050
+A mano1 H/P silabas Celso libros distintos  3/8   Ip 0.005 (nulo 0.011 c=1.0) It 0.046 | E 0.0404 nulo -0.0016±0.0010 p=0.025 | exclusivas 5.9% nulo 2.6±0.3 p=0.025
+A mano1 H/P silabas Recetario ini/fin             Ip -0.006 (nulo 0.003 c=1.0) It -0.005 | E 0.0005 nulo -0.0018±0.0012 p=0.100 | exclusivas 1.9% nulo 1.9±0.2 p=0.500
+A mano1 H/P silabas Celso mismo libro       7     Ip -0.008 (nulo 0.003 c=1.0) It -0.010 | E -0.0023 nulo -0.0017±0.0008 p=0.775 | exclusivas 2.0% nulo 2.6±0.3 p=1.000
+A mano1 H/P naibbe  Celso libros distintos  5/7   Ip -0.009 (nulo 0.000 c=1.0) It -0.009 | E -0.0002 nulo -0.0014±0.0008 p=0.100 | exclusivas 2.8% nulo 4.2±0.3 p=1.000
+A mano1 H/P naibbe  Celso libros distintos  2/7   Ip -0.010 (nulo 0.003 c=1.0) It -0.012 | E -0.0023 nulo -0.0013±0.0007 p=0.875 | exclusivas 2.6% nulo 4.4±0.4 p=1.000
+A mano1 H/P naibbe  Celso libros distintos  3/8   Ip -0.009 (nulo 0.002 c=1.0) It -0.010 | E -0.0008 nulo -0.0015±0.0006 p=0.125 | exclusivas 3.4% nulo 4.3±0.4 p=1.000
+A mano1 H/P naibbe  Recetario ini/fin             Ip -0.011 (nulo 0.001 c=1.0) It -0.013 | E -0.0017 nulo -0.0014±0.0008 p=0.700 | exclusivas 3.2% nulo 4.5±0.4 p=1.000
+A mano1 H/P naibbe  Celso mismo libro       7     Ip -0.010 (nulo 0.002 c=1.0) It -0.012 | E -0.0021 nulo -0.0015±0.0008 p=0.775 | exclusivas 2.7% nulo 4.3±0.4 p=1.000
+B mano2 H/B claro   Celso libros distintos  5/7   Ip 0.093 (nulo 0.080 c=1.0) It 0.126 | E 0.0335 nulo 0.0002±0.0013 p=0.025 | exclusivas 15.0% nulo 6.4±0.6 p=0.025
+B mano2 H/B claro   Celso libros distintos  7/5   Ip 0.147 (nulo 0.127 c=1.0) It 0.182 | E 0.0352 nulo -0.0005±0.0010 p=0.025 | exclusivas 18.8% nulo 8.4±0.8 p=0.025
+B mano2 H/B claro   Celso libros distintos  2/7   Ip 0.049 (nulo 0.045 c=1.0) It 0.062 | E 0.0126 nulo 0.0005±0.0007 p=0.025 | exclusivas 8.0% nulo 5.5±0.5 p=0.025
+B mano2 H/B claro   Celso libros distintos  2/5   Ip 0.169 (nulo 0.194 c=1.3) It 0.216 | E 0.0465 nulo 0.0006±0.0006 p=0.025 | exclusivas 18.0% nulo 11.8±1.2 p=0.025
+B mano2 H/B claro   Celso libros distintos  3/8   Ip 0.044 (nulo 0.050 c=1.0) It 0.058 | E 0.0147 nulo 0.0003±0.0008 p=0.025 | exclusivas 8.4% nulo 5.7±0.4 p=0.025
+B mano2 H/B claro   Celso libros distintos  6/7   Ip 0.010 (nulo 0.036 c=1.0) It 0.017 | E 0.0074 nulo 0.0004±0.0005 p=0.025 | exclusivas 6.9% nulo 4.7±0.5 p=0.025
+B mano2 H/B claro   Celso libros distintos  4/5   Ip 0.144 (nulo 0.122 c=1.0) It 0.184 | E 0.0398 nulo 0.0003±0.0014 p=0.025 | exclusivas 20.0% nulo 7.9±1.2 p=0.025
+B mano2 H/B claro   Celso libros distintos  7/8   Ip 0.000 (nulo 0.023 c=1.0) It -0.000 | E -0.0006 nulo -0.0002±0.0005 p=0.700 | exclusivas 4.3% nulo 4.6±0.4 p=0.800
+B mano2 H/B claro   Recetario ini/fin             Ip 0.032 (nulo 0.048 c=1.0) It 0.044 | E 0.0122 nulo 0.0003±0.0009 p=0.025 | exclusivas 6.2% nulo 3.9±0.3 p=0.025
+B mano2 H/B claro   Celso mismo libro       7     Ip -0.004 (nulo 0.019 c=1.0) It -0.006 | E -0.0021 nulo -0.0006±0.0005 p=1.000 | exclusivas 3.3% nulo 4.0±0.4 p=0.975
+B mano2 H/B claro   Celso mismo libro       5     Ip -0.025 (nulo 0.025 c=1.0) It -0.030 | E -0.0047 nulo -0.0005±0.0005 p=1.000 | exclusivas 2.9% nulo 4.4±0.4 p=1.000
+B mano2 H/B claro   Celso mismo libro       3     Ip -0.019 (nulo 0.013 c=1.0) It -0.021 | E -0.0018 nulo -0.0007±0.0005 p=0.925 | exclusivas 3.7% nulo 4.1±0.4 p=0.850
+B mano2 H/B silabas Celso libros distintos  5/7   Ip 0.028 (nulo 0.028 c=1.0) It 0.040 | E 0.0124 nulo -0.0014±0.0009 p=0.025 | exclusivas 4.6% nulo 2.6±0.4 p=0.025
+B mano2 H/B silabas Celso libros distintos  2/7   Ip 0.004 (nulo 0.010 c=1.0) It 0.019 | E 0.0150 nulo -0.0011±0.0010 p=0.025 | exclusivas 4.0% nulo 2.1±0.3 p=0.025
+B mano2 H/B silabas Celso libros distintos  3/8   Ip -0.002 (nulo 0.008 c=1.0) It 0.018 | E 0.0195 nulo -0.0014±0.0010 p=0.025 | exclusivas 4.2% nulo 2.2±0.3 p=0.025
+B mano2 H/B silabas Recetario ini/fin             Ip 0.001 (nulo 0.009 c=1.0) It 0.001 | E 0.0002 nulo -0.0017±0.0008 p=0.025 | exclusivas 2.6% nulo 1.7±0.3 p=0.025
+B mano2 H/B silabas Celso mismo libro       7     Ip -0.006 (nulo 0.005 c=1.0) It -0.009 | E -0.0031 nulo -0.0013±0.0008 p=0.975 | exclusivas 2.6% nulo 2.1±0.3 p=0.125
+B mano2 H/B naibbe  Celso libros distintos  5/7   Ip -0.005 (nulo 0.004 c=1.0) It -0.005 | E 0.0002 nulo -0.0010±0.0006 p=0.050 | exclusivas 2.3% nulo 3.4±0.3 p=1.000
+B mano2 H/B naibbe  Celso libros distintos  2/7   Ip -0.011 (nulo 0.001 c=1.0) It -0.012 | E -0.0006 nulo -0.0011±0.0006 p=0.250 | exclusivas 2.2% nulo 3.1±0.3 p=1.000
+B mano2 H/B naibbe  Celso libros distintos  3/8   Ip -0.007 (nulo 0.003 c=1.0) It -0.008 | E -0.0007 nulo -0.0011±0.0007 p=0.350 | exclusivas 2.5% nulo 3.1±0.3 p=1.000
+B mano2 H/B naibbe  Recetario ini/fin             Ip -0.009 (nulo 0.003 c=1.0) It -0.009 | E -0.0002 nulo -0.0013±0.0007 p=0.075 | exclusivas 2.3% nulo 3.5±0.4 p=1.000
+B mano2 H/B naibbe  Celso mismo libro       7     Ip -0.006 (nulo 0.003 c=1.0) It -0.007 | E -0.0013 nulo -0.0013±0.0007 p=0.450 | exclusivas 1.7% nulo 3.3±0.4 p=1.000
+python3 -B calibra14.py  253.15s user 1.03s system 810% cpu 31.365 total

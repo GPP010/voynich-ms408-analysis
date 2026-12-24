@@ -1,0 +1,15 @@
+intra >1 ancho: 50 de 7955 Counter({'f113v': 20, 'f76v': 12, 'f105v': 12, 'f66r': 3, 'f39v': 2, 'f58v': 1})
+sin intra >1 (posible error de alineacion)   n 205/592 intra 0.15 debil 0.95 firme 1.24 | Dd 0.59 [0.53,0.65] Df 1.13 [1.10,1.17] | I 0.52 [0.47,0.57] NO CONCLUYENTE
+idem Dnuc                                    n 205/587 intra 0.34 debil 1.16 firme 1.36 | Dd 0.59 [0.54,0.65] Df 1.05 [1.02,1.13] | I 0.57 [0.50,0.61] NO CONCLUYENTE
+firmes sin q (q intra: 1 caso)               n 205/387 intra 0.18 debil 0.95 firme 1.31 | Dd 0.58 [0.52,0.64] Df 1.15 [1.10,1.20] | I 0.50 [0.45,0.56] NO CONCLUYENTE
+idem Dnuc                                    n 205/382 intra 0.37 debil 1.16 firme 1.42 | Dd 0.58 [0.52,0.64] Df 1.00 [0.96,1.05] | I 0.58 [0.52,0.64] INTERMEDIA
+indice con medianas 0.44 [0.36 0.47]
+Dmin aiin-daiin, misma vara (signo derecho): -0.34 [-0.55 -0.15] | en bruto: -0.27 [-0.46 -0.07]
+Dnuc aiin-daiin, misma vara (signo derecho): -0.16 [-0.37  0.06] | en bruto: -0.14 [-0.36  0.07]
+daiin tras y 1.32 | otros espacios firmes tras y 1.23 | aiin tras r,s 1.05 | r,s|a sin aiin 1.03 | dudosos en aiin 12 en daiin 2
+por folio aiin/daiin {'f1v': (0, 0), 'f99r': (1, 3), 'f58v': (5, 1), 'f39v': (7, 0), 'f76v': (7, 5), 'f105v': (11, 7), 'f113v': (11, 0), 'f66r': (1, 3)}
+r|a,s|a con y sin espacio [7, 2, 10, 17, 17, 16, 23, 17, 21, 15, 11, 7, 6, 10, 4, 8, 5, 5, 2, 2]
+l|a,l|k,o|l [72, 82, 139, 81, 43, 21, 13, 17, 13, 6, 4, 6, 1, 3, 1, 0, 0, 0, 0, 0]
+intra [3395, 1863, 1460, 761, 274, 94, 31, 17, 5, 5, 2, 2, 1, 1, 2, 3, 2, 1, 2, 0]
+debil [0, 1, 2, 5, 6, 13, 23, 30, 33, 19, 14, 13, 7, 12, 4, 8, 5, 5, 2, 2]
+firme [2, 0, 1, 0, 6, 11, 12, 23, 40, 50, 72, 67, 62, 66, 43, 51, 29, 21, 12, 7]

@@ -1,0 +1,66 @@
+== 1. ¿Signo añadido o palabras distintas?
+ todo n=1045 kW 0.52 (0.25 a 0.80) kO 0.48 (0.19 a 0.78) sep 5.9 | parecido familia 1.00, solo las que llevan signo 0.97
+VEREDICTO: SIN DECIDIR
+  Bot2  n=76 kW 0.19 (-0.40 a 0.69) kO 0.81 (0.44 a 1.14) sep 2.5 | parecido 1.09 / 1.16
+  Baln  n=201 kW 1.03 (0.83 a 1.21) kO 0.63 (-0.26 a 1.47) sep 4.6 | parecido 0.98 / 0.89
+  N1    n=53 kW 3.51 (-0.09 a 6.82) kO 1.33 (0.79 a 3.24) sep 0.9 | parecido 1.00 / 1.18
+  Q2    n=20 kW 0.24 (0.10 a 0.40) kO -0.05 (-0.62 a 0.21) sep 2.1 | parecido 1.21 / 1.23
+  Rec   n=338 kW 0.39 (0.12 a 0.69) kO -0.05 (-0.61 a 0.57) sep 3.0 | parecido 1.01 / 0.99
+  f58   n=25 kW 3.00 (-4.73 a 14.73) kO 0.68 (0.11 a 1.42) sep -0.3 | parecido 0.88 / 0.95
+  O-S   n=112 kW 0.02 (-0.43 a 0.60) kO 0.48 (0.15 a 0.78) sep 1.5 | parecido 1.03 / 0.94
+  A-G   n=220 kW -0.24 (-1.84 a 0.81) kO 1.04 (0.26 a 1.58) sep 1.2 | parecido 0.97 / 0.93
+  d-    n=494 kW 0.14 (-0.38 a 0.65) kO 0.35 (-0.11 a 0.85) sep 3.3
+  y-    n=234 kW 0.68 (0.28 a 1.07) kO 0.51 (0.08 a 0.87) sep 2.0
+  s-    n=202 kW 0.88 (0.63 a 1.15) kO 0.67 (-0.40 a 1.53) sep 4.2
+  t-    n=115 kW 0.60 (-0.14 a 1.57) kO 0.57 (-0.02 a 1.23) sep 1.9
+  mano 2 n=330 kW 0.97 (0.66 a 1.23) kO 0.76 (0.30 a 1.26) sep 5.7
+  mano 3 n=383 kW 0.31 (0.04 a 0.62) kO 0.02 (-0.50 a 0.53) sep 3.1
+  mano 1 n=332 kW -0.13 (-0.90 a 0.68) kO 0.77 (0.34 a 1.19) sep 1.9
+
+== Tasas (%): comienzo / interior; familia ch,sh,a con y sin signo
+  Bot2  n=209 sin signo 6/38 con signo 36/7 suma 42/45 | d-:16/6 y-:4/0 s-:5/1 t-:11/0
+  Baln  n=681 sin signo 6/30 con signo 30/7 suma 36/37 | d-:14/5 y-:4/0 s-:9/1 t-:3/1
+  N1    n=152 sin signo 6/29 con signo 35/8 suma 41/37 | d-:18/5 y-:7/0 s-:4/1 t-:6/2
+  Q2    n=48 sin signo 8/32 con signo 42/7 suma 50/39 | d-:23/4 y-:6/0 s-:4/0 t-:8/3
+  Rec   n=756 sin signo 9/35 con signo 45/3 suma 53/38 | d-:19/2 y-:12/0 s-:11/0 t-:3/1
+  f58   n=73 sin signo 7/38 con signo 34/10 suma 41/48 | d-:14/7 y-:5/0 s-:4/1 t-:11/2
+  O-S   n=293 sin signo 8/33 con signo 38/8 suma 46/42 | d-:19/7 y-:10/0 s-:5/1 t-:4/0
+  A-G   n=907 sin signo 15/36 con signo 24/13 suma 39/49 | d-:13/10 y-:7/0 s-:2/1 t-:2/2
+
+== 2. ¿Que decide el signo?
+ n=1045 (sin primeras de parrafo) {'d': 494, 's': 202, 't': 115, 'y': 234} entropia 1.80 bits de 2
+  clase                                                          explica  13.4 % (11.0 a 15.7)
+  raiz                                                           explica  10.9 % (9.1 a 12.4)
+  zona                                                           explica   1.6 % (0.0 a 3.6)
+  parrafo                                                        explica   0.2 % (-0.1 a 0.5)
+  final_previo                                                   explica  -1.5 % (-1.9 a -1.0)
+  signo_previo                                                   explica   1.4 % (0.4 a 2.7)
+  clase+zona                                                     explica  15.8 % (13.1 a 18.0)
+  clase+raiz+zona+parrafo+final_previo+signo_previo              explica  18.1 % (15.8 a 20.4)
+  raiz+zona+parrafo+final_previo+signo_previo                    explica  12.8 % (11.3 a 14.4)
+  clase+zona+parrafo+final_previo+signo_previo                   explica  17.3 % (15.1 a 19.5)
+  clase+raiz+parrafo+final_previo+signo_previo                   explica  16.3 % (14.2 a 18.3)
+  clase+raiz+zona+final_previo+signo_previo                      explica  17.9 % (15.4 a 20.0)
+  clase+raiz+zona+parrafo+signo_previo                           explica  19.0 % (16.5 a 21.1)
+  clase+raiz+zona+parrafo+final_previo                           explica  15.9 % (13.2 a 18.2)
+VEREDICTO signo: ELECCION EN GRAN PARTE LIBRE | cuentan por si solos: ['clase', 'raiz']
+ signo x clase (casos): {'C': {'d': 121, 't': 61, 'y': 156, 's': 23}, 'S': {'y': 69, 'd': 89, 't': 13, 's': 17}, 'a': {'s': 162, 'd': 284, 't': 41, 'y': 9}}
+ signo x zona (%): {'Bot2': {'d': 45, 'y': 12, 's': 14, 't': 29}, 'Baln': {'d': 46, 'y': 13, 's': 31, 't': 10}, 'N1': {'d': 53, 'y': 19, 's': 11, 't': 17}, 'Q2': {'d': 55, 'y': 15, 's': 10, 't': 20}, 'Rec': {'d': 41, 'y': 27, 's': 25, 't': 7}, 'f58': {'d': 40, 'y': 16, 's': 12, 't': 32}, 'O-S': {'d': 51, 'y': 27, 's': 12, 't': 10}, 'A-G': {'d': 55, 'y': 28, 's': 9, 't': 8}}
+
+== 3. ¿Tambien despues de un dibujo? (0 = como el interior, 1 = como el margen)
+  d,y,s,t + ch,sh,a      margen 29.5 % | tras dibujo 19.4 % | interior 10.2 % | indice 0.48 (0.30 a 0.70) n=603
+  ch,sh,a sin signo      margen 11.4 % | tras dibujo 27.7 % | interior 35.4 % | indice 0.32 (0.19 a 0.47) n=603
+  d- + ch,sh,a           margen 15.1 % | tras dibujo 14.4 % | interior 8.2 % | indice 0.90 (0.53 a 1.54) n=603
+  y- + ch,sh,a           margen 6.6 % | tras dibujo 0.8 % | interior 0.1 % | indice 0.11 (0.03 a 0.20) n=603
+  s- + ch,sh,a           margen 3.8 % | tras dibujo 4.1 % | interior 0.7 % | indice 1.11 (0.56 a 1.83) n=603
+  t- + ch,sh,a           margen 4.0 % | tras dibujo 0.0 % | interior 1.3 % | indice -0.46 (-1.11 a -0.26) n=603
+  -m                     margen 11.7 % | antes de dibujo 2.6 % | interior 1.4 % | indice 0.12 (0.04 a 0.20) n=691
+  -ly/-ldy               margen 4.4 % | antes de dibujo 5.6 % | interior 1.3 % | indice 1.41 (0.92 a 2.13) n=691
+VEREDICTO dibujo: SIN DECIDIR
+
+== 4. Primera, media y ultima linea del parrafo: % con signo / % sin signo al comienzo
+  primera  n=654 con signo 17.3 % sin signo 0.3 % | con signo x0.42 (0.33 a 0.55) | sin signo x0.14 (0.10 a 0.24)
+  media    n=2490 con signo 32.3 % sin signo 9.6 %
+  ultima   n=629 con signo 38.2 % sin signo 9.4 % | con signo x1.13 (1.00 a 1.33) | sin signo x1.06 (0.82 a 1.49)
+  ultima linea por zona, con signo %: {'Bot2': '49 (media 34)', 'Baln': '29 (media 30)', 'N1': '32 (media 35)', 'Q2': '38 (media 43)', 'Rec': '48 (media 43)', 'f58': '43 (media 33)', 'O-S': '36 (media 39)', 'A-G': '24 (media 24)'}
+  primeras de parrafo, signo inicial: [('p', 319), ('t', 155), ('k', 75), ('f', 29), ('q', 26), ('o', 20), ('c', 12), ('d', 10)]

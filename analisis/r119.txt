@@ -1,0 +1,18 @@
+Media de 10 repartos nuevos, 5 textos cada uno. Pruebas 1 a 9 | total (minimo a maximo) | repartos con 8,9 o mas
+  Piezas, seccion 22 (clase de comienzo, sin reglas nuevas)  1.00 0.81 0.83 1.00 0.75 1.00 1.00 1.00 0.95 | 8.35 (8.28 a 8.43) | 0 | cumplidas en 8+ repartos: ['1', '4', '6', '7', '8']
+       A.ini 0.051/0.076 (0/10) B.ini 0.113/0.123 (10/10) B.uni 0.220/0.220 (10/10) A.ren 0.015/0.043 (0/10) B.ren 0.059/0.056 (10/10) A.rho 0.571/0.714 (0/10) B.rho 0.462/0.573 (5/10) A.rig 0.786/0.725 (10/10) B.rig 0.803/0.769 (10/10) totales [8.28 8.41 8.41 8.41 8.28 8.41 8.43 8.28 8.31 8.28]
+  PRINCIPAL: a + b + c + uniones compartidas                 1.00 0.97 0.83 1.00 1.00 1.00 1.00 1.00 0.99 | 8.80 (8.71 a 8.83) | 0 | cumplidas en 8+ repartos: ['1', '2', '4', '5', '6', '7', '8', '9']
+       A.ini 0.059/0.076 (0/10) B.ini 0.115/0.123 (10/10) B.uni 0.210/0.220 (10/10) A.ren 0.042/0.043 (10/10) B.ren 0.051/0.056 (10/10) A.rho 0.644/0.714 (8/10) B.rho 0.557/0.573 (10/10) A.rig 0.788/0.725 (10/10) B.rig 0.804/0.769 (10/10) totales [8.81 8.83 8.83 8.83 8.83 8.71 8.71 8.83 8.83 8.81]
+  sin c                                                      1.00 0.97 0.83 1.00 0.99 1.00 1.00 1.00 0.99 | 8.79 (8.68 a 8.83) | 0 | cumplidas en 8+ repartos: ['1', '2', '4', '5', '6', '7', '8', '9']
+       A.ini 0.058/0.076 (0/10) B.ini 0.114/0.123 (10/10) B.uni 0.212/0.220 (10/10) A.ren 0.042/0.043 (10/10) B.ren 0.050/0.056 (9/10) A.rho 0.643/0.714 (8/10) B.rho 0.577/0.573 (10/10) A.rig 0.786/0.725 (10/10) B.rig 0.801/0.769 (10/10) totales [8.83 8.81 8.83 8.83 8.83 8.83 8.71 8.83 8.71 8.68]
+  solo a + b + c                                             1.00 0.79 0.85 1.00 1.00 1.00 1.00 1.00 0.99 | 8.63 (8.43 a 8.75) | 0 | cumplidas en 8+ repartos: ['1', '4', '5', '6', '7', '8']
+       A.ini 0.058/0.076 (1/10) B.ini 0.114/0.123 (10/10) B.uni 0.220/0.220 (10/10) A.ren 0.042/0.043 (10/10) B.ren 0.051/0.056 (10/10) A.rho 0.591/0.714 (0/10) B.rho 0.458/0.573 (4/10) A.rig 0.784/0.725 (10/10) B.rig 0.801/0.769 (10/10) totales [8.58 8.56 8.56 8.68 8.71 8.71 8.71 8.58 8.75 8.43]
+  Palabras reales barajadas, a + b + uniones                 1.00 0.86 0.85 1.00 1.00 1.00 1.00 0.28 1.00 | 7.99 (7.83 a 8.21) | 0 | cumplidas en 8+ repartos: ['1', '4', '5', '6', '7', '9']
+       A.ini 0.058/0.076 (1/10) B.ini 0.115/0.123 (10/10) B.uni 0.209/0.220 (10/10) A.ren 0.039/0.043 (10/10) B.ren 0.051/0.056 (10/10) A.rho 0.662/0.714 (9/10) B.rho 0.562/0.573 (10/10) A.rig 0.781/0.725 (10/10) B.rig 0.800/0.769 (10/10) totales [8.12 8.21 7.96 7.96 7.96 7.83 7.96 7.96 7.96 7.96]
+  abcd - antes: +0.45, mejor en 10 de 10 repartos, gana en el 93 % de los remuestreos del Voynich
+  abd - antes: +0.44, mejor en 10 de 10 repartos, gana en el 94 % de los remuestreos del Voynich
+  abc - antes: +0.28, mejor en 10 de 10 repartos, gana en el 91 % de los remuestreos del Voynich
+  abcd - abd: +0.01, mejor en 3 de 10 repartos, gana en el 37 % de los remuestreos del Voynich
+  abcd - abc: +0.18, mejor en 8 de 10 repartos, gana en el 64 % de los remuestreos del Voynich
+  abcd - baraj: +0.82, mejor en 10 de 10 repartos, gana en el 86 % de los remuestreos del Voynich
+VEREDICTO: MEJORA SIN FIRMEZA | QUEDA HUECO EN LAS PRUEBAS 3 | ESTABLE

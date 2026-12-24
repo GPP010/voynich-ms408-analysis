@@ -1,0 +1,41 @@
+1) SIN fichas junto a espacios dudosos (% incertidumbre eliminada, interior)
+  raiz+ol/edy              n=1401 maquetacion+seccion -0.3 | +union 3.0 | +resto -1.2
+  chol/chedy shol/shedy    n=858 maquetacion+seccion 2.6 | +union 6.3 | +resto 0.3
+  X/dX                     n=1216 maquetacion+seccion 9.0 | +union 33.6 | +resto -0.5
+  aiin/daiin ain/dain      n=505 maquetacion+seccion 4.2 | +union 46.1 | +resto 1.3
+
+2) Lado de la union (cada uno solo, interior)
+  raiz+ol/edy              anterior  -0.4  siguiente   3.7
+  chol/chedy shol/shedy    anterior  -0.9  siguiente   7.7
+  X/dX                     anterior  34.8  siguiente   2.9
+  aiin/daiin ain/dain      anterior  47.2  siguiente   2.1
+
+3) d- segun el ultimo signo de la palabra anterior, en la misma linea y a traves del salto de linea (raices aiin,ain,ar,al,air,am,or,ol)
+ lengua B % con d- (n): {'interior': '36% (1267)', 'inicio de linea': '90% (195)', '2a': '20% (210)', 'final': '44% (196)', 'inicio de parrafo': '100% (2)'}
+   dentro {'y': '70% (503)', 'r': '6% (452)', 'n': '24% (299)', 'l': '48% (224)', 's': '1% (117)', 'o': '59% (29)', 'd': '15% (20)'}
+      informacion 0.276 bits, barajado 0.009, p=0.003; exceso 0.267
+   salto {'y': '91% (74)', 'm': '89% (37)', 'l': '93% (29)', 'r': '91% (22)', 'n': '83% (18)', 'd': '100% (5)', 'g': '80% (5)'}
+      informacion 0.020 bits, barajado 0.033, p=0.804; exceso -0.013
+ lengua A % con d- (n): {'interior': '75% (692)', 'inicio de linea': '82% (131)', 'final': '85% (210)', '2a': '65% (106)', 'inicio de parrafo': '100% (1)'}
+   dentro {'y': '93% (301)', 'l': '88% (254)', 'r': '50% (183)', 'n': '78% (142)', 's': '22% (58)', 'o': '67% (36)', 'd': '55% (11)'}
+      informacion 0.165 bits, barajado 0.012, p=0.003; exceso 0.153
+   salto {'y': '85% (41)', 'n': '87% (30)', 'r': '80% (15)', 'l': '85% (13)', 'm': '69% (13)', 'd': '88% (8)', 's': '83% (6)'}
+      informacion 0.027 bits, barajado 0.055, p=0.924; exceso -0.028
+
+4) Pagina y eco: varianza entre paginas (observada/esperada a seccion y mano iguales) y % de veces que repite la variante anterior de la misma pagina
+  VOY B: raiz+ol / raiz+edy                    n=3383 varianza x2.20 (p=0.005) | eco 73.8% frente a 72.2% barajando en la pagina (p=0.005)
+  VOY B: solo ch,sh (chol/chedy, shol/shedy)   n=1069 varianza x1.40 (p=0.005) | eco 78.1% frente a 78.0% barajando en la pagina (p=0.841)
+  VOY B: X / dX (todas)                        n=5599 varianza x1.37 (p=0.005) | eco 69.0% frente a 67.8% barajando en la pagina (p=0.005)
+  ITAL gramatica: -o / -a                      n=15743 varianza x2.13 (p=0.005) | eco 60.7% frente a 57.0% barajando en la pagina (p=0.005)
+  LAT gramatica: -um / -o                      n= 921 varianza x1.28 (p=0.040) | eco 54.6% frente a 52.3% barajando en la pagina (p=0.070)
+  CIFRA homofonos al azar                      n=8801 varianza x0.96 (p=0.741) | eco 49.5% frente a 49.2% barajando en la pagina (p=0.204)
+  CIFRA homofonos por turno                    n=8785 varianza x0.37 (p=1.000) | eco 26.1% frente a 30.3% barajando en la pagina (p=0.005)
+
+5) % -edy (frente a -ol) por seccion+mano, raices ch y sh
+   {'B2': '94% (426)', 'S3': '79% (380)', 'H2': '82% (93)', 'T2': '82% (87)', 'C2': '68% (19)', 'S?': '68% (19)', 'H3': '71% (17)', 'H5': '93% (14)', 'T5': '86% (14)'}
+
+6) Hueco dol/dedy: % de veces que tras cada signo viene e, en B y en A (A no se uso para verlo)
+   B {'C': '60.2', 'S': '71.1', 'k': '42.6', 'K': '25.7', 'T': '25.1', 't': '35.1', 's': '2.4', 'd': '0.8', 'l': '0.6', 'r': '0.4', 'p': '0.3', 'f': '0.4', 'o': '1.4', 'a': '0.0', 'q': '1.2'}
+    palabras con e tras d,l,r,s,p,f,a,y: 115 de 23084
+   A {'C': '24.6', 'S': '31.9', 'k': '29.8', 'K': '31.8', 'T': '18.2', 't': '12.8', 's': '6.1', 'd': '1.1', 'l': '2.1', 'r': '1.4', 'p': '0.0', 'f': '0.0', 'o': '1.5', 'a': '0.0', 'q': '0.5'}
+    palabras con e tras d,l,r,s,p,f,a,y: 80 de 11231

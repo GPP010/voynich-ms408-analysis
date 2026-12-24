@@ -1,0 +1,20 @@
+% de la incertidumbre sobre "hay espacio" que eliminan los signos vecinos (datos no vistos)
+                                             huecos %esp | 1+1   2+2   3+3  | aciertos F1 (3+3) | 1+1 barajando palabras en la linea
+Voynich A                                     38150 19.1 | 70.7  76.2  76.3 |  89.6 | 71.9
+Voynich B                                     43874 18.4 | 77.5  83.1  83.0 |  92.2 | 78.8
+Italiano                                      38352 22.4 | 38.4  58.3  59.9 |  80.7 | 40.3
+Latin                                         58660 15.3 | 37.1  62.7  65.6 |  81.1 | 37.2
+Espanol                                       42869 21.0 | 46.5  64.5  66.4 |  83.4 | 45.9
+Ingles medio                                  44572 20.3 | 41.3  64.0  66.2 |  83.7 | 42.2
+Latin con grafias de copista                  57336 15.6 | 55.1  72.9  74.6 |  86.2 | 54.8
+Italiano, espacios por silaba                 25397 35.6 | 60.5  79.9  80.6 |  93.2 | 55.8
+Italiano, bloques al azar                     41429 20.4 | -0.6  -8.6  -10.8 |   5.9 | 11.9
+Cifra verbosa (letra->grupo, esp. reales)     84417 10.2 | 42.1  54.9  62.3 |  71.5 | 42.9
+Cifra verbosa (bloques, tablas mias)          31058 30.3 | 27.2  56.2  56.9 |  81.3 | 26.7
+Cifra tipo Naibbe (trozos de Voy B)           45116 21.0 | 85.1  92.2  92.5 |  96.9 | 85.2
+
+Espacios dudosos tratados como espacio / como union (1+1 y 3+3)
+  Voynich A dudoso=si: 68.0 72.7
+  Voynich A dudoso=no: 68.0 72.9
+  Voynich B dudoso=si: 75.8 80.5
+  Voynich B dudoso=no: 75.4 80.7

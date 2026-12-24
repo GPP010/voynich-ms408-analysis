@@ -1,0 +1,34 @@
+MIT License (código en analisis/) / CC BY 4.0 (informe, resumen y figuras propias)
+
+Copyright (c) 2026 Gerard Portillo Pujol
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original software scripts in this repository (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Attribution note for third-party data in datos/:
+- Transliteration ZL3b-n.txt: voynich.nu (René Zandbergen)
+- Naibbe cipher tables/reference files: Michael Greshko (2025), Cryptologia
+  (https://github.com/greshko/naibbe-cipher)
+- Self-citation reference text: Torsten Timm
+  (https://github.com/TorstenTimm/SelfCitationTextgenerator)
+- Celsus (De medicina): Perseus Digital Library (canonical-latinLit)
+- Control texts (books 218, 1000, 2000, 2383, 33954): Project Gutenberg
+- Manuscript images (not redistributed here): Yale University, Beinecke Rare
+  Book & Manuscript Library, MS 408 (public IIIF repository)

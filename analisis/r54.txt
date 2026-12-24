@@ -1,0 +1,16 @@
+EJE Botanica A temprana (0) -> Botanica B mano 2 (1), piezas en tercios
+  Botanica O,Q +0.38 (O1 +0.49, Q1 +0.25) | Farmaceutica +0.53 O2 +0.54 S1 +0.63 S2 +0.38 | placebo 2 hojas ±0.14 (max 0.41), 1 hoja ±0.18 | Balnearia +0.98 Recetas +0.98
+EJE Botanica B mano 2 (0) -> Balnearia mano 2 (1): Botanica mano 3 (Q2) +0.08 | Botanica mano 5 +0.20 | cada hoja de Botanica mano 2 +0.35 -0.26 -0.21 +0.20 -0.21 | cada hoja de la otra +0.92 +1.02 +1.25 +0.87 +0.97
+EJE Botanica B mano 2 (0) -> Recetas mano 3 (1): Botanica mano 3 (Q2) +0.15 | Botanica mano 5 +0.28 | cada hoja de Botanica mano 2 +0.56 -0.36 -0.42 +0.10 -0.07 | cada hoja de la otra +0.80 +1.08 +0.76 +1.05 +1.10 +1.22
+distancias: Bot.B mano 2-mano 5 0.46 | mano 5-Balnearia 0.87 | mano 5-Recetas 0.66 | mano 2-Balnearia 0.95 | mano 2-Recetas 0.70 | Balnearia-Recetas 0.81
+
+Celso vertido folio a folio en Botanica A: misma hoja 0.33, otra hoja 0.28, contiguos de hojas distintas 0.18 (dist^2)
+A mano1 H/P  tabla principal distinta en cada seccion, 20 de 78 cartas: Ip -0.000 E +0.0000 (-0.0010 a +0.0013) seccion 0.02
+A mano1 H/P  tabla principal distinta en cada seccion, 28 de 78 cartas: Ip +0.025 E +0.0043 (+0.0014 a +0.0079) seccion 0.04
+A mano1 H/P  tabla principal distinta en cada seccion, 36 de 78 cartas: Ip +0.072 E +0.0165 (+0.0116 a +0.0225) seccion 0.13
+A mano1 H/P  tabla principal distinta en cada seccion, 44 de 78 cartas: Ip +0.124 E +0.0269 (+0.0176 a +0.0347) seccion 0.23
+B mano2 H/B  tabla principal distinta en cada seccion, 20 de 78 cartas: Ip +0.003 E +0.0006 (-0.0005 a +0.0018) seccion 0.03
+B mano2 H/B  tabla principal distinta en cada seccion, 28 de 78 cartas: Ip +0.037 E +0.0067 (+0.0031 a +0.0102) seccion 0.11
+B mano2 H/B  tabla principal distinta en cada seccion, 36 de 78 cartas: Ip +0.094 E +0.0201 (+0.0141 a +0.0283) seccion 0.27
+B mano2 H/B  tabla principal distinta en cada seccion, 44 de 78 cartas: Ip +0.152 E +0.0310 (+0.0223 a +0.0427) seccion 0.44
+python3 -B robusto15b.py  78.57s user 0.77s system 782% cpu 10.133 total

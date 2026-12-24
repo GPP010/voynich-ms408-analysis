@@ -1,0 +1,4 @@
+S2 con enlace y margenes a la 1.0: 9 pruebas 6.67 | 1.00 0.88 0.00 1.00 0.62 1.00 0.75 0.50 0.92 | orden propio A 0.22 B 0.34 | parejas sin partidas (log2) A 0.45 B 0.66
+S2 con enlace y margenes a la 1.5: 9 pruebas 6.75 | 1.00 0.88 0.50 1.00 0.50 1.00 0.50 0.50 0.88 | orden propio A 0.17 B 0.28 | parejas sin partidas (log2) A 0.38 B 0.66
+S2 con enlace y margenes a la 2.0: 9 pruebas 7.07 | 1.00 0.88 0.67 0.75 0.50 1.00 0.50 1.00 0.77 | orden propio A 0.18 B 0.29 | parejas sin partidas (log2) A 0.36 B 0.69
+S2 con enlace y margenes a la 3.0: 9 pruebas 6.17 | 1.00 0.88 0.50 0.75 0.50 1.00 0.50 0.50 0.55 | orden propio A 0.07 B 0.26 | parejas sin partidas (log2) A 0.36 B 0.60

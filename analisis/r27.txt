@@ -1,0 +1,23 @@
+todos {'deb': 205, 'otr': 188, 'fir': 592}
+  b_deb 0.32 [0.30,0.34]
+  b_otr 0.26 [0.24,0.29]
+  b_fir 0.25 [0.21,0.29]
+  deb 0.63 [0.58,0.68]
+  otr 0.75 [0.69,0.81]
+  fir 1.00 [0.95,1.04]
+  deb/fir 0.63 [0.57,0.69]
+  otr/fir 0.75 [0.68,0.81]
+  deb-otr -0.12 [-0.21,-0.03]
+solo seguros {'deb': 146, 'otr': 167, 'fir': 588}
+  b_deb 0.33 [0.30,0.35]
+  b_otr 0.27 [0.24,0.29]
+  b_fir 0.25 [0.21,0.29]
+  deb 0.74 [0.68,0.81]
+  otr 0.79 [0.73,0.86]
+  fir 1.00 [0.95,1.04]
+  deb/fir 0.74 [0.68,0.82]
+  otr/fir 0.79 [0.73,0.87]
+  deb-otr -0.05 [-0.14,0.04]
+base ra n 39 0.39 | sin huecos visibles n 33 0.36
+base sa n 34 0.53 | sin huecos visibles n 30 0.53
+base lk n 82 0.33 | sin huecos visibles n 77 0.31

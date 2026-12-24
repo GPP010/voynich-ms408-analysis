@@ -1,0 +1,14 @@
+Bot2  exceso al cierre sobre el interior: -m 19.3  -l(d)y 0.2 (-1.1 a 1.7)  suma 19.5 (15.2 a 23.9)   cierre bruto 20.9 / 2.4
+Baln  exceso al cierre sobre el interior: -m 7.7  -l(d)y 11.8 (10.0 a 14.1)  suma 19.5 (16.9 a 22.6)   cierre bruto 7.7 / 12.9
+Q2    exceso al cierre sobre el interior: -m 19.7  -l(d)y 7.2 (2.2 a 12.2)  suma 26.9 (18.7 a 37.6)   cierre bruto 19.7 / 8.2
+Rec   exceso al cierre sobre el interior: -m 23.1  -l(d)y 4.6 (3.1 a 6.1)  suma 27.7 (25.4 a 30.4)   cierre bruto 23.7 / 5.0
+N1    exceso al cierre sobre el interior: -m 28.4  -l(d)y 2.5 (0.6 a 4.5)  suma 30.9 (25.4 a 36.6)   cierre bruto 29.4 / 2.8
+f58   exceso al cierre sobre el interior: -m 24.4  -l(d)y 2.2 (0.4 a 4.0)  suma 26.6 (25.5 a 27.6)   cierre bruto 27.8 / 12.7
+O-S   exceso al cierre sobre el interior: -m 11.7  -l(d)y 4.0 (1.5 a 6.7)  suma 15.7 (11.7 a 20.1)   cierre bruto 13.0 / 5.8
+A-G   exceso al cierre sobre el interior: -m 7.5  -l(d)y 1.8 (0.8 a 2.8)  suma 9.3 (7.6 a 11.2)   cierre bruto 9.3 / 3.2
+Balnearia - Botanica B: -m -11.6 (-16.5 a -6.7) -l(d)y +11.6 (+9.3 a +14.3) suma +0.0 (-4.8 a +5.4)
+hojas de comprobacion M2 y M4: 32 cierres en -l(d)y de 295; si la palabra se elige al azar en el renglon 8.1, maximo 17
+espacio dudoso delante de la ultima: -l(d)y 17%, otras 13%
+[('oly', 25), ('oldy', 10), ('ldy', 8), ('ly', 7), ('aly', 5), ('qoly', 5), ('koldy', 4), ('loly', 4), ('daly', 4), ('daldy', 2), ('Cealy', 2), ('Soldy', 2)]
+Balnearia, -l(d)y por largo del renglon: 0-25:17% 25-35:13% 35-45:11% 45-99:14% | ultima del parrafo 6% otras 14%
+theta de -al en hojas simuladas sin sustitucion: p99 0.26, parte >=0,37: 0.0000

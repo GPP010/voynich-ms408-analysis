@@ -1,0 +1,21 @@
+bits que gana cada mano con lo aprendido en la otra (2->3 y 3->2), media de los textos; z media; y cuantos textos dan SI en cada pregunta
+Celso en claro, dos libros             parejas [5020.0, 8409.0] | 1 familias: +383 y +334, z +25.6, SI 12/12 | 2 parejas: +268 y +235, z +34.6, SI 12/12 | 3 sentido: +96 y +83, z +13.9, SI 12/12
+Recetario en claro, dos mitades        parejas [3355.0, 6136.0] | 1 familias: +1402 y +1162, z +60.0, SI 8/8 | 2 parejas: +982 y +836, z +88.7, SI 8/8 | 3 sentido: +176 y +160, z +17.5, SI 8/8
+Celso cifrado, tablas fijas (Naibbe)   parejas [4450.0, 7668.0] | 1 familias: +128 y +102, z +8.2, SI 8/8 | 2 parejas: +163 y +145, z +13.2, SI 8/8 | 3 sentido: +58 y +47, z +4.6, SI 8/8
+S2, con mensaje                        parejas [3230.0, 6029.0] | 1 familias: +25 y +20, z +2.1, SI 5/16 | 2 parejas: +63 y +63, z +8.2, SI 16/16 | 3 sentido: +26 y +26, z +3.5, SI 13/16
+S2 desordenado                         parejas [3295.0, 6320.0] | 1 familias: -4 y -4, z -0.3, SI 0/8 | 2 parejas: +2 y +3, z +0.3, SI 0/8 | 3 sentido: -1 y -0, z -0.1, SI 0/8
+S1, sin mensaje                        parejas [3071.0, 5887.0] | 1 familias: +5 y +5, z +0.5, SI 0/16 | 2 parejas: -1 y -2, z -0.2, SI 0/16 | 3 sentido: -1 y -2, z -0.2, SI 0/16
+Autocopia de Timm                      parejas [3714.0, 6629.0] | 1 familias: +8 y +12, z +0.6, SI 0/8 | 2 parejas: -5 y -1, z -0.3, SI 0/8 | 3 sentido: +6 y +0, z +0.3, SI 0/8
+barrido de familias, textos con p <= corte:
+  principal: primer signo y ultimo     {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '9/16', 'S1': '2/16', 'timm': '0/8'}
+  dos primeros y ultimo                {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '14/16', 'S1': '1/16', 'timm': '0/8'}
+  primero y dos ultimos                {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '15/16', 'S1': '0/16', 'timm': '3/8'}
+  solo los dos ultimos                 {'celso': '12/12', 'cocina': '8/8', 'nbc': '7/8', 'S2': '4/16', 'S1': '2/16', 'timm': '0/8'}
+  solo los dos primeros                {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '0/16', 'S1': '0/16', 'timm': '0/8'}
+  la de la seccion 28                  {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '6/16', 'S1': '3/16', 'timm': '0/8'}
+  al azar (control)                    {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '9/16', 'S1': '1/16', 'timm': '0/8'}
+  sin lo visto                         {'celso': '12/12', 'cocina': '8/8', 'nbc': '8/8', 'S2': '8/16', 'S1': '2/16', 'timm': '0/8'}
+Celso en claro, dos libros             pregunta 2, descontando dos primeros y ultimo: SI 4/4, z +34.6 | pregunta 2, descontando primero y dos ultimos: SI 4/4, z +35.7 | pregunta 3, descontando dos primeros y ultimo: SI 4/4, z +13.5 | pregunta 3, descontando primero y dos ultimos: SI 4/4, z +11.7
+Celso cifrado, tablas fijas (Naibbe)   pregunta 2, descontando dos primeros y ultimo: SI 4/4, z +13.1 | pregunta 2, descontando primero y dos ultimos: SI 4/4, z +11.3 | pregunta 3, descontando dos primeros y ultimo: SI 4/4, z +4.8 | pregunta 3, descontando primero y dos ultimos: SI 4/4, z +4.2
+S2, con mensaje                        pregunta 2, descontando dos primeros y ultimo: SI 12/12, z +7.8 | pregunta 2, descontando primero y dos ultimos: SI 12/12, z +7.4 | pregunta 3, descontando dos primeros y ultimo: SI 10/12, z +3.4 | pregunta 3, descontando primero y dos ultimos: SI 9/12, z +2.8
+S1, sin mensaje                        pregunta 2, descontando dos primeros y ultimo: SI 0/8, z -0.4 | pregunta 2, descontando primero y dos ultimos: SI 0/8, z -0.5 | pregunta 3, descontando dos primeros y ultimo: SI 0/8, z -0.6 | pregunta 3, descontando primero y dos ultimos: SI 0/8, z -0.7

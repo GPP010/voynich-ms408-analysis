@@ -1,0 +1,46 @@
+
+== A: correlacion de los espacios (parejas raras entre palabras frente a raras dentro)
+  Voynich 0.71 (0.60 a 0.75) parejas 57 | sin la primera ni la ultima palabra 0.74
+  modelo 0.58 | sin bordes 0.57 | espacios del modelo con interiores reales 0.67 | espacios reales con interiores del modelo 0.60
+  tablas: entre palabras, modelo frente a real 0.97 | dentro, modelo frente a real 0.93 (55 parejas comunes)
+  correlacion en las comunes: real 0.70, modelo 0.58
+  parejas que mas correlacion quitan al modelo (pareja, log2 obs/esp entre palabras real y modelo, dentro real y modelo):
+    s|d -1.71 -1.20 | -5.00 -1.13 | esperados 47 | +0.032
+    r|k -2.34 -1.92 | -5.01 -1.88 | esperados 53 | +0.030
+    r|t -2.33 -1.57 | -4.52 -2.99 | esperados 27 | +0.016
+    l|l -1.11 -0.43 | -6.51 -4.18 | esperados 9 | +0.014
+    s|y +0.81 +0.62 | +0.28 -1.29 | esperados 14 | +0.014
+    y|r -0.66 -0.24 | -4.10 -4.29 | esperados 16 | +0.012
+    r|e +1.01 +0.67 | -3.22 -4.56 | esperados 6 | +0.011
+    l|t -0.86 -0.83 | -1.54 +0.37 | esperados 29 | +0.010
+    r|y +0.40 +0.34 | +1.09 +0.23 | esperados 60 | +0.010
+    s|k -4.63 -2.12 | -1.90 -1.08 | esperados 12 | +0.008
+    o|k +1.37 +1.05 | +1.66 +1.66 | esperados 14 | +0.008
+    l|e +0.16 +0.28 | -2.46 -3.19 | esperados 6 | +0.007
+  ultimo signo al acabar renglon frente al interior ['l', 'r', 'o', 'n', 'y', 'm', 'd', 's'] 
+    Voynich [-10.7  -8.7  -4.1   6.7   4.6   6.5   2.9   1.1] | con la primera palabra en el interior [ -9.9 -10.1  -4.8   6.2   6.    6.7   3.1   1.3] 
+    modelo  [-4.9 -1.8  0.1 -1.8  2.4  6.1  0.  -0.2]
+  comienzo: clase, Voynich, modelo: qo+galaza +5.2 -1.6 | o+otra +5.1 -1.6 | k- -5.6 -0.1 | ch-,sh- -20.1 -15.3 | ol-,or- +0.4 -4.3 | o+galaza -0.3 -4.3 | t- -1.8 +1.4 | d+ch,sh +6.0 +8.2 | s+otra -1.2 +0.1
+
+== B: correlacion de los espacios (parejas raras entre palabras frente a raras dentro)
+  Voynich 0.57 (0.41 a 0.65) parejas 63 | sin la primera ni la ultima palabra 0.52
+  modelo 0.48 | sin bordes 0.51 | espacios del modelo con interiores reales 0.50 | espacios reales con interiores del modelo 0.55
+  tablas: entre palabras, modelo frente a real 0.97 | dentro, modelo frente a real 0.98 (56 parejas comunes)
+  correlacion en las comunes: real 0.55, modelo 0.51
+  parejas que mas correlacion quitan al modelo (pareja, log2 obs/esp entre palabras real y modelo, dentro real y modelo):
+    y|r +0.58 +0.53 | -1.38 -3.40 | esperados 146 | +0.018
+    o|a +0.10 +0.35 | -3.24 -3.59 | esperados 13 | +0.014
+    s|r -3.70 -1.18 | -4.09 -4.91 | esperados 6 | +0.009
+    r|l -1.85 -1.78 | -3.02 -3.14 | esperados 132 | +0.006
+    e|C -1.95 -0.60 | -1.85 -2.11 | esperados 5 | +0.006
+    s|k -1.64 -0.89 | -2.35 -2.82 | esperados 7 | +0.006
+    y|a -2.58 -2.59 | -2.84 -3.09 | esperados 422 | +0.006
+    y|t +0.32 +0.24 | +2.79 +2.78 | esperados 106 | +0.005
+    r|y +0.29 +0.30 | -0.01 -1.31 | esperados 42 | +0.004
+    l|p -0.20 -0.55 | +0.77 +0.83 | esperados 10 | +0.004
+    s|y +0.48 +0.40 | -1.13 -2.02 | esperados 6 | +0.004
+    l|y -0.83 -0.93 | -0.90 -0.53 | esperados 43 | +0.003
+  ultimo signo al acabar renglon frente al interior ['l', 'r', 'o', 'n', 'y', 'm', 'd', 's'] 
+    Voynich [-1.8 -5.3 -1.1 -6.4 -3.9 16.8  0.5  0.4] | con la primera palabra en el interior [-1.6 -5.7 -1.2 -6.9 -2.8 16.8  0.4  0.3] 
+    modelo  [ -7.8  -6.4  -0.3 -10.4   8.7  16.6  -0.2   0.2]
+  comienzo: clase, Voynich, modelo: s+a +7.1 +2.8 | k- -3.0 +0.2 | l- -3.1 -0.0 | ol-,or- -2.0 -5.0 | d+a +6.3 +3.6 | o+otra +1.5 -1.2 | ch-,sh- -20.9 -18.3 | y+otra +2.2 +0.1 | d+ch,sh +6.0 +8.1

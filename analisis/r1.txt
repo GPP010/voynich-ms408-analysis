@@ -1,0 +1,51 @@
+Voynich todo   n=19000 tipos=4361 hapax=0.68 top10=0.14 long=4.28±1.60 alf=31 h1=3.86 h2=2.25 rigidez=0.734 ident=0.96%(0.42) casi=4.52%(2.69) rep2=0.208(0.149) rep3=0.0104(0.0013) MIvec=0.157
+Voy A          n=11231 tipos=3217 hapax=0.69 top10=0.16 long=4.15±1.62 alf=30 h1=3.86 h2=2.33 rigidez=0.720 ident=0.86%(0.52) casi=4.91%(2.64) rep2=0.153(0.113) rep3=0.0050(0.0018) MIvec=0.081
+Voy B          n=19000 tipos=4074 hapax=0.68 top10=0.16 long=4.59±1.62 alf=30 h1=3.84 h2=2.08 rigidez=0.767 ident=0.92%(0.40) casi=3.76%(2.38) rep2=0.228(0.171) rep3=0.0115(0.0014) MIvec=0.183
+Voy B (EVA)    n=19000 tipos=4074 hapax=0.68 top10=0.16 long=5.06±1.76 alf=24 h1=3.87 h2=1.99 rigidez=0.747 ident=0.92%(0.38) casi=3.28%(2.20) rep2=0.228(0.176) rep3=0.0115(0.0014) MIvec=0.165
+Voy B compact2 n=19000 tipos=4074 hapax=0.68 top10=0.16 long=3.96±1.33 alf=38 h1=3.93 h2=2.27 rigidez=0.806 ident=0.92%(0.41) casi=4.48%(2.68) rep2=0.228(0.175) rep3=0.0115(0.0014) MIvec=0.175
+Latin          n=19000 tipos=5413 hapax=0.61 top10=0.13 long=6.01±2.90 alf=21 h1=3.97 h2=3.29 rigidez=0.184 ident=0.00%(0.30) casi=0.30%(0.45) rep2=0.206(0.074) rep3=0.0289(0.0005) MIvec=0.264
+Italiano       n=19000 tipos=4390 hapax=0.65 top10=0.23 long=3.94±2.24 alf=22 h1=3.93 h2=3.11 rigidez=0.288 ident=0.05%(0.82) casi=2.06%(3.27) rep2=0.327(0.212) rep3=0.0562(0.0084) MIvec=0.375
+Espanol        n=19000 tipos=3806 hapax=0.63 top10=0.29 long=4.34±2.52 alf=24 h1=3.97 h2=3.03 rigidez=0.281 ident=0.03%(1.17) casi=1.41%(1.87) rep2=0.408(0.284) rep3=0.1007(0.0246) MIvec=0.360
+Ingles medio   n=19000 tipos=3631 hapax=0.59 top10=0.26 long=4.02±1.97 alf=26 h1=4.04 h2=3.22 rigidez=0.291 ident=0.03%(0.93) casi=0.91%(1.49) rep2=0.391(0.255) rep3=0.0822(0.0109) MIvec=0.326
+
+-- igualado a n=10000
+Voy A          n=10000 tipos=2975 hapax=0.69 top10=0.17 long=4.11±1.60 alf=30 h1=3.87 h2=2.33 rigidez=0.720 ident=0.84%(0.52) casi=4.99%(2.62) rep2=0.147(0.110) rep3=0.0048(0.0026) MIvec=0.082
+Voy B          n=10000 tipos=2302 hapax=0.68 top10=0.19 long=4.46±1.58 alf=28 h1=3.82 h2=2.02 rigidez=0.790 ident=1.00%(0.59) casi=3.91%(2.85) rep2=0.225(0.174) rep3=0.0134(0.0026) MIvec=0.157
+Latin          n=10000 tipos=3404 hapax=0.65 top10=0.13 long=5.96±2.88 alf=20 h1=3.96 h2=3.28 rigidez=0.188 ident=0.00%(0.40) casi=0.33%(0.42) rep2=0.171(0.053) rep3=0.0231(0.0002) MIvec=0.206
+Italiano       n=10000 tipos=2783 hapax=0.68 top10=0.23 long=3.95±2.22 alf=22 h1=3.93 h2=3.11 rigidez=0.295 ident=0.04%(0.88) casi=2.11%(3.50) rep2=0.274(0.165) rep3=0.0411(0.0032) MIvec=0.292
+Espanol        n=10000 tipos=2318 hapax=0.64 top10=0.29 long=4.31±2.48 alf=24 h1=3.97 h2=3.02 rigidez=0.290 ident=0.04%(1.20) casi=1.55%(1.86) rep2=0.367(0.243) rep3=0.0840(0.0146) MIvec=0.342
+Ingles medio   n=10000 tipos=2507 hapax=0.63 top10=0.27 long=4.03±2.02 alf=26 h1=4.04 h2=3.23 rigidez=0.287 ident=0.02%(0.88) casi=1.05%(1.56) rep2=0.310(0.205) rep3=0.0566(0.0057) MIvec=0.231
+
+simbolo: total, %inicial, %final
+o 22337 32 5
+e 18098 1 0
+y 16106 11 88
+a 12854 14 0
+d 11861 28 5
+i 11034 0 0
+C 10139 55 0
+l 9477 15 57
+k 9191 13 1
+r 6543 7 79
+n 5800 0 99
+q 5342 99 0
+t 5138 19 1
+S 4252 72 1
+s 2257 53 50
+p 1293 41 2
+m 934 1 97
+T 884 53 1
+K 863 21 0
+f 353 31 5
+h 206 0 1
+P 198 60 0
+
+efectos de linea (inicio/medio/fin)
+acaba en m 0.5 1.0 15.4
+empieza por ch/sh 8.0 28.6 17.5
+empieza por qo 12.7 16.2 8.2
+empieza por y/d/s 40.8 13.3 24.8
+contiene p/f 10.8 4.7 4.3
+p/f en 1a linea de parrafo 22.2 resto 1.3
+gallows al iniciar parrafo 85.5 otras lineas 8.7
+gramatica de casillas: tokens 0.8805323695608525 tipos 0.5938479065793222

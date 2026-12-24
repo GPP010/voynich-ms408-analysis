@@ -1,0 +1,17 @@
+esperado en A-G; diferencia normal entre hojas (tau, log-razon): {'dudosos': 0.21, 'm_cierre': 0.58, 'horca_1a': 0.39, 'd_inicial': 0.46, 'raros': 0.06}
+error previsto de delta en L y P (sin mirar sucesos): {'L': {'dudosos': 0.22, 'm_cierre': 0.53, 'horca_1a': 0.4, 'd_inicial': 0.47, 'raros': 0.21}, 'P': {'dudosos': 0.17, 'm_cierre': 0.44, 'horca_1a': 0.27, 'd_inicial': 0.32, 'raros': 0.14}}
+referencia B H2 {'dudosos': '-0.34±0.15', 'm_cierre': '+0.93±0.34', 'horca_1a': '+0.28±0.24', 'd_inicial': '-1.79±0.28', 'raros': '-0.26±0.15'}
+referencia B B2 {'dudosos': '+0.36±0.13', 'm_cierre': '-0.19±0.34', 'horca_1a': '-0.10±0.24', 'd_inicial': '-1.73±0.26', 'raros': '-1.20±0.15'}
+referencia B S3 {'dudosos': '-0.10±0.12', 'm_cierre': '+1.09±0.30', 'horca_1a': '-0.09±0.20', 'd_inicial': '-3.01±0.25', 'raros': '-0.99±0.12'}
+sin cambio                                 veredicto % {'tanda': 0, 'contenido': 51, 'inconcluyente': 49} | conjunta L p<0,05: 4 % | 'igual' % {'dudosos': 100, 'm_cierre': 28, 'horca_1a': 83, 'd_inicial': 66, 'raros': 100}
+los 5 habitos x1.25 (razon)                veredicto % {'tanda': 3, 'contenido': 18, 'inconcluyente': 80} | conjunta L p<0,05: 22 % | 'igual' % {'dudosos': 98, 'm_cierre': 29, 'horca_1a': 62, 'd_inicial': 52, 'raros': 100}
+los 5 habitos x1.5 (razon)                 veredicto % {'tanda': 29, 'contenido': 0, 'inconcluyente': 71} | conjunta L p<0,05: 70 % | 'igual' % {'dudosos': 69, 'm_cierre': 20, 'horca_1a': 34, 'd_inicial': 31, 'raros': 88}
+los 5 habitos x2 (razon)                   veredicto % {'tanda': 90, 'contenido': 0, 'inconcluyente': 10} | conjunta L p<0,05: 100 % | 'igual' % {'dudosos': 5, 'm_cierre': 6, 'horca_1a': 4, 'd_inicial': 6, 'raros': 5}
+los 5 habitos x2.5 (razon)                 veredicto % {'tanda': 100, 'contenido': 0, 'inconcluyente': 0} | conjunta L p<0,05: 100 % | 'igual' % {'dudosos': 0, 'm_cierre': 2, 'horca_1a': 0, 'd_inicial': 1, 'raros': 0}
+3 habitos x2                               veredicto % {'tanda': 77, 'contenido': 0, 'inconcluyente': 23} | conjunta L p<0,05: 91 % | 'igual' % {'dudosos': 5, 'm_cierre': 2, 'horca_1a': 4, 'd_inicial': 66, 'raros': 100}
+2 habitos x2                               veredicto % {'tanda': 35, 'contenido': 0, 'inconcluyente': 65} | conjunta L p<0,05: 82 % | 'igual' % {'dudosos': 5, 'm_cierre': 2, 'horca_1a': 85, 'd_inicial': 66, 'raros': 100}
+como de A-G a Botanica B, 50 %             veredicto % {'tanda': 12, 'contenido': 2, 'inconcluyente': 87} | conjunta L p<0,05: 37 % | 'igual' % {'dudosos': 99, 'm_cierre': 9, 'horca_1a': 75, 'd_inicial': 1, 'raros': 99}
+como de A-G a Botanica B, 100 %            veredicto % {'tanda': 83, 'contenido': 0, 'inconcluyente': 17} | conjunta L p<0,05: 96 % | 'igual' % {'dudosos': 82, 'm_cierre': 0, 'horca_1a': 52, 'd_inicial': 0, 'raros': 93}
+los 5 x2 solo en Botanica tardia           veredicto % {'tanda': 3, 'contenido': 0, 'inconcluyente': 97} | conjunta L p<0,05: 100 % | 'igual' % {'dudosos': 93, 'm_cierre': 24, 'horca_1a': 62, 'd_inicial': 54, 'raros': 98}
+control real: 231 parejas de hojas de A-G tratadas como si fueran la Botanica tardia: conjunta p<0,05 en 6.9 %, p<0,10 en 16.5 %
+hojas sueltas de A-G con p<0,05: [('D1', 0.04)]

@@ -1,0 +1,6 @@
+Voynich palabra pagina [(2901, 4637), (4531, 8251)]
+Voynich palabra hoja [(3544, 4637), (5773, 8251)]
+Voynich familia fina pagina [(3497, 4637), (6123, 8251)]
+Voynich familia fina hoja [(4007, 4637), (7080, 8251)]
+Voynich familia pagina [(4297, 4637), (7775, 8251)]
+Voynich familia hoja [(4520, 4637), (8089, 8251)]

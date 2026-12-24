@@ -1,0 +1,144 @@
+== A
+  todas       seguidas, mismo renglon             2.25 ± 0.54 | n [4.3, 0.7] | costumbres 0.31 (hasta 1.58) | Celso -2.09, recetario 0.93, bloques/pag -0.69, Timm 2.67 -> MAS QUE LAS COSTUMBRES
+  todas       seguidas, cruza el salto           -0.48 ± 0.04 | n [0.0, 0.1] | costumbres -0.23 (hasta 1.00) | Celso -0.54, recetario 0.13, bloques/pag -0.47, Timm 1.34 -> no supera
+  todas       seguidas, todo                      2.03 ± 0.55 | n [4.3, 0.9] | costumbres 0.42 (hasta 1.56) | Celso -2.32, recetario 0.98, bloques/pag -0.39, Timm 2.62 -> MAS QUE LAS COSTUMBRES
+  todas       una en medio, mismo renglon         1.60 ± 0.37 | n [2.2, 0.6] | costumbres 0.42 (hasta 1.36) | Celso 1.13, recetario 2.42, bloques/pag 0.14, Timm 3.33 -> MAS QUE LAS COSTUMBRES
+  todas       una en medio, cruza el salto       -0.84 ± 0.07 | n [0.0, 0.2] | costumbres -0.02 (hasta 1.67) | Celso 0.70, recetario 1.77, bloques/pag -0.54, Timm 3.11 -> no supera
+  todas       una en medio, todo                  1.19 ± 0.35 | n [2.3, 0.9] | costumbres 0.58 (hasta 1.32) | Celso 1.26, recetario 2.47, bloques/pag 0.53, Timm 3.61 -> no supera
+  todas       1-2, mismo renglon                  2.15 ± 0.38 | n [6.5, 1.3] | costumbres 0.63 (hasta 1.37) | Celso 0.37, recetario 1.99, bloques/pag 0.09, Timm 3.17 -> MAS QUE LAS COSTUMBRES
+  todas       1-2, cruza el salto                -1.12 ± 0.08 | n [0.0, 0.3] | costumbres -0.04 (hasta 1.49) | Celso 0.40, recetario 1.62, bloques/pag -0.57, Timm 3.19 -> no supera
+  todas       1-2, todo                           1.79 ± 0.39 | n [6.6, 1.7] | costumbres 0.70 (hasta 1.26) | Celso 0.47, recetario 2.02, bloques/pag 0.18, Timm 3.37 -> MAS QUE LAS COSTUMBRES
+  raras 2-3   seguidas, mismo renglon             2.77 ± 0.70 | n [3.0, 0.2] | costumbres -0.79 (hasta 1.77) | Celso -1.11, recetario 1.54, bloques/pag -1.17, Timm 3.08 -> MAS QUE LAS COSTUMBRES
+  raras 2-3   seguidas, cruza el salto           -0.16 ± 0.02 | n [0.0, 0.0] | costumbres -0.14 (hasta -0.13) | Celso -0.21, recetario -0.13, bloques/pag -0.23, Timm 1.40 -> no supera
+  raras 2-3   seguidas, todo                      2.64 ± 0.71 | n [3.0, 0.3] | costumbres -0.88 (hasta 2.09) | Celso -1.27, recetario 1.64, bloques/pag -1.32, Timm 3.11 -> MAS QUE LAS COSTUMBRES
+  raras 2-3   una en medio, mismo renglon        -0.79 ± 2.53 | n [0.0, 0.2] | costumbres -0.69 (hasta 1.63) | Celso 0.99, recetario 2.74, bloques/pag -0.99, Timm 3.67 -> no supera
+  raras 2-3   una en medio, cruza el salto       -0.31 ± 0.04 | n [0.0, 0.1] | costumbres -0.27 (hasta 1.21) | Celso -0.39, recetario 1.69, bloques/pag -0.43, Timm 2.97 -> no supera
+  raras 2-3   una en medio, todo                 -1.06 ± 2.52 | n [0.0, 0.3] | costumbres -0.93 (hasta 1.45) | Celso 1.03, recetario 3.09, bloques/pag 0.60, Timm 4.19 -> no supera
+  raras 2-3   1-2, mismo renglon                  2.31 ± 0.74 | n [3.0, 0.4] | costumbres -0.41 (hasta 1.94) | Celso 0.64, recetario 2.71, bloques/pag -0.16, Timm 3.74 -> MAS QUE LAS COSTUMBRES
+  raras 2-3   1-2, cruza el salto                -0.44 ± 0.05 | n [0.0, 0.1] | costumbres -0.38 (hasta 1.10) | Celso -0.55, recetario 1.94, bloques/pag -0.60, Timm 3.30 -> no supera
+  raras 2-3   1-2, todo                           2.03 ± 0.75 | n [3.0, 0.5] | costumbres 0.07 (hasta 1.72) | Celso 0.38, recetario 2.91, bloques/pag 0.31, Timm 4.05 -> MAS QUE LAS COSTUMBRES
+  4 a 9       seguidas, mismo renglon            -0.36 ± 1.35 | n [0.1, 0.3] | costumbres 0.18 (hasta 1.51) | Celso -1.11, recetario 0.23, bloques/pag -0.13, Timm 1.68 -> no supera
+  4 a 9       seguidas, cruza el salto           -0.18 ± 0.02 | n [0.0, 0.0] | costumbres -0.16 (hasta 1.13) | Celso -0.21, recetario -0.18, bloques/pag -0.13, Timm 0.57 -> no supera
+  4 a 9       seguidas, todo                     -0.51 ± 1.35 | n [0.1, 0.3] | costumbres 0.12 (hasta 1.58) | Celso -1.27, recetario 0.22, bloques/pag -0.06, Timm 1.72 -> no supera
+  4 a 9       una en medio, mismo renglon         1.85 ± 0.78 | n [1.4, 0.2] | costumbres 0.33 (hasta 1.30) | Celso 0.95, recetario 1.78, bloques/pag 0.04, Timm 2.45 -> MAS QUE LAS COSTUMBRES
+  4 a 9       una en medio, cruza el salto       -0.34 ± 0.04 | n [0.0, 0.1] | costumbres -0.30 (hasta 1.05) | Celso 0.19, recetario 1.03, bloques/pag -0.25, Timm 1.75 -> no supera
+  4 a 9       una en medio, todo                  1.56 ± 0.79 | n [1.4, 0.3] | costumbres 0.29 (hasta 1.28) | Celso 1.08, recetario 1.88, bloques/pag 0.01, Timm 2.79 -> MAS QUE LAS COSTUMBRES
+  4 a 9       1-2, mismo renglon                  1.33 ± 0.78 | n [1.5, 0.5] | costumbres 0.41 (hasta 1.31) | Celso 0.25, recetario 1.36, bloques/pag 0.09, Timm 2.37 -> no supera
+  4 a 9       1-2, cruza el salto                -0.49 ± 0.06 | n [0.0, 0.1] | costumbres -0.42 (hasta 1.26) | Celso 0.03, recetario 0.89, bloques/pag -0.36, Timm 1.66 -> no supera
+  4 a 9       1-2, todo                           1.04 ± 0.79 | n [1.5, 0.6] | costumbres 0.54 (hasta 1.36) | Celso 0.41, recetario 1.54, bloques/pag 0.05, Timm 2.65 -> no supera
+  10 o mas    seguidas, mismo renglon             1.57 ± 0.57 | n [1.2, 0.2] | costumbres 0.43 (hasta 0.92) | Celso -0.91, recetario -0.52, bloques/pag -0.20, Timm 1.25 -> MAS QUE LAS COSTUMBRES
+  10 o mas    seguidas, cruza el salto           -0.19 ± 0.04 | n [0.0, 0.0] | costumbres -0.02 (hasta 0.40) | Celso -0.17, recetario -0.20, bloques/pag -0.15, Timm 0.35 -> no supera
+  10 o mas    seguidas, todo                      1.41 ± 0.57 | n [1.2, 0.3] | costumbres 0.38 (hasta 0.83) | Celso -1.06, recetario -0.40, bloques/pag -0.34, Timm 1.33 -> MAS QUE LAS COSTUMBRES
+  10 o mas    una en medio, mismo renglon         1.33 ± 0.61 | n [0.8, 0.2] | costumbres 0.36 (hasta 0.99) | Celso 0.62, recetario 0.24, bloques/pag 0.25, Timm 1.43 -> MAS QUE LAS COSTUMBRES
+  10 o mas    una en medio, cruza el salto       -0.35 ± 0.07 | n [0.0, 0.1] | costumbres 0.07 (hasta 0.93) | Celso 0.31, recetario 0.08, bloques/pag -0.03, Timm 0.88 -> no supera
+  10 o mas    una en medio, todo                  1.11 ± 0.55 | n [0.9, 0.3] | costumbres 0.47 (hasta 1.18) | Celso 0.98, recetario 0.31, bloques/pag 0.23, Timm 1.59 -> no supera
+  10 o mas    1-2, mismo renglon                  1.78 ± 0.45 | n [2.0, 0.4] | costumbres 0.61 (hasta 1.06) | Celso -0.01, recetario 0.01, bloques/pag -0.01, Timm 1.66 -> MAS QUE LAS COSTUMBRES
+  10 o mas    1-2, cruza el salto                -0.50 ± 0.09 | n [0.0, 0.1] | costumbres 0.21 (hasta 0.78) | Celso 0.18, recetario -0.01, bloques/pag -0.16, Timm 1.05 -> no supera
+  10 o mas    1-2, todo                           1.51 ± 0.42 | n [2.1, 0.6] | costumbres 0.53 (hasta 1.07) | Celso 0.36, recetario 0.00, bloques/pag -0.02, Timm 1.75 -> MAS QUE LAS COSTUMBRES
+  frecuentes  seguidas, mismo renglon             0.40 ± 0.29 | n [0.8, 0.5] | costumbres 0.37 (hasta 0.49) | Celso -1.35, recetario -1.98, bloques/pag -0.65, Timm 0.25 -> no supera
+  frecuentes  seguidas, cruza el salto           -0.25 ± 0.09 | n [0.0, 0.1] | costumbres 0.12 (hasta 0.36) | Celso -0.27, recetario -0.50, bloques/pag -0.30, Timm -0.01 -> no supera
+  frecuentes  seguidas, todo                      0.29 ± 0.29 | n [0.8, 0.6] | costumbres 0.38 (hasta 0.63) | Celso -1.49, recetario -2.20, bloques/pag -0.73, Timm 0.27 -> no supera
+  frecuentes  una en medio, mismo renglon         0.74 ± 0.21 | n [0.8, 0.4] | costumbres 0.36 (hasta 0.68) | Celso 1.00, recetario -0.18, bloques/pag 0.17, Timm 0.76 -> MAS QUE LAS COSTUMBRES
+  frecuentes  una en medio, cruza el salto        0.02 ± 0.21 | n [0.1, 0.1] | costumbres 0.17 (hasta 0.75) | Celso 0.54, recetario -0.18, bloques/pag -0.06, Timm 0.41 -> no supera
+  frecuentes  una en medio, todo                  0.64 ± 0.18 | n [1.1, 0.6] | costumbres 0.39 (hasta 0.65) | Celso 1.12, recetario -0.23, bloques/pag 0.11, Timm 0.78 -> no supera
+  frecuentes  1-2, mismo renglon                  0.66 ± 0.20 | n [1.6, 0.9] | costumbres 0.45 (hasta 0.55) | Celso 0.23, recetario -1.05, bloques/pag -0.27, Timm 0.58 -> MAS QUE LAS COSTUMBRES
+  frecuentes  1-2, cruza el salto                -0.15 ± 0.22 | n [0.2, 0.2] | costumbres 0.20 (hasta 0.76) | Celso 0.34, recetario -0.47, bloques/pag -0.22, Timm 0.37 -> no supera
+  frecuentes  1-2, todo                           0.54 ± 0.19 | n [1.9, 1.2] | costumbres 0.42 (hasta 0.64) | Celso 0.40, recetario -1.06, bloques/pag -0.28, Timm 0.61 -> no supera
+  parecidas   seguidas, mismo renglon             1.41 ± 0.30 | n [12.7, 4.6] | costumbres 0.38 (hasta 0.89) | Celso -0.49, recetario 1.19, bloques/pag 0.10, Timm 2.09 -> MAS QUE LAS COSTUMBRES
+  parecidas   seguidas, cruza el salto           -0.29 ± 0.59 | n [0.5, 0.6] | costumbres 0.53 (hasta 1.71) | Celso -0.40, recetario -0.43, bloques/pag 0.15, Timm 1.66 -> no supera
+  parecidas   seguidas, todo                      1.21 ± 0.27 | n [13.4, 5.7] | costumbres 0.50 (hasta 1.00) | Celso -0.59, recetario 1.39, bloques/pag 0.27, Timm 2.09 -> MAS QUE LAS COSTUMBRES
+  parecidas   una en medio, mismo renglon         1.32 ± 0.34 | n [9.5, 3.7] | costumbres 0.42 (hasta 0.81) | Celso -1.10, recetario 0.13, bloques/pag 0.39, Timm 1.66 -> MAS QUE LAS COSTUMBRES
+  parecidas   una en medio, cruza el salto        0.84 ± 0.46 | n [2.5, 1.3] | costumbres 0.63 (hasta 1.38) | Celso -0.45, recetario -0.06, bloques/pag -0.08, Timm 1.69 -> no supera
+  parecidas   una en medio, todo                  1.27 ± 0.27 | n [14.0, 5.6] | costumbres 0.54 (hasta 0.97) | Celso -0.84, recetario 0.33, bloques/pag 0.45, Timm 1.76 -> MAS QUE LAS COSTUMBRES
+  parecidas   1-2, mismo renglon                  1.40 ± 0.19 | n [22.3, 8.3] | costumbres 0.39 (hasta 0.77) | Celso -0.85, recetario 0.81, bloques/pag 0.37, Timm 1.97 -> MAS QUE LAS COSTUMBRES
+  parecidas   1-2, cruza el salto                 0.57 ± 0.41 | n [3.0, 1.9] | costumbres 0.67 (hasta 1.44) | Celso -0.53, recetario 0.46, bloques/pag 0.03, Timm 1.84 -> no supera
+  parecidas   1-2, todo                           1.26 ± 0.20 | n [27.4, 11.3] | costumbres 0.50 (hasta 0.89) | Celso -0.86, recetario 1.10, bloques/pag 0.31, Timm 1.96 -> MAS QUE LAS COSTUMBRES
+  todas       3-5, mismo renglon                  2.24 ± 0.41 | n [5.7, 1.0] | costumbres 0.96 (hasta 1.54) | Celso 1.89, recetario 2.20, bloques/pag 0.37, Timm 2.64 -> MAS QUE LAS COSTUMBRES
+  todas       3-5, cruza el salto                 0.89 ± 0.39 | n [2.3, 1.1] | costumbres 0.69 (hasta 1.38) | Celso 1.83, recetario 2.84, bloques/pag 0.88, Timm 2.95 -> no supera
+  parecidas   3-5, mismo renglon                  1.06 ± 0.23 | n [13.8, 6.5] | costumbres 0.57 (hasta 0.97) | Celso 0.47, recetario 0.78, bloques/pag 0.37, Timm 1.69 -> MAS QUE LAS COSTUMBRES
+  parecidas   3-5, cruza el salto                 1.39 ± 0.21 | n [20.0, 7.5] | costumbres 0.57 (hasta 0.99) | Celso 1.15, recetario 0.87, bloques/pag 0.43, Timm 1.97 -> MAS QUE LAS COSTUMBRES
+  corte       todas: renglon menos salto          3.27 ± 0.40 | n  | costumbres 0.64 (hasta 1.14) | Celso -0.22, recetario 0.08, bloques/pag 0.21, Timm -0.00 -> MAS QUE LAS COSTUMBRES
+  corte       raras 2-3: renglon menos salto      2.75 ± 0.72 | n  | costumbres -0.07 (hasta 2.33) | Celso 0.06, recetario 0.44, bloques/pag -0.07, Timm 0.43 -> MAS QUE LAS COSTUMBRES
+  corte       4 a 9: renglon menos salto          1.82 ± 0.76 | n  | costumbres 0.48 (hasta 1.59) | Celso -0.23, recetario 0.41, bloques/pag 0.34, Timm 0.56 -> MAS QUE LAS COSTUMBRES
+  corte       10 o mas: renglon menos salto       2.28 ± 0.51 | n  | costumbres 0.25 (hasta 1.02) | Celso -0.17, recetario -0.20, bloques/pag 0.13, Timm 0.58 -> MAS QUE LAS COSTUMBRES
+  corte       frecuentes: renglon menos salto     0.82 ± 0.26 | n  | costumbres 0.19 (hasta 0.60) | Celso -0.15, recetario -0.64, bloques/pag -0.06, Timm 0.18 -> MAS QUE LAS COSTUMBRES
+  corte       parecidas: renglon menos salto      0.83 ± 0.40 | n  | costumbres -0.40 (hasta 1.25) | Celso -0.75, recetario 0.81, bloques/pag 0.04, Timm 0.11 -> no supera
+  VEREDICTO del salto: LO CORTA
+  todas, distancia 1: 22 casos, 19 tipos, 19 paginas; por lugar {'dentro': 22} | mas vistas: ['otaiin ×2', 'Key ×2', 'okey ×2', 'dam ×1', 'Coky ×1', 'dCor ×1', 'qoky ×1', 'kCy ×1', 'otCor ×1', 'okaiin ×1', 'qotol ×1', 'Tar ×1', 'otCey ×1', 'ykeol ×1', 'ykeey ×1', 'Sol ×1', 'oky ×1', 'qoekol ×1']
+  todas, distancia 2: 20 casos, 18 tipos, 17 paginas; por lugar {'dentro': 19, 'dibujo': 1} | mas vistas: ['d ×2', 'o ×2', 'dan ×1', 'Ceor ×1', 'qokol ×1', 'Cear ×1', 'od ×1', 'Cain ×1', 'kaiin ×1', 'qokCol ×1', 'qoteey ×1', 'dSor ×1', 'So ×1', 'Ceos ×1', 'okey ×1', 'ain ×1', 'Seeol ×1', 'Sor ×1']
+  parecidas, distancia 1: 57 casos, 56 tipos, 41 paginas; por lugar {'dibujo': 3, 'dentro': 50, 'renglon': 4} | mas vistas: ['okaiin otaiin ×2', 'Coety Coty ×1', 'dail dair ×1', 'pCeey pCey ×1', 'Ceey tCeey ×1', 'okeey qokeey ×1', 'Soldy doldy ×1', 'tSeody Seody ×1', 'Ceor Cear ×1', 'okaiin odaiin ×1', 'qokeey Cokeey ×1', 'CokCy Coky ×1', 'Seey teey ×1', 'ykeey okeey ×1', 'tCeey sCeey ×1', 'okor okCor ×1', 'dCey kCey ×1', 'Cokor Ckor ×1']
+  parecidas, distancia 2: 64 casos, 63 tipos, 41 paginas; por lugar {'dentro': 36, 'renglon': 16, 'parrafo': 5, 'dibujo': 7} | mas vistas: ['CotCy Coty ×2', 'kCor keor ×1', 'okeor okeom ×1', 'dCeo dCey ×1', 'kaiin paiin ×1', 'opCol otCol ×1', 'dody Cody ×1', 'qoTy qoKy ×1', 'Coky CokCy ×1', 'otod otol ×1', 'Coky tCoky ×1', 'kCor dCor ×1', 'opCey ofCey ×1', 'Copy Cody ×1', 'Teol Ceol ×1', 'okeeol okeol ×1', 'Seam keam ×1', 'Cokey okey ×1']
+  frecuentes, distancia 1: 69 casos, 23 tipos, 46 paginas; por lugar {'dentro': 64, 'renglon': 2, 'dibujo': 3} | mas vistas: ['Col ×22', 'daiin ×8', 'Cor ×6', 'dy ×5', 'Sol ×4', 'Sor ×3', 'ol ×2', 'Cy ×2', 'So ×2', 'okeol ×2', 'Sy ×1', 'Ty ×1', 'dol ×1', 'dar ×1', 'Cey ×1', 'Tol ×1', 's ×1', 'Caiin ×1']
+  frecuentes, distancia 2: 84 casos, 23 tipos, 50 paginas; por lugar {'dentro': 51, 'dibujo': 14, 'renglon': 17, 'parrafo': 2} | mas vistas: ['daiin ×27', 'Col ×10', 'Sol ×6', 's ×6', 'Ty ×5', 'or ×4', 'Cy ×3', 'y ×3', 'Cey ×2', 'Cor ×2', 'dy ×2', 'saiin ×2', 'qokol ×2', 'o ×1', 'Sy ×1', 'dal ×1', 'dain ×1', 'aiin ×1']
+== B
+  todas       seguidas, mismo renglon             1.80 ± 0.47 | n [4.7, 1.2] | costumbres 0.46 (hasta 1.58) | Celso -2.64, recetario 1.02, bloques/pag -0.43, Timm 2.94 -> MAS QUE LAS COSTUMBRES
+  todas       seguidas, cruza el salto           -0.55 ± 0.02 | n [0.0, 0.1] | costumbres -0.03 (hasta 1.46) | Celso -0.61, recetario -0.26, bloques/pag -0.55, Timm 1.27 -> no supera
+  todas       seguidas, todo                      1.65 ± 0.47 | n [4.7, 1.3] | costumbres 0.67 (hasta 1.61) | Celso -2.80, recetario 0.98, bloques/pag -0.43, Timm 2.89 -> MAS QUE LAS COSTUMBRES
+  todas       una en medio, mismo renglon         1.25 ± 0.34 | n [2.7, 1.0] | costumbres 0.67 (hasta 1.27) | Celso 1.50, recetario 3.20, bloques/pag 0.34, Timm 3.72 -> no supera
+  todas       una en medio, cruza el salto       -0.76 ± 0.32 | n [0.0, 0.2] | costumbres 0.23 (hasta 1.12) | Celso 1.17, recetario 2.29, bloques/pag -0.28, Timm 3.06 -> no supera
+  todas       una en medio, todo                  0.99 ± 0.36 | n [2.9, 1.3] | costumbres 0.64 (hasta 1.23) | Celso 1.72, recetario 3.25, bloques/pag 0.29, Timm 3.77 -> no supera
+  todas       1-2, mismo renglon                  1.66 ± 0.32 | n [7.4, 2.2] | costumbres 0.65 (hasta 1.24) | Celso 0.56, recetario 2.52, bloques/pag 0.06, Timm 3.51 -> MAS QUE LAS COSTUMBRES
+  todas       1-2, cruza el salto                -1.08 ± 0.32 | n [0.0, 0.4] | costumbres 0.07 (hasta 1.47) | Celso 0.84, recetario 2.01, bloques/pag -0.59, Timm 3.03 -> no supera
+  todas       1-2, todo                           1.43 ± 0.33 | n [7.6, 2.7] | costumbres 0.67 (hasta 1.35) | Celso 0.84, recetario 2.63, bloques/pag -0.03, Timm 3.51 -> MAS QUE LAS COSTUMBRES
+  raras 2-3   seguidas, mismo renglon             1.67 ± 1.45 | n [1.5, 0.3] | costumbres -0.27 (hasta 1.94) | Celso -1.47, recetario 1.71, bloques/pag -1.51, Timm 3.70 -> no supera
+  raras 2-3   seguidas, cruza el salto           -0.17 ± 0.01 | n [0.0, 0.0] | costumbres -0.15 (hasta 1.30) | Celso -0.24, recetario -0.16, bloques/pag -0.26, Timm 0.58 -> no supera
+  raras 2-3   seguidas, todo                      1.56 ± 1.45 | n [1.5, 0.3] | costumbres 0.75 (hasta 2.16) | Celso -1.60, recetario 1.62, bloques/pag -1.63, Timm 3.66 -> no supera
+  raras 2-3   una en medio, mismo renglon        -1.02 ± 2.55 | n [0.0, 0.3] | costumbres 0.61 (hasta 1.38) | Celso 1.02, recetario 3.88, bloques/pag -1.35, Timm 4.31 -> no supera
+  raras 2-3   una en medio, cruza el salto       -0.31 ± 0.02 | n [0.0, 0.1] | costumbres -0.29 (hasta 0.69) | Celso -0.43, recetario 2.02, bloques/pag -0.48, Timm 3.03 -> no supera
+  raras 2-3   una en medio, todo                 -1.25 ± 2.54 | n [0.0, 0.3] | costumbres 0.39 (hasta 1.17) | Celso 1.58, recetario 3.96, bloques/pag -0.86, Timm 4.48 -> no supera
+  raras 2-3   1-2, mismo renglon                  1.12 ± 1.60 | n [1.5, 0.6] | costumbres 0.70 (hasta 1.76) | Celso 0.26, recetario 3.48, bloques/pag -0.23, Timm 4.36 -> no supera
+  raras 2-3   1-2, cruza el salto                -0.45 ± 0.03 | n [0.0, 0.1] | costumbres -0.41 (hasta 1.62) | Celso -0.60, recetario 1.91, bloques/pag -0.67, Timm 3.35 -> no supera
+  raras 2-3   1-2, todo                           0.90 ± 1.60 | n [1.5, 0.7] | costumbres 0.73 (hasta 1.83) | Celso 0.85, recetario 3.53, bloques/pag -0.15, Timm 4.37 -> no supera
+  4 a 9       seguidas, mismo renglon             1.53 ± 0.71 | n [1.5, 0.4] | costumbres 0.40 (hasta 1.70) | Celso -1.48, recetario 0.80, bloques/pag -0.03, Timm 1.84 -> no supera
+  4 a 9       seguidas, cruza el salto           -0.20 ± 0.01 | n [0.0, 0.0] | costumbres -0.19 (hasta 0.65) | Celso -0.24, recetario -0.22, bloques/pag -0.20, Timm 0.48 -> no supera
+  4 a 9       seguidas, todo                      1.41 ± 0.71 | n [1.5, 0.4] | costumbres 0.48 (hasta 1.58) | Celso -1.60, recetario 0.83, bloques/pag -0.15, Timm 1.82 -> no supera
+  4 a 9       una en medio, mismo renglon         1.28 ± 0.83 | n [1.1, 0.3] | costumbres 0.72 (hasta 1.34) | Celso 1.14, recetario 2.55, bloques/pag 0.37, Timm 2.84 -> no supera
+  4 a 9       una en medio, cruza el salto       -0.37 ± 0.02 | n [0.0, 0.1] | costumbres 0.47 (hasta 1.07) | Celso 0.64, recetario 1.57, bloques/pag -0.34, Timm 1.90 -> no supera
+  4 a 9       una en medio, todo                  1.03 ± 0.70 | n [1.1, 0.4] | costumbres 0.80 (hasta 1.16) | Celso 1.17, recetario 2.67, bloques/pag 0.40, Timm 2.95 -> no supera
+  4 a 9       1-2, mismo renglon                  1.64 ± 0.53 | n [2.6, 0.7] | costumbres 0.65 (hasta 1.39) | Celso 0.36, recetario 2.14, bloques/pag 0.33, Timm 2.62 -> MAS QUE LAS COSTUMBRES
+  4 a 9       1-2, cruza el salto                -0.53 ± 0.03 | n [0.0, 0.1] | costumbres 0.39 (hasta 1.07) | Celso 0.45, recetario 1.40, bloques/pag -0.49, Timm 1.86 -> no supera
+  4 a 9       1-2, todo                           1.41 ± 0.47 | n [2.6, 0.8] | costumbres 0.71 (hasta 1.33) | Celso 0.42, recetario 2.24, bloques/pag 0.18, Timm 2.69 -> MAS QUE LAS COSTUMBRES
+  10 o mas    seguidas, mismo renglon             1.35 ± 0.36 | n [1.7, 0.5] | costumbres 0.40 (hasta 0.82) | Celso -1.42, recetario -0.69, bloques/pag -0.19, Timm 1.57 -> MAS QUE LAS COSTUMBRES
+  10 o mas    seguidas, cruza el salto           -0.26 ± 0.03 | n [0.0, 0.0] | costumbres 0.12 (hasta 0.39) | Celso -0.22, recetario -0.23, bloques/pag -0.17, Timm 0.45 -> no supera
+  10 o mas    seguidas, todo                      1.23 ± 0.36 | n [1.7, 0.6] | costumbres 0.41 (hasta 0.83) | Celso -1.53, recetario -0.66, bloques/pag -0.26, Timm 1.59 -> MAS QUE LAS COSTUMBRES
+  10 o mas    una en medio, mismo renglon         1.44 ± 0.33 | n [1.6, 0.4] | costumbres 0.37 (hasta 0.92) | Celso 1.17, recetario 0.64, bloques/pag 0.28, Timm 1.93 -> MAS QUE LAS COSTUMBRES
+  10 o mas    una en medio, cruza el salto       -0.29 ± 0.31 | n [0.0, 0.1] | costumbres 0.07 (hasta 0.56) | Celso 0.66, recetario 0.40, bloques/pag 0.12, Timm 0.98 -> no supera
+  10 o mas    una en medio, todo                  1.30 ± 0.23 | n [1.8, 0.6] | costumbres 0.39 (hasta 0.99) | Celso 1.26, recetario 0.81, bloques/pag 0.29, Timm 2.04 -> MAS QUE LAS COSTUMBRES
+  10 o mas    1-2, mismo renglon                  1.57 ± 0.33 | n [3.3, 0.9] | costumbres 0.46 (hasta 0.87) | Celso 0.42, recetario 0.13, bloques/pag 0.17, Timm 1.94 -> MAS QUE LAS COSTUMBRES
+  10 o mas    1-2, cruza el salto                -0.49 ± 0.31 | n [0.0, 0.1] | costumbres 0.13 (hasta 0.69) | Celso 0.50, recetario 0.25, bloques/pag 0.04, Timm 1.13 -> no supera
+  10 o mas    1-2, todo                           1.41 ± 0.27 | n [3.4, 1.1] | costumbres 0.45 (hasta 0.98) | Celso 0.54, recetario 0.29, bloques/pag 0.14, Timm 1.99 -> MAS QUE LAS COSTUMBRES
+  frecuentes  seguidas, mismo renglon             0.58 ± 0.22 | n [1.5, 0.9] | costumbres 0.33 (hasta 0.57) | Celso -1.72, recetario -2.41, bloques/pag -0.80, Timm 0.24 -> MAS QUE LAS COSTUMBRES
+  frecuentes  seguidas, cruza el salto           -0.21 ± 0.12 | n [0.0, 0.1] | costumbres 0.10 (hasta 0.57) | Celso -0.34, recetario -0.59, bloques/pag -0.30, Timm 0.20 -> no supera
+  frecuentes  seguidas, todo                      0.51 ± 0.22 | n [1.6, 1.0] | costumbres 0.37 (hasta 0.59) | Celso -1.85, recetario -2.55, bloques/pag -0.86, Timm 0.26 -> no supera
+  frecuentes  una en medio, mismo renglon         0.84 ± 0.21 | n [1.6, 0.8] | costumbres 0.34 (hasta 0.66) | Celso 0.95, recetario -0.28, bloques/pag 0.15, Timm 0.73 -> MAS QUE LAS COSTUMBRES
+  frecuentes  una en medio, cruza el salto       -0.19 ± 0.25 | n [0.1, 0.2] | costumbres 0.16 (hasta 0.40) | Celso 0.61, recetario -0.17, bloques/pag 0.08, Timm 0.49 -> no supera
+  frecuentes  una en medio, todo                  0.70 ± 0.20 | n [1.8, 1.0] | costumbres 0.38 (hasta 0.66) | Celso 1.03, recetario -0.25, bloques/pag 0.21, Timm 0.76 -> MAS QUE LAS COSTUMBRES
+  frecuentes  1-2, mismo renglon                  0.78 ± 0.19 | n [3.0, 1.7] | costumbres 0.38 (hasta 0.58) | Celso 0.12, recetario -1.17, bloques/pag -0.30, Timm 0.52 -> MAS QUE LAS COSTUMBRES
+  frecuentes  1-2, cruza el salto                -0.30 ± 0.20 | n [0.2, 0.3] | costumbres 0.26 (hasta 0.42) | Celso 0.39, recetario -0.50, bloques/pag -0.13, Timm 0.53 -> no supera
+  frecuentes  1-2, todo                           0.66 ± 0.19 | n [3.4, 2.1] | costumbres 0.41 (hasta 0.61) | Celso 0.25, recetario -1.06, bloques/pag -0.21, Timm 0.61 -> MAS QUE LAS COSTUMBRES
+  parecidas   seguidas, mismo renglon             1.58 ± 0.20 | n [22.4, 7.3] | costumbres 0.53 (hasta 0.91) | Celso -0.23, recetario 1.17, bloques/pag 0.01, Timm 2.18 -> MAS QUE LAS COSTUMBRES
+  parecidas   seguidas, cruza el salto           -0.20 ± 0.40 | n [0.6, 0.7] | costumbres -0.33 (hasta 0.89) | Celso -0.48, recetario 0.10, bloques/pag 0.63, Timm 1.79 -> no supera
+  parecidas   seguidas, todo                      1.47 ± 0.18 | n [23.5, 8.3] | costumbres 0.39 (hasta 0.88) | Celso -0.34, recetario 1.10, bloques/pag 0.04, Timm 2.21 -> MAS QUE LAS COSTUMBRES
+  parecidas   una en medio, mismo renglon         1.46 ± 0.20 | n [17.9, 6.3] | costumbres 0.39 (hasta 0.80) | Celso -0.62, recetario 0.50, bloques/pag 0.35, Timm 1.93 -> MAS QUE LAS COSTUMBRES
+  parecidas   una en medio, cruza el salto        0.30 ± 0.90 | n [1.8, 1.4] | costumbres -0.07 (hasta 1.17) | Celso -0.45, recetario 0.08, bloques/pag 0.27, Timm 1.74 -> no supera
+  parecidas   una en medio, todo                  1.28 ± 0.18 | n [20.5, 8.3] | costumbres 0.36 (hasta 0.81) | Celso -0.74, recetario 0.52, bloques/pag 0.39, Timm 1.93 -> MAS QUE LAS COSTUMBRES
+  parecidas   1-2, mismo renglon                  1.54 ± 0.07 | n [40.2, 13.7] | costumbres 0.52 (hasta 0.74) | Celso -0.41, recetario 0.95, bloques/pag 0.28, Timm 2.10 -> MAS QUE LAS COSTUMBRES
+  parecidas   1-2, cruza el salto                 0.16 ± 0.72 | n [2.4, 2.1] | costumbres 0.05 (hasta 0.98) | Celso -0.59, recetario 0.40, bloques/pag 0.19, Timm 1.86 -> no supera
+  parecidas   1-2, todo                           1.39 ± 0.09 | n [44.0, 16.6] | costumbres 0.44 (hasta 0.73) | Celso -0.44, recetario 0.86, bloques/pag 0.29, Timm 2.10 -> MAS QUE LAS COSTUMBRES
+  todas       3-5, mismo renglon                  1.46 ± 0.40 | n [6.3, 2.1] | costumbres 0.66 (hasta 1.21) | Celso 2.07, recetario 2.93, bloques/pag 0.89, Timm 2.95 -> MAS QUE LAS COSTUMBRES
+  todas       3-5, cruza el salto                 0.94 ± 0.67 | n [2.9, 1.4] | costumbres 0.48 (hasta 1.58) | Celso 2.07, recetario 2.88, bloques/pag 0.79, Timm 3.02 -> no supera
+  parecidas   3-5, mismo renglon                  0.94 ± 0.15 | n [26.2, 13.5] | costumbres 0.51 (hasta 0.75) | Celso 1.19, recetario 0.98, bloques/pag 0.36, Timm 1.94 -> MAS QUE LAS COSTUMBRES
+  parecidas   3-5, cruza el salto                 0.50 ± 0.25 | n [12.1, 8.5] | costumbres 0.36 (hasta 0.78) | Celso 0.56, recetario 0.97, bloques/pag 0.35, Timm 1.96 -> no supera
+  corte       todas: renglon menos salto          2.74 ± 0.48 | n  | costumbres 0.55 (hasta 1.60) | Celso -0.52, recetario 0.46, bloques/pag 0.86, Timm 0.36 -> MAS QUE LAS COSTUMBRES
+  corte       raras 2-3: renglon menos salto      1.57 ± 1.61 | n  | costumbres 1.12 (hasta 2.17) | Celso 0.11, recetario 1.51, bloques/pag 0.43, Timm 0.97 -> no supera
+  corte       4 a 9: renglon menos salto          2.17 ± 0.54 | n  | costumbres 0.30 (hasta 1.70) | Celso -0.21, recetario 0.75, bloques/pag 0.54, Timm 0.77 -> MAS QUE LAS COSTUMBRES
+  corte       10 o mas: renglon menos salto       2.06 ± 0.42 | n  | costumbres 0.29 (hasta 0.90) | Celso -0.13, recetario -0.19, bloques/pag 0.21, Timm 0.85 -> MAS QUE LAS COSTUMBRES
+  corte       frecuentes: renglon menos salto     1.08 ± 0.33 | n  | costumbres 0.14 (hasta 0.58) | Celso -0.14, recetario -0.62, bloques/pag -0.27, Timm 0.10 -> MAS QUE LAS COSTUMBRES
+  corte       parecidas: renglon menos salto      1.39 ± 0.69 | n  | costumbres 0.38 (hasta 1.18) | Celso 0.21, recetario 0.63, bloques/pag -0.03, Timm 0.19 -> MAS QUE LAS COSTUMBRES
+  VEREDICTO del salto: LO CORTA
+  todas, distancia 1: 41 casos, 37 tipos, 20 paginas; por lugar {'dentro': 41} | mas vistas: ['otain ×3', 'qopCedy ×2', 'Seol ×2', 'lSedy ×1', 'qokCdy ×1', 'CeKy ×1', 'qoty ×1', 'rol ×1', 'olkedy ×1', 'olkain ×1', 'SKedy ×1', 'ytedy ×1', 'eedy ×1', 'air ×1', 'qotedy ×1', 'Seky ×1', 'yty ×1', 'okal ×1']
+  todas, distancia 2: 36 casos, 34 tipos, 17 paginas; por lugar {'dentro': 34, 'renglon': 1, 'dibujo': 1} | mas vistas: ['opCedy ×2', 'okar ×2', 'r ×1', 'ain ×1', 'CTy ×1', 'tedy ×1', 'saiin ×1', 'CeTy ×1', 'rol ×1', 'olor ×1', 'dol ×1', 'Sedal ×1', 'otal ×1', 'rCey ×1', 'ytedy ×1', 'Cdam ×1', 'Cky ×1', 'okal ×1']
+  parecidas, distancia 1: 134 casos, 128 tipos, 22 paginas; por lugar {'dentro': 125, 'parrafo': 2, 'renglon': 7} | mas vistas: ['olCey lCey ×2', 'opCedy pCedy ×2', 'okar otar ×2', 'qokar qokal ×2', 'okeedy lkeedy ×2', 'otan otain ×2', 'okey okeSy ×1', 'olSed opSed ×1', 'olSey olSee ×1', 'oteeedy oteedy ×1', 'qeedy qoeedy ×1', 'ofoly oroly ×1', 'ykeey okeey ×1', 'rain sain ×1', 'otar otam ×1', 'qolkeey qolkeedy ×1', 'opCedy olpCedy ×1', 'lCdy dCdy ×1']
+  parecidas, distancia 2: 129 casos, 124 tipos, 22 paginas; por lugar {'dentro': 119, 'renglon': 6, 'dibujo': 1, 'parrafo': 3} | mas vistas: ['keedy kedy ×2', 'keey ykeey ×2', 'qokar qokal ×2', 'lkeey lkeedy ×2', 'okar okal ×2', 'qotar qotal ×1', 'olkeol okeol ×1', 'tedy kedy ×1', 'otCedy olCedy ×1', 'Sets Sety ×1', 'ytedy ykedy ×1', 'Seey teey ×1', 'okeey ykeey ×1', 'Seey SKey ×1', 'okaiin kaiin ×1', 'olSedy lSedy ×1', 'kSdy kedy ×1', 'olkaiin olkain ×1']
+  frecuentes, distancia 1: 122 casos, 35 tipos, 22 paginas; por lugar {'dentro': 115, 'renglon': 4, 'dibujo': 3} | mas vistas: ['qokeedy ×19', 'qokedy ×14', 'qokeey ×11', 'Cedy ×8', 'ar ×7', 'ol ×6', 'Sedy ×5', 'qol ×5', 'okaiin ×5', 'okeey ×4', 'or ×3', 'okedy ×3', 'qotedy ×3', 'qokain ×2', 'dar ×2', 'qokal ×2', 'qoteedy ×2', 'qokaiin ×2']
+  frecuentes, distancia 2: 159 casos, 36 tipos, 21 paginas; por lugar {'dentro': 139, 'renglon': 14, 'dibujo': 4, 'parrafo': 2} | mas vistas: ['Sedy ×14', 'Cedy ×12', 'ol ×12', 'qokeey ×12', 'qokedy ×12', 'Sey ×10', 'qokain ×10', 'qokeedy ×10', 'aiin ×9', 'Cey ×7', 'dy ×4', 'qol ×4', 'otedy ×4', 'okaiin ×4', 'ar ×4', 'daiin ×3', 'okeey ×3', 'okeedy ×2']

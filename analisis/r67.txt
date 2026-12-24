@@ -1,0 +1,57 @@
+== Parecido (bits por palabra respecto a la mejor referencia; % de veces que gana)
+f58       raices                     M3B:-0.08(4%) Bot2:0.00(49%) Baln:-0.26(0%) A-G:-0.27(0%) O-S:-0.01(46%)
+f58       terminacion a igual raiz   M3B:0.00(51%) Bot2:-0.01(49%) Baln:-0.27(0%) A-G:-0.35(0%) O-S:-0.46(0%)
+f58       las dos                    M3B:-0.07(21%) Bot2:0.00(79%) Baln:-0.52(0%) A-G:-0.61(0%) O-S:-0.47(0%)
+f58r      raices                     M3B:-0.11(0%) Bot2:0.00(63%) Baln:-0.32(0%) A-G:-0.15(0%) O-S:-0.02(37%)
+f58r      terminacion a igual raiz   M3B:-0.05(32%) Bot2:0.00(68%) Baln:-0.30(0%) A-G:-0.32(0%) O-S:-0.45(0%)
+f58r      las dos                    M3B:-0.16(4%) Bot2:0.00(96%) Baln:-0.62(0%) A-G:-0.46(0%) O-S:-0.47(0%)
+f58v      raices                     M3B:-0.06(14%) Bot2:0.00(44%) Baln:-0.21(0%) A-G:-0.40(0%) O-S:-0.01(42%)
+f58v      terminacion a igual raiz   M3B:0.00(73%) Bot2:-0.05(27%) Baln:-0.28(0%) A-G:-0.43(0%) O-S:-0.52(0%)
+f58v      las dos                    M3B:-0.01(51%) Bot2:0.00(49%) Baln:-0.44(0%) A-G:-0.78(0%) O-S:-0.48(0%)
+ctrl M3B  raices                     M3B:0.00(81%) Bot2:-0.22(11%) Baln:-0.16(8%) A-G:-0.42(0%) O-S:-0.29(0%)
+ctrl M3B  terminacion a igual raiz   M3B:0.00(72%) Bot2:-0.15(21%) Baln:-0.48(7%) A-G:-0.62(0%) O-S:-0.70(0%)
+ctrl M3B  las dos                    M3B:0.00(76%) Bot2:-0.38(17%) Baln:-0.64(7%) A-G:-1.04(0%) O-S:-0.99(0%)
+ctrl Bot2 raices                     M3B:-0.24(1%) Bot2:0.00(86%) Baln:-0.34(0%) A-G:-0.35(1%) O-S:-0.17(13%)
+ctrl Bot2 terminacion a igual raiz   M3B:-0.34(0%) Bot2:0.00(84%) Baln:-0.71(0%) A-G:-0.76(0%) O-S:-0.83(16%)
+ctrl Bot2 las dos                    M3B:-0.58(0%) Bot2:0.00(84%) Baln:-1.05(0%) A-G:-1.11(0%) O-S:-1.00(16%)
+ctrl Baln raices                     M3B:-0.23(0%) Bot2:-0.52(0%) Baln:0.00(100%) A-G:-0.82(0%) O-S:-0.51(0%)
+ctrl Baln terminacion a igual raiz   M3B:-0.38(0%) Bot2:-0.53(0%) Baln:0.00(100%) A-G:-0.82(0%) O-S:-0.99(0%)
+ctrl Baln las dos                    M3B:-0.61(0%) Bot2:-1.05(0%) Baln:0.00(100%) A-G:-1.63(0%) O-S:-1.49(0%)
+ctrl A-G  raices                     M3B:-0.69(0%) Bot2:-0.57(1%) Baln:-0.84(0%) A-G:0.00(91%) O-S:-0.32(8%)
+ctrl A-G  terminacion a igual raiz   M3B:-0.67(0%) Bot2:-0.58(0%) Baln:-1.05(0%) A-G:0.00(92%) O-S:-0.49(8%)
+ctrl A-G  las dos                    M3B:-1.36(0%) Bot2:-1.15(0%) Baln:-1.89(0%) A-G:0.00(94%) O-S:-0.82(6%)
+ctrl O-S  raices                     M3B:-0.33(0%) Bot2:-0.23(0%) Baln:-0.43(0%) A-G:-0.11(24%) O-S:0.00(76%)
+ctrl O-S  terminacion a igual raiz   M3B:-0.63(0%) Bot2:-0.67(0%) Baln:-1.36(0%) A-G:-0.51(0%) O-S:0.00(100%)
+ctrl O-S  las dos                    M3B:-0.96(0%) Bot2:-0.89(0%) Baln:-1.79(0%) A-G:-0.61(1%) O-S:0.00(99%)
+
+== Recto frente a vuelto (1 = lo que da mezclar los renglones)
+f58 f58r/f58v 2.83 p=0.002
+Rec f103r/f103v 1.22 p=0.188
+Rec f104r/f104v 1.90 p=0.002
+Rec f105r/f105v 1.60 p=0.006
+Rec f114r/f114v 1.67 p=0.010
+Rec f106r/f106v 1.32 p=0.106
+Rec f113r/f113v 2.26 p=0.002
+Rec f107r/f107v 1.60 p=0.012
+Rec f112r/f112v 1.63 p=0.024
+Rec f108r/f108v 1.37 p=0.068
+Rec f111r/f111v 2.01 p=0.002
+Baln f75r/f75v 0.87 p=0.623
+Baln f84r/f84v 1.42 p=0.062
+Baln f76r/f76v 1.42 p=0.058
+Baln f83r/f83v 1.96 p=0.004
+Baln f77r/f77v 2.07 p=0.002
+Baln f82r/f82v 1.37 p=0.084
+Baln f78r/f78v 2.21 p=0.002
+Baln f81r/f81v 2.27 p=0.002
+Baln f79r/f79v 1.79 p=0.004
+Baln f80r/f80v 1.48 p=0.040
+Bot2 f26r/f26v 1.15 p=0.321
+Bot2 f31r/f31v 1.85 p=0.008
+Bot2 f40r/f40v 0.77 p=0.727
+Bot2 f34r/f34v 1.42 p=0.106
+Bot2 f39r/f39v 1.60 p=0.050
+Bot2 f43r/f43v 1.42 p=0.076
+Bot2 f46r/f46v 1.62 p=0.042
+Bot2 f50r/f50v 0.65 p=0.906
+Bot2 f55r/f55v 0.89 p=0.591

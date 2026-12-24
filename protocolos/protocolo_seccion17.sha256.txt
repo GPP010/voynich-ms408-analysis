@@ -1,0 +1,12 @@
+Sellado: 2026-12-23T16:25:01Z
+1d01de33b57c9b4397733ad571984546b25ea83aa0e7ab82c3952f2cf62edd99  protocolo_seccion17.md
+e6170198aa497e1fab0a224069c39e67c30e187a23def992efbf7bb9d2fa2843  analisis/escala17.py
+16981e0a919f68e1ae0fb9b3fce048b8165639b47b722336c95310a9f2cb06de  analisis/corre17.py
+d0545c3abbf471c6ea4ab0cdb23d136921c348a504a5391519e234cb994b1749  analisis/calibra17a.py
+3ffd28d91f371d88d122f0a5f6959c8d38b627c72c7e7db863b867c0d1322b00  analisis/calibra17b.py
+df48073475c54e9ac2926bed7e676b068e3431d3e71740acc88eeba4b651cedd  analisis/habitos16.py
+582ae23e2d83d80504ec93d22b1baa87915b23572a5c5b8ff1734a23ecc17830  analisis/salto15.py
+Resellado: 2026-12-23T16:25:12Z (corre17.py fallo antes de dar resultados: dos funciones que no se podian enviar a los procesos; protocolo y medidas sin cambios. Las huellas de arriba de corre17.py corresponden a esa primera version)
+1d01de33b57c9b4397733ad571984546b25ea83aa0e7ab82c3952f2cf62edd99  protocolo_seccion17.md
+e6170198aa497e1fab0a224069c39e67c30e187a23def992efbf7bb9d2fa2843  analisis/escala17.py
+bf7846a6e1c4335be8efa582f6db0a5b707435524f427fe5f5e43994fe841c96  analisis/corre17.py

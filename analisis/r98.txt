@@ -1,0 +1,21 @@
+contexto [] nuevas 4874 | bits por palabra nueva {'Pt': 17.56, 'P20': 17.67, 'P0': 17.92, 'V1': 20.9, 'Nt': 24.5} | aciertos entre 1000 {'Pt': 855, 'P20': 801, 'P0': 709, 'V1': 703, 'Nt': 426} de 4560
+   Pt - P0: +0.35 (0.24 a 0.48) bits
+   Pt - V1: +3.34 (3.11 a 3.61) bits
+   Pt - Nt: +6.94 (6.57 a 7.23) bits
+   P20 - P0: +0.25 (0.18 a 0.33) bits
+   P20 - V1: +3.24 (2.99 a 3.49) bits
+   P20 - Nt: +6.84 (6.46 a 7.14) bits
+reparto ['1'] nuevas 4906 | bits por palabra nueva {'Pt': 17.59, 'P20': 17.68, 'Vm': 26.18, 'V1': 21.93, 'Nt': 24.44} | aciertos entre 1000 {'Pt': 817, 'P20': 780, 'Vm': 235, 'V1': 282, 'Nt': 451} de 4549
+   Pt - Vm: +8.59 (8.21 a 8.92) bits
+   Pt - V1: +4.34 (4.09 a 4.58) bits
+   Pt - Nt: +6.85 (6.55 a 7.08) bits
+   P20 - Vm: +8.49 (8.09 a 8.83) bits
+   P20 - V1: +4.24 (3.97 a 4.50) bits
+   P20 - Nt: +6.75 (6.42 a 7.00) bits
+reparto ['2'] nuevas 4928 | bits por palabra nueva {'Pt': 17.51, 'P20': 17.6, 'Vm': 26.11, 'V1': 21.92, 'Nt': 24.48} | aciertos entre 1000 {'Pt': 845, 'P20': 813, 'Vm': 247, 'V1': 291, 'Nt': 445} de 4597
+   Pt - Vm: +8.61 (8.13 a 8.95) bits
+   Pt - V1: +4.42 (4.18 a 4.67) bits
+   Pt - Nt: +6.97 (6.60 a 7.25) bits
+   P20 - Vm: +8.52 (8.04 a 8.87) bits
+   P20 - V1: +4.33 (4.07 a 4.58) bits
+   P20 - Nt: +6.88 (6.48 a 7.17) bits

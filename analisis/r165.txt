@@ -1,0 +1,24 @@
+MANO 2 (Balnearia) y MANO 3 (Estrellas). Parejas: [3395, 6350] | palabras comunes 640
+1 familias: +86 y +85 bits, z +6.7, p 0.0025 | 1 sin lo visto: +70 y +65 bits, z +6.0, p 0.0025 | 2 parejas: +38 y +40 bits, z +3.5, p 0.0005 | 3 sentido: +16 y +22 bits, z +1.7, p 0.0360
+por sentido de la prediccion, p 2->3 y 3->2: {'familias': [0.0002, 0.0002], 'parejas': [0.0005, 0.0005], 'sentido': [0.0625, 0.0347]}
+RESPUESTAS (familias, parejas, sentido): ('SI', 'SI', 'NO')
+descontando familias mas finas (dos primeros y ultimo), pregunta 2: +28 y +30 bits, z +2.9, p 0.0012 SI
+descontando familias mas finas (primero y dos ultimos), pregunta 2: +18 y +24 bits, z +2.2, p 0.0125 SI
+descontando familias mas finas (dos primeros y ultimo), pregunta 3: +11 y +18 bits, z +1.5, p 0.0667 no
+descontando familias mas finas (primero y dos ultimos), pregunta 3: +10 y +14 bits, z +1.4, p 0.0780 no
+barrido:
+  principal: primer signo y ultimo     +86 y +85 bits, z +6.7, p 0.0025 SI
+  dos primeros y ultimo                +76 y +89 bits, z +8.4, p 0.0025 SI
+  primero y dos ultimos                +78 y +77 bits, z +7.4, p 0.0025 SI
+  solo los dos ultimos                 +109 y +85 bits, z +8.2, p 0.0025 SI
+  solo los dos primeros                +184 y +154 bits, z +12.6, p 0.0025 SI
+  la de la seccion 28                  +106 y +78 bits, z +6.9, p 0.0025 SI
+  al azar (control)                    +21 y +20 bits, z +1.7, p 0.0524 no
+  sin lo visto                         +70 y +65 bits, z +6.0, p 0.0025 SI
+quitando una hoja, familias: z de +4.7 (T1) a +7.1; SI en 11 de 11
+quitando una hoja, parejas: z de +2.4 (T1) a +3.8; SI en 11 de 11
+quitando una hoja, sentido: z de +1.0 (M4) a +2.2; SI en 0 de 11
+informa, misma mano 2: Botanica B y Balnearia: parejas [1325, 3421] | 1 familias: +12 y +4 bits, z +0.9, p 0.1845 | 1 sin lo visto: -1 y +1 bits, z -0.0, p 0.4863 | 2 parejas: -1 y -1 bits, z -0.2, p 0.5764 | 3 sentido: -2 y -3 bits, z -0.7, p 0.7752
+informa, Botanica B (mano 2) y Estrellas (mano 3): parejas [1310, 6392] | 1 familias: +58 y +25 bits, z +4.6, p 0.0025 | 1 sin lo visto: +40 y +21 bits, z +3.4, p 0.0025 | 2 parejas: +13 y +13 bits, z +2.6, p 0.0030 | 3 sentido: -0 y +4 bits, z +0.4, p 0.3516
+informa, dentro de Balnearia, dos mitades: parejas [1718, 1749] | 1 familias: +44 y +46 bits, z +5.8, p 0.0025 | 1 sin lo visto: +24 y +24 bits, z +4.0, p 0.0025 | 2 parejas: +11 y +7 bits, z +1.2, p 0.0999 | 3 sentido: +20 y +16 bits, z +2.7, p 0.0010
+informa, dentro de Estrellas, dos mitades: parejas [3266, 3150] | 1 familias: +41 y +43 bits, z +4.2, p 0.0025 | 1 sin lo visto: +36 y +39 bits, z +4.0, p 0.0025 | 2 parejas: +10 y +10 bits, z +1.4, p 0.0889 | 3 sentido: -7 y -2 bits, z -0.7, p 0.7632

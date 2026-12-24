@@ -1,0 +1,63 @@
+1) Parecido entre uniones a traves del espacio y dentro de palabra (Spearman de log observado/esperado)
+  Voynich A                                    pares comparables  60 (cubren  63% de las uniones) rho=+0.73 p=0.002
+  Voynich B                                    pares comparables  74 (cubren  62% de las uniones) rho=+0.61 p=0.002
+  Italiano                                     pares comparables 172 (cubren  94% de las uniones) rho=+0.38 p=0.002
+  Latin                                        pares comparables 203 (cubren  94% de las uniones) rho=+0.09 p=0.097
+  Espanol                                      pares comparables 168 (cubren  93% de las uniones) rho=-0.03 p=0.661
+  Ingles medio                                 pares comparables 236 (cubren  92% de las uniones) rho=+0.12 p=0.072
+  Latin con grafias de copista                 pares comparables 192 (cubren  60% de las uniones) rho=+0.05 p=0.282
+  Italiano, espacios por silaba                pares comparables 124 (cubren  75% de las uniones) rho=+0.50 p=0.002
+  Italiano, bloques al azar                    pares comparables 301 (cubren  97% de las uniones) rho=+0.97 p=0.002
+  Cifra verbosa (letra->grupo, esp. reales)    pares comparables  65 (cubren  99% de las uniones) rho=+0.01 p=0.471
+  Cifra verbosa (bloques, tablas mias)         pares comparables 218 (cubren 100% de las uniones) rho=-0.08 p=0.903
+  Cifra tipo Naibbe (trozos de Voy B)          pares comparables  52 (cubren  61% de las uniones) rho=+0.21 p=0.115
+   Voynich A mas marcadas a traves del espacio [x|y fuera, dentro]: [('s|k', -4.9, -1.8), ('s|t', -2.4, -4.9), ('s|a', 2.1, 1.9), ('r|k', -2.1, -3.6), ('y|a', -2.1, -3.5), ('r|t', -2.0, -4.7), ('r|r', -1.6, -3.1), ('o|k', 1.5, 1.7), ('s|d', -1.3, -5.1), ('r|a', 1.2, 1.7), ('d|T', -1.2, -2.3), ('o|t', 1.1, 1.7), ('y|t', 1.0, 2.9), ('d|y', 1.0, 1.4), ('e|C', -1.0, -3.4), ('y|k', 1.0, 2.6)]
+   Voynich B mas marcadas a traves del espacio [x|y fuera, dentro]: [('s|a', 2.6, 2.5), ('o|S', -2.6, -2.4), ('y|a', -2.5, -3.2), ('s|d', -2.3, -1.8), ('s|r', -2.3, -4.4), ('o|l', 2.3, 1.9), ('o|r', 2.2, 0.9), ('e|C', -2.0, -1.9), ('s|k', -2.0, -2.1), ('r|l', -1.9, -3.0), ('r|a', 1.8, 2.3), ('r|r', -1.7, -6.5), ('r|d', -1.6, -2.0), ('n|e', -1.6, -4.0), ('r|s', -1.5, -2.3), ('d|k', -1.5, -4.7)]
+
+2) Prueba de la d-: % con d delante de aiin,ain,air,ar,al,am,or,ol, segun el signo previo, fuera y dentro de palabra
+   Voynich A
+     tras y: fuera    92% (322) | dentro     83% (47)
+     tras l: fuera    85% (267) | dentro    35% (156)
+     tras n: fuera    77% (151) | dentro       0% (2)
+     tras r: fuera    48% (199) | dentro      1% (93)
+     tras s: fuera     22% (60) | dentro     0% (148)
+     tras o: fuera     65% (40) | dentro    76% (398)
+     tras e: fuera      67% (3) | dentro     1% (721)
+     tras d: fuera     46% (13) | dentro            -
+     tras a: fuera      33% (3) | dentro      50% (4)
+     tras C: fuera            - | dentro    1% (1037)
+     tras S: fuera     100% (1) | dentro     0% (286)
+     tras k: fuera            - | dentro     0% (524)
+     tras t: fuera            - | dentro     1% (364)
+   Voynich B
+     tras y: fuera    64% (610) | dentro     52% (29)
+     tras l: fuera    44% (262) | dentro    10% (434)
+     tras n: fuera    21% (359) | dentro      6% (17)
+     tras r: fuera     5% (516) | dentro     1% (481)
+     tras s: fuera     1% (136) | dentro     0% (360)
+     tras o: fuera     53% (32) | dentro    72% (428)
+     tras e: fuera       0% (3) | dentro   39% (1208)
+     tras d: fuera     13% (23) | dentro            -
+     tras a: fuera      25% (4) | dentro     73% (11)
+     tras C: fuera     100% (2) | dentro    30% (500)
+     tras S: fuera     100% (1) | dentro    18% (194)
+     tras k: fuera       0% (4) | dentro    0% (2368)
+     tras t: fuera       0% (3) | dentro    1% (1141)
+
+3) Espacios dudosos segun la union (la distancia fisica es menor en estas uniones?)
+   Voynich A: media 8.3% dudosos; [('o|k', '45%', 77), ('s|a', '43%', 67), ('r|a', '34%', 119), ('o|d', '29%', 76), ('y|t', '17%', 132), ('y|k', '17%', 241), ('l|s', '16%', 87), ('o|C', '14%', 74), ('l|d', '13%', 407)] ... [('y|q', '0%', 450), ('n|C', '1%', 306), ('y|o', '1%', 442), ('y|S', '2%', 194), ('n|o', '2%', 254)]
+   Voynich B: media 7.9% dudosos; [('l|k', '47%', 292), ('o|l', '43%', 151), ('l|a', '33%', 111), ('s|a', '32%', 208), ('r|a', '28%', 742), ('y|t', '20%', 220), ('y|k', '20%', 279), ('r|y', '19%', 110), ('l|S', '19%', 405)] ... [('n|q', '0%', 255), ('n|C', '0%', 976), ('y|o', '0%', 1878), ('y|y', '1%', 220), ('n|S', '1%', 511)]
+
+4) Fusion: % de pares contiguos cuya union es otra palabra del texto (sin contar dudosos), frente a barajar la linea
+  Voynich A                                     3.04% frente a  2.59% (x1.17, z=2.8)
+  Voynich B                                     4.00% frente a  2.93% (x1.37, z=13.2)
+  Italiano                                      0.40% frente a  0.35% (x1.17, z=0.7)
+  Latin                                         0.05% frente a  0.09% (x0.51, z=-1.2)
+  Espanol                                       0.30% frente a  1.03% (x0.29, z=-7.4)
+  Ingles medio                                  0.04% frente a  0.09% (x0.38, z=-2.0)
+  Latin con grafias de copista                  0.00% frente a  0.06% (x0.00, z=-1.9)
+  Italiano, espacios por silaba                 0.00% frente a  0.13% (x0.00, z=-4.1)
+  Italiano, bloques al azar                     1.80% frente a  0.49% (x3.64, z=17.8)
+  Cifra verbosa (letra->grupo, esp. reales)     2.26% frente a  1.60% (x1.42, z=6.5)
+  Cifra verbosa (bloques, tablas mias)          0.47% frente a  0.41% (x1.15, z=1.0)
+  Cifra tipo Naibbe (trozos de Voy B)           0.42% frente a  0.68% (x0.62, z=-2.8)

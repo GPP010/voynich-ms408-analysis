@@ -1,0 +1,31 @@
+JSD de vocabulario, muestras de 700 palabras (media de 30); diagonal = ruido de muestreo
+            Botanic-A  Farmace-A  Recetas-A  Balnear-B  Botanic-B  Recetas-B  Solo te-B
+  Botanic-A     0.488      0.591      0.683      0.735      0.685      0.728      0.683
+  Farmace-A     0.593      0.456      0.652      0.681      0.652      0.664      0.649
+  Recetas-A     0.687      0.647        nan      0.684      0.627      0.661      0.614
+  Balnear-B     0.740      0.678      0.685      0.359      0.557      0.531      0.495
+  Botanic-B     0.688      0.649      0.630      0.559      0.484      0.578      0.513
+  Recetas-B     0.722      0.667      0.659      0.529      0.575      0.499      0.524
+  Solo te-B     0.689      0.647      0.613      0.497      0.513      0.525      0.444
+
+Rasgos por seccion/lengua (% de palabras)
+                       qo-        -dy       -edy cho/chol/chor -aiin/-ain     ok/ot-    -ol/-or    -al/-ar      daiin
+Botanica-A             8.9        6.1        0.1       10.9       14.1        8.0       24.1        6.7        4.9 7967
+Botanica-B             9.6       26.4       13.4        2.0       14.2       13.4        8.8       14.5        2.1 3462
+Recetas-A             13.2        5.9        0.8        5.9       10.1       13.6       12.0       29.5        1.2 750
+Solo texto-B          15.4       22.0       12.8        2.3       14.9       11.0       12.0       17.5        1.1 2076
+Balnearia-B           24.3       30.1       26.0        0.3       12.7        8.8       14.9       11.1        1.3 6240
+Farmaceutica-A        12.2        8.9        0.5        6.9       12.2       10.8       29.8        7.1        4.2 2306
+Recetas-B             16.9       19.7       14.6        2.7       18.4       14.3        9.1       14.5        1.1 10836
+Zod.anillos--          1.5       11.2        4.2        5.0       11.1       33.6        9.2       19.6        1.1 947
+Zod.rotulos--          0.3       15.1        3.2        0.9        7.3       46.5        3.2       20.1        0.6 344
+
+Permutacion por paginas (tema con escriba fijo / escriba con tema fijo)
+Mano 2: Botanica vs Balnearia: 20 vs 19 pags, sim.dentro - sim.entre = 0.1069, p=0.0005
+Mano 3 (B): Botanica vs Recetas: 6 vs 22 pags, sim.dentro - sim.entre = 0.1367, p=0.0005
+Mano 1: Botanica vs Farmaceutica: 95 vs 16 pags, sim.dentro - sim.entre = 0.0196, p=0.0185
+Botanica B: mano 2 vs mano 3: 20 vs 6 pags, sim.dentro - sim.entre = 0.0348, p=0.0060
+Botanica: lengua A vs B: 95 vs 32 pags, sim.dentro - sim.entre = 0.0806, p=0.0005
+Clasificador por vocabulario 171/185 {'BotA': '86/95', 'BotB': '30/32', 'Baln': '19/19', 'Farm': '16/16', 'Rec': '20/23'} mayoria 95
+
+Botanica A, similitud media entre paginas: {'mismo cuaderno': (0.229, 474), 'misma hoja': (0.2467, 51), 'otro cuaderno': (0.2036, 3940)}

@@ -1,0 +1,39 @@
+caso malo lk 12: mal alineado f113v 27 4.15
+caso malo sa 25: lectura dudosa f99r 12 0.3
+== 1. por pareja: hueco bruto, base e incremento (media [IC], mediana)
+ol: espacio n=21 (dudosos 11) 0.73 [0.64,0.83] med 0.66 p10-90 0.48-1.11 | base n=305 0.22 [0.20,0.24] med 0.22 | incr 0.51 [0.41,0.61] indice 0.46 | prop espacio 0.06 | espacios sobre mediana firme 0.05, base >0,51 0.02
+lk: espacio n=36 (dudosos 12) 0.82 [0.76,0.88] med 0.80 p10-90 0.62-1.04 | base n=82 0.33 [0.29,0.36] med 0.29 | incr 0.49 [0.43,0.56] indice 0.44 | prop espacio 0.31 | espacios sobre mediana firme 0.03, base >0,51 0.11
+la: espacio n=16 (dudosos 5) 0.84 [0.66,1.03] med 0.82 p10-90 0.36-1.34 | base n=42 0.24 [0.19,0.29] med 0.29 | incr 0.60 [0.42,0.78] indice 0.54 | prop espacio 0.28 | espacios sobre mediana firme 0.19, base >0,51 0.02
+sa: espacio n=19 (dudosos 4) 1.00 [0.80,1.20] med 0.89 p10-90 0.56-1.66 | base n=34 0.53 [0.44,0.64] med 0.49 | incr 0.47 [0.26,0.69] indice 0.42 | prop espacio 0.36 | espacios sobre mediana firme 0.21, base >0,51 0.41
+ra: espacio n=113 (dudosos 27) 1.04 [0.98,1.11] med 0.96 p10-90 0.62-1.62 | base n=39 0.39 [0.33,0.46] med 0.45 | incr 0.65 [0.56,0.74] indice 0.58 | prop espacio 0.74 | espacios sobre mediana firme 0.31, base >0,51 0.28
+entre parejas, hueco bruto: eta2 0.102 p 0.0002 | incremento: eta2 0.044 p 0.0625 | incremento solo seguros: eta2 0.054 p 0.0877
+== 1b. por grupo (n espacio / media ; n base / media)
+ol A-m1 5: 0.80 ; 74: 0.26 | A-m3 1: 0.47 ; 41: 0.21 | B-m2 0: nan ; 59: 0.19 | B-m3 14: 0.70 ; 92: 0.24 | B-m5 1: 1.11 ; 39: 0.17
+lk A-m1 7: 0.80 ; 2: 0.60 | A-m3 2: 1.04 ; 5: 0.26 | B-m2 3: 0.69 ; 19: 0.33 | B-m3 20: 0.82 ; 50: 0.31 | B-m5 4: 0.84 ; 6: 0.44
+la A-m1 0: nan ; 1: 0.38 | A-m3 7: 0.59 ; 20: 0.16 | B-m2 0: nan ; 5: 0.28 | B-m3 7: 1.12 ; 14: 0.37 | B-m5 2: 0.69 ; 2: 0.00
+sa A-m1 1: 1.09 ; 3: 0.32 | A-m3 6: 0.90 ; 2: 0.44 | B-m2 4: 0.80 ; 21: 0.62 | B-m3 8: 1.16 ; 5: 0.44 | B-m5 0: nan ; 3: 0.34
+ra A-m1 5: 0.99 ; 2: 0.57 | A-m3 21: 0.90 ; 2: 0.41 | B-m2 20: 1.04 ; 3: 0.37 | B-m3 61: 1.11 ; 29: 0.37 | B-m5 6: 0.93 ; 3: 0.48
+* A-m1 18: 0.87 ; 82: 0.28 | A-m3 37: 0.84 ; 70: 0.21 | B-m2 27: 0.96 ; 107: 0.31 | B-m3 110: 1.01 ; 190: 0.29 | B-m5 13: 0.88 ; 53: 0.22
+composicion {'A-m1': {'ol': 5, 'lk': 7, 'la': 0, 'sa': 1, 'ra': 5}, 'A-m3': {'ol': 1, 'lk': 2, 'la': 7, 'sa': 6, 'ra': 21}, 'B-m2': {'ol': 0, 'lk': 3, 'la': 0, 'sa': 4, 'ra': 20}, 'B-m3': {'ol': 14, 'lk': 20, 'la': 7, 'sa': 8, 'ra': 61}, 'B-m5': {'ol': 1, 'lk': 4, 'la': 2, 'sa': 0, 'ra': 6}}
+firme bruto {'A-m1': 1.11, 'A-m3': 1.23, 'B-m2': 1.34, 'B-m3': 1.23, 'B-m5': 1.09} dudosos entre debiles {'A-m1': 0.5, 'A-m3': 0.32, 'B-m2': 0.3, 'B-m3': 0.23, 'B-m5': 0.38}
+mano 3, A menos B, a igual pareja: -0.23 [-0.39,-0.05]
+== 3. base: efecto en el indice
+sin los 2 casos malos                        n 205/592 intra 0.17 debil 0.95 firme 1.24 | Dd 0.59 [0.53,0.64] Df 1.11 [1.08,1.16] | I 0.53 [0.47,0.58] NO CONCLUYENTE
+idem Dnuc                                    n 205/587 intra 0.37 debil 1.16 firme 1.36 | Dd 0.59 [0.54,0.64] Df 1.04 [1.00,1.12] | I 0.57 [0.50,0.62] INTERMEDIA
+y sin 15 unidos con hueco visible (extremo)  n 205/592 intra 0.17 debil 0.95 firme 1.24 | Dd 0.61 [0.54,0.67] Df 1.11 [1.08,1.16] | I 0.54 [0.48,0.60] NO CONCLUYENTE
+base por signo derecho {'o': (888, 0.13), 'q': (1, 0.06), 'C': (233, 0.24), 'S': (81, 0.28), 'a': (786, 0.21), 'k': (557, 0.25), 'l': (589, 0.16)} | base por signo izquierdo {'r': (104, 0.39), 's': (64, 0.46), 'l': (345, 0.29), 'o': (1337, 0.25), 'n': (3, 0.27), 'y': (97, 0.31), 'd': (719, 0.19), 'a': (993, 0.12)}
+peso de firmes por derecho Counter({'o': 292, 'q': 205, 'C': 67, 'S': 28})
+== espacios de otras parejas con las mismas letras: n izq {'r': 269, 's': 37, 'l': 286, 'o': 49} n der {'a': 52, 'k': 43, 'l': 93}
+ol: observado 0.73, esperado como espacio corriente de esas letras 0.83, dif -0.10 [-0.37,0.09]
+lk: observado 0.82, esperado como espacio corriente de esas letras 0.76, dif 0.06 [-0.06,0.18]
+la: observado 0.84, esperado como espacio corriente de esas letras 0.96, dif -0.12 [-0.37,0.15]
+sa: observado 1.00, esperado como espacio corriente de esas letras 1.15, dif -0.15 [-0.47,0.16]
+ra: observado 1.04, esperado como espacio corriente de esas letras 1.08, dif -0.03 [-0.23,0.12]
+*: observado 0.95, esperado como espacio corriente de esas letras 0.99, dif -0.04 [-0.21,0.08]
+r|x {'ro': (115, 1.24), 'ra': (113, 1.04), 'rC': (52, 1.27), 'rS': (34, 1.22), 'rq': (17, 1.21), 'ry': (14, 1.26), 'rd': (10, 1.29), 'rk': (6, 0.99), 'rl': (5, 1.18)}
+s|x {'so': (21, 1.19), 'sa': (19, 1.0), 'sC': (4, 1.85), 'sS': (3, 1.04), 'sq': (3, 1.2), 'ss': (1, 2.16), 'sd': (1, 1.85), 'st': (1, 2.68), 'sy': (1, 1.31)}
+l|x {'lo': (71, 1.2), 'lC': (54, 1.08), 'lS': (36, 0.97), 'lk': (36, 0.82), 'lq': (34, 1.06), 'ld': (31, 1.12), 'll': (19, 1.11), 'la': (16, 0.84), 'lt': (13, 1.18)}
+o|x {'ol': (21, 0.73), 'od': (10, 0.85), 'oo': (10, 1.11), 'or': (5, 0.62), 'oq': (5, 0.98), 'oy': (3, 1.14), 'ok': (3, 0.62), 'oa': (3, 1.82), 'oC': (3, 0.65)}
+x|a {'ra': (113, 1.04), 'na': (27, 1.0), 'sa': (19, 1.0), 'la': (16, 0.84), 'ya': (9, 0.93), 'da': (5, 1.01), 'oa': (3, 1.82), 'ka': (2, 0.93), 'xa': (2, 0.9)}
+x|k {'lk': (36, 0.82), 'yk': (29, 0.85), 'rk': (6, 0.99), 'ok': (3, 0.62), 'nk': (3, 1.05), 'ak': (1, 0.59), 'sk': (1, 1.0)}
+x|l {'yl': (61, 1.05), 'ol': (21, 0.73), 'll': (19, 1.11), 'rl': (5, 1.18), 'nl': (2, 1.46), 'dl': (2, 0.97), 'sl': (1, 1.02), 'el': (1, 0.66), 'kl': (1, 1.63)}

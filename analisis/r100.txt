@@ -1,0 +1,48 @@
+752 parrafos 4035 renglones | abren 713 cierran 713 | renglones por parrafo Counter({3: 163, 4: 140, 5: 96, 6: 80, 2: 67, 12: 49, 7: 44, 1: 32, 8: 31, 9: 21, 10: 18, 11: 11})
+A 258 hojas 28 {'dentro': 8304, 'a dos palabras': 6107, 'entre renglones': 1278, 'dudoso': 796, 'dibujo': 517} [(('H', '1'), 203), (('P', '1'), 44), (('S', '3'), 7), (('T', '1'), 4)]
+B 494 hojas 20 {'dentro': 18711, 'a dos palabras': 15188, 'dibujo': 219, 'dudoso': 1620, 'entre renglones': 1952} [(('S', '3'), 272), (('B', '2'), 92), (('H', '2'), 42), (('T', '2'), 31), (('H', '3'), 13), (('S', '-'), 13), (('H', '5'), 11), (('C', '2'), 11), (('T', '5'), 5), (('C', '4'), 4)]
+ultimas de parrafo con cierre marcado y 3 o mas palabras 665 | subtipos [('P0', 3850), ('Pb', 88), ('P1', 58), ('Pc', 17), ('Pr', 12), ('Pt', 10)]
+TAL CUAL {'dentro': '1.01 (0.94 a 1.08) n=27015', 'a dos palabras': '-0.03 (-0.08 a 0.00) n=21295', 'dudoso': '1.41 (1.29 a 1.57) n=2416', 'dibujo': '0.28 (0.08 a 0.48) n=736'}
+LIMPIO {'dentro': '1.01 (0.93 a 1.09) n=26479', 'a dos palabras': '-0.04 (-0.09 a 0.00) n=20933', 'dudoso': '1.38 (1.24 a 1.54) n=2395', 'dibujo': '0.21 (-0.15 a 0.63) n=675'}
+tal cual verdad 0.0: razon con dentro 0.02; ancho del IC 0.18 {'SIN ENLACE': 10}
+tal cual verdad 0.25: razon con dentro 0.24; ancho del IC 0.19 {'ENLACE DEBIL': 10}
+tal cual verdad 0.5: razon con dentro 0.46; ancho del IC 0.20 {'SIN DECIDIR': 8, 'ENLACE DEBIL': 2}
+tal cual verdad 1.0: razon con dentro 0.98; ancho del IC 0.28 {'ENLACE COMO DENTRO': 10}
+limpio verdad 0.0: razon con dentro 0.01; ancho del IC 0.22 {'SIN ENLACE': 9, 'ENLACE DEBIL': 1}
+limpio verdad 0.25: razon con dentro 0.25; ancho del IC 0.24 {'SIN DECIDIR': 1, 'ENLACE DEBIL': 9}
+limpio verdad 0.5: razon con dentro 0.47; ancho del IC 0.26 {'SIN DECIDIR': 9, 'ENLACE DEBIL': 1}
+limpio verdad 1.0: razon con dentro 0.99; ancho del IC 0.31 {'ENLACE COMO DENTRO': 10}
+== 2 (B)
+   qo-       tras -y 35.4 % | tras consonante 6.6 % | tras otra 12.4 %
+   o+galaza  tras -y 12.2 % | tras consonante 12.3 % | tras otra 7.9 %
+   ol-,or-   tras -y 6.1 % | tras consonante 13.7 % | tras otra 12.9 %
+== 3 (B)
+   qo-       tras -y 33.0 % | tras consonante 8.6 % | tras otra 11.0 %
+   o+galaza  tras -y 17.5 % | tras consonante 19.3 % | tras otra 8.9 %
+   ol-,or-   tras -y 3.1 % | tras consonante 5.9 % | tras otra 4.3 %
+== B
+   qo-       tras -y 34.0 % | tras consonante 7.5 % | tras otra 11.8 %
+   o+galaza  tras -y 14.3 % | tras consonante 15.3 % | tras otra 8.1 %
+   ol-,or-   tras -y 4.7 % | tras consonante 10.1 % | tras otra 9.0 %
+== A
+   qo-       tras -y 15.9 % | tras consonante 7.7 % | tras otra 6.0 %
+   o+galaza  tras -y 10.1 % | tras consonante 10.3 % | tras otra 6.2 %
+   ol-,or-   tras -y 1.2 % | tras consonante 4.3 % | tras otra 3.9 %
+Counter({'interior, tras consonante': 12602, 'interior, tras -y': 10539, 'comienzo de renglon': 3302, 'interior, tras otra': 2441, 'tras dibujo': 741, 'abre parrafo': 689})
+verdad: interior, tras consonante B indice -0.00 ancho 0.11 {'COMO SIN -y DELANTE': 12}
+verdad: interior, tras consonante 2 (B) indice 0.01 ancho 0.13 {'COMO SIN -y DELANTE': 12}
+verdad: interior, tras consonante 3 (B) indice 0.02 ancho 0.21 {'COMO SIN -y DELANTE': 12}
+verdad: interior, tras -y B indice 1.02 ancho 0.22 {'COMO TRAS -y': 12}
+verdad: interior, tras -y 2 (B) indice 1.01 ancho 0.29 {'COMO TRAS -y': 12}
+verdad: interior, tras -y 3 (B) indice 1.04 ancho 0.28 {'COMO TRAS -y': 12}
+formas falsas por texto sin diferencias [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+tamaños Counter({'interior': 27914, '(a) fin de renglon': 3229, '(d) etiqueta': 946, '(c) ante un dibujo': 728, '(b) fin de parrafo': 658, '(d) radio': 99, '(d) circulo': 79}) | elegibles Counter({'interior': 12927, '(a) fin de renglon': 1800, '(d) etiqueta': 502, '(b) fin de parrafo': 348, '(c) ante un dibujo': 293, '(d) radio': 48, '(d) circulo': 47})
+largo relativo Counter({('(a) fin de renglon', 'lleno'): 2875, ('(a) fin de renglon', 'medio'): 318, ('(b) fin de parrafo', 'corto'): 306, ('(b) fin de parrafo', 'medio'): 288, ('(b) fin de parrafo', 'lleno'): 60, ('(a) fin de renglon', 'corto'): 36, ('(b) fin de parrafo', None): 4})
+potencia -m, verdad: cierre total {'CIERRE TOTAL': 27, 'SIN DECIDIR': 12, 'CIERRE SIN DISTINGUIR EL DIBUJO': 1}
+potencia -m, verdad: margen con resto {'MARCA DE MARGEN CON UN RESTO DE FINAL': 39, 'SIN DECIDIR': 1}
+potencia -m, verdad: margen {'MARCA DE MARGEN; NO CIERRA PARRAFOS': 40}
+casillas 504 fila tras consonante {'a': 1.72, 'S': 1.56, 'C': 1.42, 'e': 1.37, 'F': 1.33, 'o': 1.19} q 0.36
+regla sobre base tras consonante, B2: {'C': 0.9, 'S': 0.83, 'a': 1.0, 'y': 0.26, 'x': 0.87} | sobre todo: {'C': 0.82, 'S': 0.69, 'a': 1.0, 'y': 0.23, 'x': 1.0}
+puesto: dentro 1.0, entre renglones 0.0 -> medido {'dentro': (1.0, [0.96, 1.03]), 'entre renglones': (0.1, [0.0, 0.21])}
+puesto: dentro 1.0, entre renglones 1.0 -> medido {'dentro': (1.0, [0.96, 1.05]), 'entre renglones': (0.64, [0.53, 0.76])}
+puesto: dentro 0.5, entre renglones 0.0 -> medido {'dentro': (0.5, [0.46, 0.55]), 'entre renglones': (0.01, [-0.07, 0.1])}

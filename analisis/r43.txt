@@ -1,0 +1,16 @@
+E = bits por palabra que añade la palabra entera; nulo = 199 rejillas por secciones
+A mano1 H/P            dudosos=espacio tercios  Ip 0.104 (nulo 0.121, c=1.0) It 0.105 | E +0.0018 nulo -0.0008±0.0009 p=0.010 | exclusivas 6.7% nulo 6.7±0.6 p=0.505
+A mano1 H/P            dudosos=espacio eva      Ip 0.097 (nulo 0.101, c=1.0) It 0.099 | E +0.0023 nulo -0.0011±0.0008 p=0.005 | exclusivas 6.7% nulo 6.1±0.6 p=0.160
+A mano1 H/P            dudosos=espacio mitades  Ip 0.100 (nulo 0.106, c=1.0) It 0.100 | E +0.0002 nulo -0.0008±0.0010 p=0.160 | exclusivas 6.7% nulo 6.5±0.6 p=0.345
+A mano1 H/P            dudosos=union   tercios  Ip 0.107 (nulo 0.122, c=1.0) It 0.108 | E +0.0009 nulo -0.0006±0.0010 p=0.085 | exclusivas 7.0% nulo 7.1±0.6 p=0.520
+   palabras que mas se apartan de sus piezas (1.a/2.a seccion): qoor 1/7 (esp. 6), ain 2/6 (esp. 6), olaiin 1/9 (esp. 6), Ceeol 3/1 (esp. 1), Ceeky 3/0 (esp. 1), qol 2/4 (esp. 5), Ceom 1/5 (esp. 4), okey 4/12 (esp. 9), qokeody 1/16 (esp. 6), olol 5/0 (esp. 2), qokar 3/5 (esp. 6), Ceeey 2/0 (esp. 0), loiiin 0/2 (esp. 2), qokey 5/11 (esp. 10)
+B mano2 H/B            dudosos=espacio tercios  Ip 0.134 (nulo 0.137, c=1.0) It 0.144 | E +0.0101 nulo -0.0009±0.0007 p=0.005 | exclusivas 6.3% nulo 4.7±0.5 p=0.010
+B mano2 H/B            dudosos=espacio eva      Ip 0.115 (nulo 0.127, c=1.0) It 0.130 | E +0.0151 nulo -0.0012±0.0009 p=0.005 | exclusivas 6.3% nulo 4.1±0.5 p=0.005
+B mano2 H/B            dudosos=espacio mitades  Ip 0.138 (nulo 0.129, c=1.0) It 0.141 | E +0.0033 nulo -0.0009±0.0006 p=0.005 | exclusivas 6.3% nulo 4.6±0.5 p=0.005
+B mano2 H/B            dudosos=union   tercios  Ip 0.138 (nulo 0.140, c=1.0) It 0.148 | E +0.0097 nulo -0.0010±0.0008 p=0.005 | exclusivas 7.1% nulo 5.4±0.6 p=0.005
+   palabras que mas se apartan de sus piezas (1.a/2.a seccion): Sol 10/14 (esp. 3), Ceody 8/0 (esp. 3), Sey 4/86 (esp. 16), s 33/25 (esp. 21), oteol 4/3 (esp. 1), yty 4/1 (esp. 1), Ceky 17/10 (esp. 9), Cekey 3/0 (esp. 1), qokaldy 3/1 (esp. 1), Cedy 47/184 (esp. 64), Seo 4/0 (esp. 2), oKy 3/0 (esp. 1), dol 0/28 (esp. 5), Sekeey 2/1 (esp. 0)
+B mano3/mano2 Recetas/Balnearia (confunde mano) dudosos=espacio tercios  Ip 0.098 (nulo 0.116, c=1.0) It 0.100 | E +0.0027 nulo -0.0009±0.0004 p=0.017 | exclusivas 4.3% nulo 3.5±0.3 p=0.017
+B mano3/mano2 Recetas/Balnearia (confunde mano) dudosos=espacio eva      Ip 0.074 (nulo 0.093, c=1.0) It 0.086 | E +0.0113 nulo -0.0011±0.0005 p=0.017 | exclusivas 4.3% nulo 3.3±0.3 p=0.017
+B mano3/mano2 Recetas/Balnearia (confunde mano) dudosos=espacio mitades  Ip 0.100 (nulo 0.110, c=1.0) It 0.100 | E +0.0005 nulo -0.0009±0.0004 p=0.017 | exclusivas 4.3% nulo 3.3±0.3 p=0.017
+B mano3/mano2 Recetas/Balnearia (confunde mano) dudosos=union   tercios  Ip 0.098 (nulo 0.113, c=1.0) It 0.100 | E +0.0024 nulo -0.0010±0.0005 p=0.017 | exclusivas 4.5% nulo 3.7±0.4 p=0.033
+   palabras que mas se apartan de sus piezas (1.a/2.a seccion): qokal 41/102 (esp. 67), Ceody 28/0 (esp. 18), Seody 14/0 (esp. 7), lky 14/5 (esp. 7), qokedy 59/158 (esp. 83), okeey 96/15 (esp. 80), lo 9/7 (esp. 14), dl 6/5 (esp. 2), pCedar 2/4 (esp. 5), lkl 6/1 (esp. 2), qokCedy 23/6 (esp. 15), qokeol 11/1 (esp. 6), lom 1/3 (esp. 3), sol 5/37 (esp. 13)

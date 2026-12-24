@@ -1,0 +1,6 @@
+A 2214 palabras nuevas: cadena de signos (S1 y S2) 20.01 bits | palabra conocida con un signo cambiado 22.20
+B 3223 palabras nuevas: cadena de signos (S1 y S2) 20.01 bits | palabra conocida con un signo cambiado 22.69
+2 parejas repetidas, sin partidas ventaja total 2.69 | quitando cada hoja: +0.08 (M1) a +5.21 (B1); positiva en 43 de 43
+   con el error del Voynich: 95 % entre -7.3 y +13.7; a favor de S1 en el 72 %
+_parejas con partidas ventaja total -10.93 | quitando cada hoja: -13.76 (M1) a -8.67 (T5); positiva en 0 de 43
+   con el error del Voynich: 95 % entre -18.7 y -0.3; a favor de S1 en el 2 %

@@ -1,0 +1,39 @@
+== Restos: % entre las palabras con signo al comienzo | entre las corrientes del interior | entre las que ya llevan el signo | entre restos de otros signos
+  mano 2     C n=[89, 1221, 50, 197] Ce+d:48|28|32|44 Ce+resto:19|17|20|22 Cgal:3|15|6|2 Cd:10|13|26|16 Ce+gal:4|14|4|4 Ce+ol/or:7|5|0|3
+  mano 2     S n=[76, 968, 16, 90] Se+d:51|39|56|49 Se+resto:28|19|19|20 Se+gal:4|13|0|6 Sgal:1|10|0|2 Sd:3|7|19|16 Se+ol/or:5|5|0|2
+  mano 2     a n=[165, 411, 497, 177] aiin:36|33|26|23 a(otro):23|27|21|17 ar:18|24|24|32 ain:16|8|11|14 al:6|9|19|15
+  Recetas+Q2 C n=[100, 1561, 37, 245] Ce+d:37|24|35|42 Ce+resto:37|21|22|24 Cgal:2|17|0|2 Cd:6|12|22|11 Cresto:3|9|8|10 Ce+gal:3|8|3|1
+  Recetas+Q2 S n=[61, 739, 9, 53] Se+d:36|27|22|49 Se+resto:48|25|22|26 Sgal:0|12|0|0 Se+gal:3|10|0|6 Sresto:3|8|11|6 Sd:2|8|22|4
+  Recetas+Q2 a n=[197, 730, 265, 338] aiin:43|27|32|28 a(otro):21|31|29|20 ar:14|18|18|23 al:1|16|8|16 ain:20|7|13|13
+  A-G+O-S    C n=[164, 1663, 140, 157] Col/or:27|26|24|30 Cresto:21|19|43|40 Cgal:10|19|3|2 Ce+resto:23|13|18|12 Cd:5|8|8|7 Ce+ol/or:9|7|4|6
+  A-G+O-S    S n=[46, 736, 30, 40] Sresto:35|23|47|40 Sol/or:26|21|17|15 Se+resto:20|21|20|18 Sgal:2|12|0|5 Se+ol/or:9|8|7|0 Sd:4|7|7|15
+  A-G+O-S    a n=[122, 127, 630, 224] aiin:51|43|53|36 a(otro):18|28|21|24 ar:16|14|9|27 ain:12|5|9|7 al:2|9|8|6
+
+== ¿Que baja al comienzo? puntos (comienzo - interior) por tipo de inicio
+                             Bot2      Baln        N1        Q2       Rec       f58       O-S       A-G
+  ch,sh,a                  6/38      6/30      6/29      8/32      9/35      7/38      8/33     15/36  
+  dyst+ch,sh,a            36/7      30/7      35/8      42/7      45/3      34/10     38/8      24/13  
+  l,r,k,p,f..+ch,sh,a      7/5       4/5       6/4       4/5       2/6       3/2       2/1       1/5   
+  o,q+ch,sh,a              2/0       1/0       3/0       0/0       2/1       4/1       2/1       4/0   
+  l+k,t                    0/0       0/1       1/1       0/0       0/4       0/0       0/0       0/0   
+  ok,ot                    3/14      3/11      5/14      6/19      7/18      4/17      3/12     11/8   
+  qo                       8/10     27/25     10/16      2/16      7/19     12/15      8/13     18/8   
+  k,t+e,o..                0/4       1/1       1/1       2/2       1/2       0/2       3/9       1/9   
+  o+l,r                    4/7       4/10      5/11      8/9       6/4       5/5       4/6       4/2   
+  y+k,t,p,f               17/4       3/1      14/8       8/2       6/1      11/5       8/3       6/3   
+  d,s+o                    3/1      11/1       3/1       4/1       5/0       0/0       8/2       5/2   
+  t+e,o                    7/1       2/1       3/1      12/1       1/1       7/0       7/1       2/1   
+  dy, sy..                 1/2       0/1       0/0       0/0       1/0       0/1       1/1       0/2   
+
+== Despues de un dibujo, por zona: % con signo (n) ; interior ; margen
+  Bot2  n=102 d-:9/6/16 y-:1/0/4 s-:1/1/5 t-:0/0/11
+  Baln  n=59 d-:15/5/14 y-:2/0/4 s-:12/1/9 t-:0/1/3
+  Q2    n=16 d-:0/4/23 y-:0/0/6 s-:0/0/4 t-:0/3/8
+  O-S   n=94 d-:9/7/19 y-:0/0/10 s-:6/1/5 t-:0/0/4
+  A-G   n=332 d-:18/10/13 y-:1/0/7 s-:3/1/2 t-:0/2/2
+  tras dibujo, y + k,t,p,f: 10.8 % ; interior 2.4 ; margen 6.5
+  palabras mas frecuentes tras dibujo con signo: [('daiin', 25), ('dar', 13), ('dain', 11), ('saiin', 8), ('dCol', 6), ('dair', 5), ('dal', 4), ('yCey', 3), ('sar', 3), ('dCo', 3), ('dCy', 2), ('dSor', 2)]
+  en el margen, mismas zonas: [('daiin', 80), ('dain', 28), ('saiin', 25), ('dar', 22), ('dSedy', 19), ('sar', 15), ('yCor', 13), ('sain', 12), ('dCor', 11), ('tCedy', 10), ('dCedy', 10), ('sal', 9)]
+
+== Primera linea de parrafo: ¿p-,t-,k-,f- delante de una palabra corriente?
+  538 de 654 empiezan por galaza + ch,sh,a,e,o; al quitarla queda una palabra conocida (3+ veces) en 59 %; al quitar d,y,s,t en el margen 90 %; al quitar otro signo en el interior 93 %; interior tal cual (ch,sh,a) 86 %

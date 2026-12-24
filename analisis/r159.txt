@@ -1,0 +1,4 @@
+A: exceso de orden (parejas repetidas menos invertidas, vistas menos esperadas) 54; las 10 primeras parejas suman 49 (42 % de lo positivo)
+    E: Cor daiin +13 | E: Col Cy +10 | E: daiin Tor +6 | L: qokeey daiin +4 | E: daiin CKy +3 | E: Cor Seey +3 | E: Sor Ty +3 | E: Sy daiin +3 | E: otol daiin +2 | E: dy daiin +2 | E: daiin Ty +2 | E: Sor daiin +2 | E: Cy Caiin +1 | E: qoky daiin +1 | E: qoty Cy +1 | E: So Ceor +1 | E: dy CKy +1 | L: dair Cey +1
+B: exceso de orden (parejas repetidas menos invertidas, vistas menos esperadas) 293; las 10 primeras parejas suman 163 (31 % de lo positivo)
+    S3: Cedy qokeey +41 | B2: Sedy qokaiin +22 | B2: qokain ol +18 | B2: qokal Sedy +14 | B2: Cedy qokain +14 | B2: qokain CKy +12 | S3: Sey qokain +11 | S3: aiin Cey +10 | S3: sar ain +10 | S3: aiin okeey +9 | S3: otain ar +9 | B2: Sey qokain +8 | S3: Sedy qokeey +7 | B2: qokar ol +6 | B2: qoky daiin +6 | B2: otol Cedy +6 | B2: qokar Sedy +5 | S3: Cedy daiin +4

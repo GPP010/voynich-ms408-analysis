@@ -1,0 +1,8 @@
+d_inicial: ventaja real de los bloques sobre la mejor escala (con curva) 17 puntos; con escala unica simulada (misma dispersion entre hojas) la igualan 0 de 400, p=0.0025
+m_cierre: ventaja real de los bloques sobre la mejor escala (con curva) 28 puntos; con escala unica simulada (misma dispersion entre hojas) la igualan 1 de 400, p=0.0050
+-edy por hoja, %: maximo en A 1.2, minimo en B 8.6
+-edy % por folio, los mas altos de A: [(0.8, ('f87', 'A', '1')), (0.8, ('f56', 'A', '1')), (0.9, ('f27', 'A', '1')), (1.1, ('f89', 'A', '1')), (1.5, ('f88', 'A', '1'))] | los mas bajos de B: [(5.1, ('f55', 'B', '2')), (7.6, ('f86', 'B', '2')), (7.9, ('f33', 'B', '2')), (8.7, ('f95', 'B', '3')), (9.3, ('f107', 'B', '3')), (9.9, ('f39', 'B', '2')), (10.4, ('f113', 'B', '3')), (11.2, ('f94', 'B', '3'))]
+f58, terminaciones: [('al', 97), ('ar', 87), ('in', 63), ('ly', 48), ('ey', 47), ('ol', 39), ('or', 34), ('dy', 34), ('ir', 24), ('am', 15), ('ky', 14), ('Cy', 12)]
+eje sin palabras en -edy, por bloque: A:A-G +0.05 (-0.16 a +0.50) | A:O-S +0.62 (+0.37 a +0.84) | A:mano3 +0.99 (+0.99 a +0.99) | B:Bot2 +0.75 (+0.62 a +0.87) | B:Bot3 +0.99 (+0.99 a +0.99) | B:Texto2 +0.90 (+0.90 a +0.90) | B:Rec3 +1.10 (+0.95 a +1.30) | B:Baln2 +1.02 (+0.89 a +1.18)
+mayor hueco del eje sin -edy: 0.14, entre Q1 y G3
+mayor hueco del eje completo: 0.12, entre M1 y M2

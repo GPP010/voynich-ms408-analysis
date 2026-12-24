@@ -1,0 +1,43 @@
+parejas utilizables: firmes 7 | todas en A mano 1 27 | paginas de azar E 85 L 10
+('firmes', 0, 3) detecta (p<=0,025) 2 % (p<=0,05) 5 %
+('firmes', 0.25, 3) detecta (p<=0,025) 35 % (p<=0,05) 45 %
+('firmes', 0.5, 3) detecta (p<=0,025) 72 % (p<=0,05) 72 %
+('firmes', 1.0, 3) detecta (p<=0,025) 100 % (p<=0,05) 100 %
+('todas', 0, 8) detecta (p<=0,025) 0 % (p<=0,05) 0 %
+('todas', 0.25, 8) detecta (p<=0,025) 68 % (p<=0,05) 70 %
+('todas', 0.5, 8) detecta (p<=0,025) 98 % (p<=0,05) 98 %
+('todas', 1.0, 8) detecta (p<=0,025) 100 % (p<=0,05) 100 %
+parejas utilizables: firmes 7 | todas en A mano 1 27 | paginas de azar E 85 L 10
+('firmes', 0, 0) detecta (p<=0,025) 6 % (p<=0,05) 8 %
+('firmes', 0, 1) detecta (p<=0,025) 5 % (p<=0,05) 9 %
+('firmes', 1, 0) detecta (p<=0,025) 18 % (p<=0,05) 28 %
+('firmes', 1, 1) detecta (p<=0,025) 4 % (p<=0,05) 6 %
+('firmes', 2, 0) detecta (p<=0,025) 57 % (p<=0,05) 65 %
+('firmes', 2, 1) detecta (p<=0,025) 6 % (p<=0,05) 9 %
+('firmes', 3, 0) detecta (p<=0,025) 81 % (p<=0,05) 89 %
+('firmes', 3, 1) detecta (p<=0,025) 12 % (p<=0,05) 21 %
+('firmes', 5, 0) detecta (p<=0,025) 100 % (p<=0,05) 100 %
+('firmes', 5, 1) detecta (p<=0,025) 6 % (p<=0,05) 15 %
+('todas', 0, 0) detecta (p<=0,025) 1 % (p<=0,05) 2 %
+('todas', 0, 1) detecta (p<=0,025) 1 % (p<=0,05) 2 %
+('todas', 1, 0) detecta (p<=0,025) 49 % (p<=0,05) 59 %
+('todas', 1, 1) detecta (p<=0,025) 5 % (p<=0,05) 10 %
+('todas', 2, 0) detecta (p<=0,025) 95 % (p<=0,05) 98 %
+('todas', 2, 1) detecta (p<=0,025) 15 % (p<=0,05) 22 %
+('todas', 3, 0) detecta (p<=0,025) 100 % (p<=0,05) 100 %
+('todas', 3, 1) detecta (p<=0,025) 25 % (p<=0,05) 36 %
+('todas', 5, 0) detecta (p<=0,025) 100 % (p<=0,05) 100 %
+('todas', 5, 1) detecta (p<=0,025) 41 % (p<=0,05) 50 %
+parejas utilizables: firmes 7 | todas en A mano 1 27 | paginas de azar E 85 L 10
+('celso', 8, 'firmes') detecta (p<=0,025) 4 % (p<=0,05) 5 %
+('celso', 8, 'todas') detecta (p<=0,025) 6 % (p<=0,05) 11 %
+('celso', 15, 'firmes') detecta (p<=0,025) 5 % (p<=0,05) 6 %
+('celso', 15, 'todas') detecta (p<=0,025) 11 % (p<=0,05) 18 %
+('celso', 30, 'firmes') detecta (p<=0,025) 4 % (p<=0,05) 8 %
+('celso', 30, 'todas') detecta (p<=0,025) 9 % (p<=0,05) 22 %
+('cocina', 8, 'firmes') detecta (p<=0,025) 4 % (p<=0,05) 9 %
+('cocina', 8, 'todas') detecta (p<=0,025) 10 % (p<=0,05) 14 %
+('cocina', 15, 'firmes') detecta (p<=0,025) 6 % (p<=0,05) 10 %
+('cocina', 15, 'todas') detecta (p<=0,025) 19 % (p<=0,05) 30 %
+('cocina', 30, 'firmes') detecta (p<=0,025) 10 % (p<=0,05) 16 %
+('cocina', 30, 'todas') detecta (p<=0,025) 49 % (p<=0,05) 62 %

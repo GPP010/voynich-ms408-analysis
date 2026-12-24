@@ -1,0 +1,74 @@
+== MARGEN CONOCIDO (referencia)
+   inicio, de corte (d-,s-,y+galaza)    vistas  29.2 % esperadas   9.7 % n=3119 x3.00 (2.68 a 3.39) SI
+   inicio, de pagina (y-,t- + ch,sh)    vistas   9.6 % esperadas   0.8 % n=3119 x11.50 (9.53 a 14.10) SI
+   final, de corte (-ly,-ldy)           vistas   6.1 % esperadas   1.3 % n=3776 x4.76 (4.04 a 5.75) SI
+   final, de pagina (-m)                vistas  15.5 % esperadas   1.0 % n=3776 x14.83 (11.09 a 21.37) SI
+         d-,s- + ch,sh                  vistas   8.0 % esperadas   0.8 % n=3119 x10.35 (8.27 a 13.25) 
+         d-,s- + a                      vistas  14.3 % esperadas   6.2 % n=3119 x2.31 (1.91 a 2.80) 
+         y- + galaza                    vistas   6.9 % esperadas   2.8 % n=3119 x2.47 (2.19 a 2.82) 
+         -ly,-ldy                       vistas   6.1 % esperadas   1.3 % n=3776 x4.76 (4.04 a 5.75) 
+         y-,t- + ch,sh                  vistas   9.6 % esperadas   0.8 % n=3119 x11.50 (9.53 a 14.10) 
+         -m                             vistas  15.5 % esperadas   1.0 % n=3776 x14.83 (11.09 a 21.37) 
+== DIBUJO CONOCIDO (referencia)
+   inicio, de corte (d-,s-,y+galaza)    vistas  29.4 % esperadas  12.9 % n= 603 x2.28 (1.99 a 2.59) SI
+   inicio, de pagina (y-,t- + ch,sh)    vistas   0.7 % esperadas   1.1 % n= 603 x0.63 (0.25 a 1.06) SI
+   final, de corte (-ly,-ldy)           vistas   5.6 % esperadas   1.5 % n= 691 x3.59 (2.47 a 4.93) SI
+   final, de pagina (-m)                vistas   2.6 % esperadas   1.5 % n= 691 x1.72 (1.17 a 2.79) SI
+         d-,s- + ch,sh                  vistas   6.1 % esperadas   1.2 % n= 603 x4.85 (3.78 a 5.84) 
+         d-,s- + a                      vistas  12.4 % esperadas   8.1 % n= 603 x1.52 (1.20 a 1.90) 
+         y- + galaza                    vistas  10.8 % esperadas   3.5 % n= 603 x3.02 (2.57 a 3.52) 
+         -ly,-ldy                       vistas   5.6 % esperadas   1.5 % n= 691 x3.59 (2.47 a 4.93) 
+         y-,t- + ch,sh                  vistas   0.7 % esperadas   1.1 % n= 603 x0.63 (0.25 a 1.06) 
+         -m                             vistas   2.6 % esperadas   1.5 % n= 691 x1.72 (1.17 a 2.79) 
+== ETIQUETA -> SIN DECIDIR
+   inicio, de corte (d-,s-,y+galaza)    vistas  16.4 % esperadas   9.9 % n= 948 x1.65 (1.38 a 1.96) SI
+   inicio, de pagina (y-,t- + ch,sh)    vistas   0.3 % esperadas   0.5 % n= 948 x0.73 (0.12 a 1.32) SI
+   final, de corte (-ly,-ldy)           vistas  10.1 % esperadas   2.9 % n= 946 x3.46 (2.62 a 4.37) SI
+   final, de pagina (-m)                vistas   6.7 % esperadas   1.3 % n= 946 x4.91 (3.48 a 7.45) NO
+         d-,s- + ch,sh                  vistas   1.3 % esperadas   0.5 % n= 948 x2.50 (1.31 a 4.21) 
+         d-,s- + a                      vistas   7.4 % esperadas   6.5 % n= 948 x1.13 (0.84 a 1.45) 
+         y- + galaza                    vistas   7.7 % esperadas   2.9 % n= 948 x2.64 (2.01 a 3.42) 
+         -ly,-ldy                       vistas  10.1 % esperadas   2.9 % n= 946 x3.46 (2.62 a 4.37) 
+         y-,t- + ch,sh                  vistas   0.3 % esperadas   0.5 % n= 948 x0.73 (0.12 a 1.32) 
+         -m                             vistas   6.7 % esperadas   1.3 % n= 946 x4.91 (3.48 a 7.45) 
+== PARRAFO -> CONFIRMA
+   inicio, de corte (d-,s-,y+galaza)    vistas  41.4 % esperadas  12.5 % n= 133 x3.25 (2.96 a 3.62) SI
+   inicio, de pagina (y-,t- + ch,sh)    vistas   8.3 % esperadas   0.9 % n= 133 x7.02 (5.02 a 9.62) SI
+   final, de corte (-ly,-ldy)           vistas   6.4 % esperadas   2.0 % n= 171 x2.94 (1.47 a 5.47) SI
+   final, de pagina (-m)                vistas  19.3 % esperadas   0.6 % n= 171 x21.35 (16.04 a 29.13) SI
+         d-,s- + ch,sh                  vistas  19.5 % esperadas   1.1 % n= 133 x13.28 (9.34 a 18.69) 
+         d-,s- + a                      vistas  13.5 % esperadas   5.9 % n= 133 x2.22 (1.66 a 2.88) 
+         y- + galaza                    vistas   8.3 % esperadas   5.4 % n= 133 x1.48 (1.07 a 1.96) 
+         -ly,-ldy                       vistas   6.4 % esperadas   2.0 % n= 171 x2.94 (1.47 a 5.47) 
+         y-,t- + ch,sh                  vistas   8.3 % esperadas   0.9 % n= 133 x7.02 (5.02 a 9.62) 
+         -m                             vistas  19.3 % esperadas   0.6 % n= 171 x21.35 (16.04 a 29.13) 
+== CIRCULO -> SIN DECIDIR
+   inicio, de corte (d-,s-,y+galaza)    vistas  12.5 % esperadas   9.7 % n=  80 x1.27 (0.70 a 1.90) ?
+   inicio, de pagina (y-,t- + ch,sh)    vistas   2.5 % esperadas   0.5 % n=  80 x2.90 (0.62 a 5.44) ?
+   final, de corte (-ly,-ldy)           vistas  10.1 % esperadas   3.3 % n=  79 x2.77 (1.47 a 4.35) SI
+   final, de pagina (-m)                vistas  10.1 % esperadas   1.6 % n=  79 x4.92 (2.61 a 8.22) NO
+         d-,s- + ch,sh                  vistas   0.0 % esperadas   0.7 % n=  80 x0.48 (0.39 a 0.65) 
+         d-,s- + a                      vistas  10.0 % esperadas   6.0 % n=  80 x1.61 (0.88 a 2.49) 
+         y- + galaza                    vistas   2.5 % esperadas   3.1 % n=  80 x0.84 (0.18 a 1.52) 
+         -ly,-ldy                       vistas  10.1 % esperadas   3.3 % n=  79 x2.77 (1.47 a 4.35) 
+         y-,t- + ch,sh                  vistas   2.5 % esperadas   0.5 % n=  80 x2.90 (0.62 a 5.44) 
+         -m                             vistas  10.1 % esperadas   1.6 % n=  79 x4.92 (2.61 a 8.22) 
+== RADIO -> SIN DECIDIR
+   inicio, de corte (d-,s-,y+galaza)    vistas  26.0 % esperadas  15.0 % n= 100 x1.71 (1.29 a 2.31) SI
+   inicio, de pagina (y-,t- + ch,sh)    vistas   2.0 % esperadas   0.6 % n= 100 x2.19 (0.41 a 4.70) ?
+   final, de corte (-ly,-ldy)           vistas  10.1 % esperadas   1.6 % n=  99 x5.02 (2.70 a 8.37) SI
+   final, de pagina (-m)                vistas   9.1 % esperadas   0.7 % n=  99 x8.19 (4.21 a 23.01) NO
+         d-,s- + ch,sh                  vistas   8.0 % esperadas   1.3 % n= 100 x4.81 (2.90 a 8.17) 
+         d-,s- + a                      vistas   6.0 % esperadas   8.9 % n= 100 x0.69 (0.05 a 1.70) 
+         y- + galaza                    vistas  12.0 % esperadas   4.8 % n= 100 x2.36 (1.41 a 3.38) 
+         -ly,-ldy                       vistas  10.1 % esperadas   1.6 % n=  99 x5.02 (2.70 a 8.37) 
+         y-,t- + ch,sh                  vistas   2.0 % esperadas   0.6 % n= 100 x2.19 (0.41 a 4.70) 
+         -m                             vistas   9.1 % esperadas   0.7 % n=  99 x8.19 (4.21 a 23.01) 
+
+Etiquetas por seccion (veces lo esperado)
+  Astro/Cosmo   inicio, de corte 19.7/11.4% (n=304) | inicio, de pagina 0.7/0.5% (n=304) | final, de corte 7.3/1.3% (n=302) | final, de pagina 5.6/1.6% (n=302)
+  Balnearia     inicio, de corte 19.6/6.9% (n=107) | inicio, de pagina 0.0/0.4% (n=107) | final, de corte 12.1/1.0% (n=107) | final, de pagina 0.0/0.0% (n=107)
+  Botanica      inicio, de corte 16.7/13.8% (n=6) | inicio, de pagina 0.0/1.3% (n=6) | final, de corte 0.0/1.6% (n=6) | final, de pagina 16.7/1.6% (n=6)
+  Farmaceutica  inicio, de corte 16.6/11.8% (n=223) | inicio, de pagina 0.4/0.4% (n=223) | final, de corte 9.4/2.1% (n=223) | final, de pagina 8.1/1.3% (n=223)
+  Solo texto    inicio, de corte 35.3/12.6% (n=17) | inicio, de pagina 0.0/0.0% (n=17) | final, de corte 17.6/4.8% (n=17) | final, de pagina 0.0/0.0% (n=17)
+  Zodiaco       inicio, de corte 10.3/7.6% (n=291) | inicio, de pagina 0.0/0.5% (n=291) | final, de corte 12.7/5.8% (n=291) | final, de pagina 9.3/1.6% (n=291)

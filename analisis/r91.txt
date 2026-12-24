@@ -1,0 +1,59 @@
+margen todo       verdad: raices de o            n=214 frente a y- +0.90 (sep 1.2) | frente a qo- +0.84 (sep 1.5) | frente a galaza- +1.01 (sep 3.7) | dice "raiz de o-, no galaza sola" 58%, dice "galaza sola" 0%
+margen todo       verdad: raices de y            n=214 frente a y- +0.41 (sep 1.2) | frente a qo- +0.84 (sep 1.5) | frente a galaza- +0.85 (sep 3.7) | dice "raiz de o-, no galaza sola" 25%, dice "galaza sola" 0%
+margen todo       verdad: raices de qo           n=214 frente a y- +0.98 (sep 1.2) | frente a qo- -0.10 (sep 1.5) | frente a galaza- +0.76 (sep 3.7) | dice "raiz de o-, no galaza sola" 25%, dice "galaza sola" 0%
+margen todo       verdad: raices de galaza sola  n=214 frente a y- +1.33 (sep 1.2) | frente a qo- +0.74 (sep 1.5) | frente a galaza- +0.10 (sep 3.7) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 33%
+margen Currier A  verdad: raices de o            n= 86 frente a y- +0.97 (sep 1.0) | frente a qo- +0.71 (sep 0.5) | frente a galaza- +0.97 (sep 3.4) | dice "raiz de o-, no galaza sola" 50%, dice "galaza sola" 0%
+margen Currier A  verdad: raices de y            n= 86 frente a y- +0.39 (sep 1.0) | frente a qo- +1.03 (sep 0.5) | frente a galaza- +0.90 (sep 3.4) | dice "raiz de o-, no galaza sola" 58%, dice "galaza sola" 0%
+margen Currier A  verdad: raices de qo           n= 86 frente a y- +1.14 (sep 1.0) | frente a qo- +0.37 (sep 0.5) | frente a galaza- +0.86 (sep 3.4) | dice "raiz de o-, no galaza sola" 25%, dice "galaza sola" 0%
+margen Currier A  verdad: raices de galaza sola  n= 86 frente a y- +2.24 (sep 1.0) | frente a qo- +1.19 (sep 0.5) | frente a galaza- +0.29 (sep 3.4) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 25%
+margen Currier B  verdad: raices de o            n=128 frente a y- +0.77 (sep 0.6) | frente a qo- +0.90 (sep 1.4) | frente a galaza- +1.06 (sep 2.1) | dice "raiz de o-, no galaza sola" 42%, dice "galaza sola" 0%
+margen Currier B  verdad: raices de y            n=128 frente a y- +0.45 (sep 0.6) | frente a qo- +0.76 (sep 1.4) | frente a galaza- +0.78 (sep 2.1) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 0%
+margen Currier B  verdad: raices de qo           n=128 frente a y- +0.69 (sep 0.6) | frente a qo- -0.28 (sep 1.4) | frente a galaza- +0.63 (sep 2.1) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 0%
+margen Currier B  verdad: raices de galaza sola  n=128 frente a y- -0.32 (sep 0.6) | frente a qo- +0.56 (sep 1.4) | frente a galaza- -0.17 (sep 2.1) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 42%
+margen mano 1     verdad: raices de o            n= 78 frente a y- +1.02 (sep 1.1) | frente a qo- +0.76 (sep 0.5) | frente a galaza- +0.99 (sep 3.3) | dice "raiz de o-, no galaza sola" 50%, dice "galaza sola" 0%
+margen mano 1     verdad: raices de y            n= 78 frente a y- +0.30 (sep 1.1) | frente a qo- +0.98 (sep 0.5) | frente a galaza- +0.87 (sep 3.3) | dice "raiz de o-, no galaza sola" 50%, dice "galaza sola" 0%
+margen mano 1     verdad: raices de qo           n= 78 frente a y- +1.17 (sep 1.1) | frente a qo- +0.54 (sep 0.5) | frente a galaza- +0.89 (sep 3.3) | dice "raiz de o-, no galaza sola" 25%, dice "galaza sola" 0%
+margen mano 1     verdad: raices de galaza sola  n= 78 frente a y- +2.20 (sep 1.1) | frente a qo- +1.36 (sep 0.5) | frente a galaza- +0.28 (sep 3.3) | dice "raiz de o-, no galaza sola" 8%, dice "galaza sola" 25%
+margen mano 2     verdad: raices de o            n= 78 frente a y- +1.11 (sep 0.3) | frente a qo- +1.03 (sep 1.3) | frente a galaza- +1.10 (sep 1.4) | dice "raiz de o-, no galaza sola" 8%, dice "galaza sola" 0%
+margen mano 2     verdad: raices de y            n= 78 frente a y- +1.63 (sep 0.3) | frente a qo- +0.88 (sep 1.3) | frente a galaza- +1.06 (sep 1.4) | dice "raiz de o-, no galaza sola" 25%, dice "galaza sola" 0%
+margen mano 2     verdad: raices de qo           n= 78 frente a y- +1.06 (sep 0.3) | frente a qo- -0.02 (sep 1.3) | frente a galaza- +0.53 (sep 1.4) | dice "raiz de o-, no galaza sola" 17%, dice "galaza sola" 25%
+margen mano 2     verdad: raices de galaza sola  n= 78 frente a y- +1.54 (sep 0.3) | frente a qo- +0.77 (sep 1.3) | frente a galaza- -0.36 (sep 1.4) | dice "raiz de o-, no galaza sola" 8%, dice "galaza sola" 42%
+margen mano 3     verdad: raices de o            n= 58 frente a y- +0.40 (sep 0.4) | frente a qo- +0.65 (sep 0.7) | frente a galaza- +0.97 (sep 1.6) | dice "raiz de o-, no galaza sola" 33%, dice "galaza sola" 0%
+margen mano 3     verdad: raices de y            n= 58 frente a y- +0.13 (sep 0.4) | frente a qo- +0.64 (sep 0.7) | frente a galaza- +0.63 (sep 1.6) | dice "raiz de o-, no galaza sola" 8%, dice "galaza sola" 8%
+margen mano 3     verdad: raices de qo           n= 58 frente a y- +0.32 (sep 0.4) | frente a qo- -0.78 (sep 0.7) | frente a galaza- +0.64 (sep 1.6) | dice "raiz de o-, no galaza sola" 8%, dice "galaza sola" 0%
+margen mano 3     verdad: raices de galaza sola  n= 58 frente a y- -1.55 (sep 0.4) | frente a qo- +0.15 (sep 0.7) | frente a galaza- +0.05 (sep 1.6) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 33%
+dibujo todo       verdad: raices de o            n= 65 frente a y- +0.86 (sep 0.4) | frente a qo- +0.84 (sep 0.7) | frente a galaza- +1.01 (sep 3.2) | dice "raiz de o-, no galaza sola" 67%, dice "galaza sola" 0%
+dibujo todo       verdad: raices de y            n= 65 frente a y- -0.25 (sep 0.4) | frente a qo- +1.55 (sep 0.7) | frente a galaza- +1.01 (sep 3.2) | dice "raiz de o-, no galaza sola" 50%, dice "galaza sola" 0%
+dibujo todo       verdad: raices de qo           n= 65 frente a y- +1.78 (sep 0.4) | frente a qo- +0.69 (sep 0.7) | frente a galaza- +0.87 (sep 3.2) | dice "raiz de o-, no galaza sola" 42%, dice "galaza sola" 0%
+dibujo todo       verdad: raices de galaza sola  n= 65 frente a y- +2.65 (sep 0.4) | frente a qo- +0.01 (sep 0.7) | frente a galaza- -0.00 (sep 3.2) | dice "raiz de o-, no galaza sola" 0%, dice "galaza sola" 42%
+razones de referencia {'margen conocido': {'ini-a': 3.0, 'ini-b': 11.5, 'fin-a': 4.8, 'fin-b': 14.8}, 'dibujo conocido': {'ini-a': 2.3, 'ini-b': 0.6, 'fin-a': 3.6, 'fin-b': 1.7}, 'nada': {'ini-a': 1.0, 'ini-b': 1.0, 'fin-a': 1.0, 'fin-b': 1.0}}
+  etiqueta  si los bordes son margen conocido  {'CONTRADICE': 40} {'fin-a:SI': 40, 'fin-b:NO': 40, 'ini-a:SI': 40, 'ini-b:NO': 40}
+  etiqueta  si los bordes son dibujo conocido  {'CONFIRMA': 39, 'SIN DECIDIR': 1} {'fin-a:SI': 40, 'fin-b:?': 1, 'fin-b:SI': 39, 'ini-a:SI': 40, 'ini-b:SI': 40}
+  etiqueta  si los bordes son nada             {'CONTRADICE': 40} {'fin-a:?': 4, 'fin-a:NO': 34, 'fin-a:SI': 2, 'fin-b:SI': 40, 'ini-a:?': 3, 'ini-a:NO': 36, 'ini-a:SI': 1, 'ini-b:SI': 40}
+  parrafo   si los bordes son margen conocido  {'CONFIRMA': 40} {'fin-a:SI': 40, 'fin-b:SI': 40, 'ini-a:SI': 40, 'ini-b:SI': 40}
+  parrafo   si los bordes son dibujo conocido  {'SIN DECIDIR': 36, 'CONTRADICE': 4} {'fin-a:SI': 40, 'fin-b:?': 22, 'fin-b:NO': 8, 'fin-b:SI': 10, 'ini-a:SI': 40, 'ini-b:?': 12, 'ini-b:NO': 28}
+  parrafo   si los bordes son nada             {'CONTRADICE': 35, 'SIN DECIDIR': 5} {'fin-a:?': 18, 'fin-a:NO': 18, 'fin-a:SI': 4, 'fin-b:?': 22, 'fin-b:NO': 17, 'fin-b:SI': 1, 'ini-a:?': 11, 'ini-a:NO': 25, 'ini-a:SI': 4, 'ini-b:?': 17, 'ini-b:NO': 20, 'ini-b:SI': 3}
+  circulo   si los bordes son margen conocido  {'CONTRADICE': 27, 'SIN DECIDIR': 13} {'fin-a:?': 1, 'fin-a:SI': 39, 'fin-b:NO': 40, 'ini-a:?': 1, 'ini-a:SI': 39, 'ini-b:?': 12, 'ini-b:NO': 27, 'ini-b:SI': 1}
+  circulo   si los bordes son dibujo conocido  {'SIN DECIDIR': 23, 'CONFIRMA': 17} {'fin-a:?': 9, 'fin-a:SI': 31, 'fin-b:?': 10, 'fin-b:SI': 30, 'ini-a:?': 2, 'ini-a:SI': 38, 'ini-b:?': 8, 'ini-b:SI': 32}
+  circulo   si los bordes son nada             {'SIN DECIDIR': 18, 'CONTRADICE': 22} {'fin-a:?': 26, 'fin-a:NO': 12, 'fin-a:SI': 2, 'fin-b:?': 5, 'fin-b:SI': 35, 'ini-a:?': 25, 'ini-a:NO': 15, 'ini-b:?': 8, 'ini-b:NO': 1, 'ini-b:SI': 31}
+  radio     si los bordes son margen conocido  {'CONTRADICE': 37, 'SIN DECIDIR': 3} {'fin-a:?': 5, 'fin-a:SI': 35, 'fin-b:NO': 40, 'ini-a:SI': 40, 'ini-b:?': 2, 'ini-b:NO': 37, 'ini-b:SI': 1}
+  radio     si los bordes son dibujo conocido  {'SIN DECIDIR': 30, 'CONFIRMA': 10} {'fin-a:?': 14, 'fin-a:SI': 26, 'fin-b:?': 18, 'fin-b:NO': 2, 'fin-b:SI': 20, 'ini-a:SI': 40, 'ini-b:?': 5, 'ini-b:SI': 35}
+  radio     si los bordes son nada             {'SIN DECIDIR': 16, 'CONTRADICE': 24} {'fin-a:?': 25, 'fin-a:NO': 13, 'fin-a:SI': 2, 'fin-b:?': 12, 'fin-b:SI': 28, 'ini-a:?': 21, 'ini-a:NO': 19, 'ini-b:?': 6, 'ini-b:NO': 1, 'ini-b:SI': 33}
+bloques ['H2', 'B2', 'S3'] vocabulario 4418
+Pt   masa cubierta por los candidatos 0.947 (6405)  suma al comienzo 0.950 y al cierre 0.950
+P20  masa cubierta por los candidatos 0.937 (7258)  suma al comienzo 0.941 y al cierre 0.942
+P0   masa cubierta por los candidatos 0.916 (8777)  suma al comienzo 0.922 y al cierre 0.924
+Vm   masa cubierta por los candidatos 1.000 (832)  suma al comienzo 1.000 y al cierre 1.000
+V1   masa cubierta por los candidatos 0.992 (188587)  suma al comienzo 0.992 y al cierre 0.992
+Nt   masa cubierta por los candidatos 1.000 (8727)  suma al comienzo 1.000 y al cierre 1.000
+N20  masa cubierta por los candidatos 1.000 (8726)  suma al comienzo 1.000 y al cierre 1.000
+N0   masa cubierta por los candidatos 1.000 (8729)  suma al comienzo 1.000 y al cierre 1.000
+Piezas: generada / exacta [('Sedy', 4.78, 4.77), ('Cedy', 4.66, 4.55), ('ol', 3.79, 3.8), ('qokedy', 2.95, 2.87), ('qokeedy', 2.29, 2.26), ('qokaiin', 1.82, 1.73), ('Cey', 1.77, 1.63), ('qol', 1.72, 1.77)]
+regla ampliada B2 {'C': (0.8236977424978346, array([0.38457833, 0.20118464, 0.0828781 , 0.33135893])), 'S': (0.6922630631066201, array([0.48057835, 0.17475613, 0.29125155, 0.05341397])), 'a': (1.0, array([4.32942767e-01, 8.56949603e-06, 5.60587592e-01, 6.46107136e-03])), 'y': 0.2305858068189907, 'x': (1.0, array([1.04928276e-08, 9.01943554e-01, 9.80564359e-02]))}
+descifrado con regla ampliada 1 : errores 0 ambiguas 0 de 2000; y+galaza al comienzo 4
+descifrado con regla ampliada 2 : errores 0 ambiguas 0 de 2000; y+galaza al comienzo 8
+etiqueta 972 tramos 1112 palabras 59 paginas 20 hojas | {('Botanica', '1', 'A'): 4, ('Botanica', '5', 'B'): 1, ('Astro/Cosmo', '1', '-'): 8, ('Botanica', '3', '-'): 1, ('Solo texto', '5', 'B'): 16, ('Astro/Cosmo', '4', '-'): 171, ('Zodiaco', '4', '-'): 296, ('Balnearia', '2', 'B'): 108, ('Astro/Cosmo', '4', 'B'): 134, ('Farmaceutica', '1', 'A'): 232, ('Solo texto', '3', '-'): 1} | abren parrafo 0
+parrafo 171 tramos 1633 palabras 16 paginas 6 hojas | {('Botanica', '5', 'B'): 60, ('Botanica', '3', '-'): 6, ('Solo texto', '5', 'B'): 32, ('Astro/Cosmo', '4', '-'): 28, ('Recetas', '-', 'B'): 45} | abren parrafo 38
+circulo 83 tramos 2396 palabras 27 paginas 6 hojas | {('Astro/Cosmo', '1', '-'): 4, ('Astro/Cosmo', '4', '-'): 25, ('Zodiaco', '4', '-'): 36, ('Astro/Cosmo', '2', 'B'): 6, ('Astro/Cosmo', '4', 'B'): 12} | abren parrafo 0
+radio 101 tramos 313 palabras 11 paginas 3 hojas | {('Astro/Cosmo', '1', '-'): 1, ('Astro/Cosmo', '4', '-'): 100} | abren parrafo 0
+largo de etiquetas Counter({1: 856, 2: 92, 3: 24})

@@ -1,0 +1,108 @@
+total = suma de las 7 huellas (max 7). s3, s7 = semillas de 8 en que cumple. Dentro de [] sin capa; despues, con capa
+                              1    2    3    4    5    6    7   total s3 s7 |  con capa
+Voynich dudosos unidos       1.00 0.75 1.00 1.00 1.00 1.00 1.00 CCCCCCC
+Naibbe publicada lat         0.88 0.12 0.00 0.75 0.00 0.75 0.00  2.50  0  0 CFFCFCF | 0.88 0.12 0.00 0.75 0.25 0.75 0.00  2.75  0  0 CFFCFCF
+Naibbe publicada ita         0.75 0.12 0.00 0.50 0.00 0.75 0.00  2.12  0  0 CFFPFCF | 0.75 0.12 0.00 0.50 0.25 0.75 0.00  2.38  0  0 CFFPFCF
+Naibbe encadenada lat        1.00 0.75 0.50 0.75 0.00 0.75 0.50  4.25  0  0 CCPCFCP | 1.00 0.75 0.50 0.75 0.25 0.75 0.50  4.50  0  0 CCPCFCP
+Naibbe encadenada ita        1.00 0.62 0.67 0.75 0.00 0.75 0.00  3.79  0  0 CPPCFCF | 1.00 0.75 0.67 0.75 0.25 0.75 0.00  4.17  1  0 CCPCFCF
+Naibbe puntero lat           1.00 0.12 0.17 0.50 0.00 0.75 0.50  3.04  0  0 CFFPFCP | 1.00 0.12 0.33 0.75 0.25 0.75 0.50  3.71  0  0 CFFCFCP
+Naibbe puntero ita           1.00 0.12 0.17 0.75 0.00 0.75 0.50  3.29  0  0 CFFCFCP | 1.00 0.12 0.33 0.75 0.25 0.75 0.50  3.71  0  0 CFFCFCP
+Naibbe enc.+baraja/secc. lat 0.88 0.50 0.33 0.75 0.00 0.50 0.50  3.46  0  0 CPFCFPP | 0.88 0.62 0.33 0.75 0.50 0.50 0.50  4.08  0  0 CPFCPPP
+Naibbe enc.+baraja/secc. ita 0.88 0.50 0.33 0.50 0.00 0.50 0.50  3.21  0  0 CPFPFPP | 0.88 0.62 0.50 0.50 0.38 0.50 0.50  3.88  0  0 CPPPFPP
+rejilla unica -              0.50 0.12 0.00 0.50 0.00 1.00 0.00  2.12  0  0 PFFPFCF | 0.50 0.12 0.00 0.50 0.88 1.00 0.00  3.00  0  0 PFFPCCF
+rejilla/secc. -              0.50 0.12 0.00 0.50 0.00 1.00 1.00  3.12  0  8 PFFPFCC | 0.50 0.12 0.00 0.50 0.88 1.00 1.00  4.00  0  8 PFFPCCC
+rejilla/secc.+union -        0.50 0.12 0.17 0.50 0.00 1.00 1.00  3.29  0  8 PFFPFCC | 0.50 0.25 0.17 0.50 0.88 1.00 1.00  4.29  0  8 PFFPCCC
+barajado variedad -          1.00 0.50 0.00 1.00 0.00 1.00 0.00  3.50  0  0 CPFCFCF | 1.00 0.50 0.00 1.00 0.50 1.00 0.00  4.00  0  0 CPFCPCF
+barajado seccion -           1.00 0.50 0.00 1.00 0.00 1.00 1.00  4.50  0  8 CPFCFCC | 1.00 0.50 0.00 1.00 0.50 1.00 1.00  5.00  0  8 CPFCPCC
+barajado secc.+union -       1.00 1.00 0.00 1.00 0.00 1.00 1.00  5.00  0  8 CCFCFCC | 1.00 1.00 0.00 1.00 0.50 1.00 1.00  5.50  0  8 CCFCPCC
+
+totales por semilla, sin capa: {'Naibbe publicada lat': (2.25, 2.5), 'Naibbe publicada ita': (2.12, 2.62), 'Naibbe encadenada lat': (3.62, 4.54), 'Naibbe encadenada ita': (3.75, 4.38), 'Naibbe puntero lat': (2.42, 3.21), 'Naibbe puntero ita': (2.54, 3.29), 'Naibbe enc.+baraja/secc. lat': (3.46, 3.83), 'Naibbe enc.+baraja/secc. ita': (3.08, 3.46), 'rejilla unica -': (2.12, 2.62), 'rejilla/secc. -': (2.88, 3.38), 'rejilla/secc.+union -': (3.04, 3.67), 'barajado variedad -': (3.5, 3.75), 'barajado seccion -': (4.5, 4.75), 'barajado secc.+union -': (4.88, 5.25)}
+
+% de 200 remuestreos del Voynich en que supera a: barajado variedad / barajado seccion (sin capa); diferencia media
+Naibbe publicada lat         0% (-0.60) / 0% (-1.47)
+Naibbe publicada ita         0% (-0.72) / 0% (-1.58)
+Naibbe encadenada lat        96% (+0.50) / 8% (-0.37)
+Naibbe encadenada ita        100% (+0.57) / 18% (-0.30)
+Naibbe puntero lat           10% (-0.30) / 0% (-1.17)
+Naibbe puntero ita           6% (-0.46) / 0% (-1.32)
+Naibbe enc.+baraja/secc. lat 54% (+0.13) / 0% (-0.73)
+Naibbe enc.+baraja/secc. ita 41% (+0.03) / 0% (-0.84)
+rejilla unica -              0% (-1.14) / 0% (-2.01)
+rejilla/secc. -              2% (-0.54) / 0% (-1.40)
+rejilla/secc.+union -        26% (-0.25) / 0% (-1.12)
+barajado variedad -          0% (+0.00) / 0% (-0.86)
+barajado seccion -           100% (+0.86) / 0% (+0.00)
+barajado secc.+union -       100% (+1.10) / 84% (+0.24)
+
+tolerancia minima 0,10 / 0,15 / 0,20 y objetivo con dudosos unidos
+Naibbe publicada lat         CFFPFCF 2.12 | CFFCFCF 2.50 | CFFCFCF 2.62 | CFFPFCF 2.25
+Naibbe publicada ita         PFFPFCF 2.00 | CFFPFCF 2.12 | CFFCFCF 2.62 | CFFPFCF 2.38
+Naibbe encadenada lat        CCPCFCP 4.12 | CCPCFCP 4.25 | CCPCFCP 4.38 | CPPCFCF 3.75
+Naibbe encadenada ita        PPPCFCF 3.42 | CPPCFCF 3.79 | CPPCFCF 3.79 | CPPCFCF 3.79
+Naibbe puntero lat           CFFPFCP 2.79 | CFFPFCP 3.04 | CFFCFCP 3.46 | CFFPFCF 2.67
+Naibbe puntero ita           PFFPFCP 2.67 | CFFCFCP 3.29 | CFFCFCP 3.29 | CFFPFCF 2.42
+Naibbe enc.+baraja/secc. lat CPFCFPP 3.46 | CPFCFPP 3.46 | CPPCFPP 3.75 | CPFCFPP 3.58
+Naibbe enc.+baraja/secc. ita CPFPFPP 3.21 | CPFPFPP 3.21 | CPFCFPP 3.71 | CPFPFPP 3.33
+rejilla unica -              PFFPFCF 2.12 | PFFPFCF 2.12 | PFFPFCF 2.25 | PFFPFCF 2.62
+rejilla/secc. -              PFFPFCC 3.12 | PFFPFCC 3.12 | PFFPFCC 3.12 | PFFPFCC 3.50
+rejilla/secc.+union -        PFFPFCC 3.29 | PFFPFCC 3.29 | PFFPFCC 3.29 | PFFPFCC 3.67
+barajado variedad -          CPFCFCF 3.50 | CPFCFCF 3.50 | CPFCFCF 3.50 | CFFCFCF 3.38
+barajado seccion -           CPFCFCC 4.50 | CPFCFCC 4.50 | CPFCFCC 4.50 | CFFCFCC 4.38
+barajado secc.+union -       CCFCFCC 5.00 | CCFCFCC 5.00 | CCFCFCC 5.00 | CCFCFCC 5.25
+
+== A                             h2    rig    esp    rho    uni    ini   proh    ren cierre    sec _tipos  _long   _rep
+VOYNICH                        2.31   0.73  76.85   0.71   0.11   0.08   0.45   0.04   2.28   0.25   0.29   4.12   0.96
+cero                           3.21   0.24  64.02   0.16   0.09   0.00   0.25   0.00   0.21   0.00    nan    nan    nan
+latin claro                    3.36   0.17  53.92   0.22   0.06  -0.00   0.21   0.00   0.49   0.48   0.43   5.78   0.01
+Naibbe publicada lat           2.27   0.64  86.67  -0.04   0.00  -0.00   0.52  -0.00   0.23  -0.00   0.30   5.01   0.46
+Naibbe publicada ita           2.28   0.63  86.82  -0.03   0.01   0.00   0.53   0.00   0.18   0.02   0.29   5.00   0.94
+Naibbe encadenada lat          2.28   0.66  83.06   0.62   0.20   0.08   0.52   0.00   0.35   0.06   0.30   4.84   0.52
+Naibbe encadenada ita          2.29   0.66  83.28   0.71   0.20   0.08   0.52  -0.00   0.23   0.04   0.28   4.78   0.91
+Naibbe puntero lat             2.23   0.66  86.77   0.22   0.09   0.06   0.53  -0.00   0.29   0.05   0.31   4.93   0.56
+Naibbe puntero ita             2.25   0.65  87.17   0.20   0.15   0.06   0.53  -0.00   0.16   0.05   0.29   4.85   0.84
+Naibbe enc.+baraja/secc. lat   2.15   0.74  84.95   0.67   0.24   0.05   0.51   0.00   0.21   0.09   0.26   4.65   0.55
+Naibbe enc.+baraja/secc. ita   2.17   0.74  85.19   0.67   0.20   0.05   0.52  -0.00   0.20   0.08   0.24   4.57   0.80
+rejilla unica -                2.58   0.60  69.59   0.04   0.01   0.00   0.39   0.00   0.32  -0.01   0.34   4.20   1.07
+rejilla/secc. -                2.59   0.60  68.51   0.04   0.01  -0.00   0.38   0.00   0.28   0.43   0.36   4.19   0.99
+rejilla/secc.+union -          2.58   0.59  61.90   0.56   0.23   0.01   0.38  -0.00   0.32   0.50   0.32   4.12   0.93
+barajado variedad -            2.30   0.73  78.63   0.04   0.00  -0.00   0.45   0.00   0.29   0.01   0.21   4.13   1.07
+barajado seccion -             2.31   0.72  78.26  -0.01  -0.00  -0.00   0.45   0.00   0.27   0.31   0.21   4.12   0.96
+barajado secc.+union -         2.26   0.74  74.76   0.77   0.16   0.01   0.45  -0.00   0.31   0.24   0.20   4.07   0.91
+
+== B                             h2    rig    esp    rho    uni    ini   proh    ren cierre    sec _secm2 _tipos  _long   _rep
+VOYNICH                        2.07   0.77  84.30   0.57   0.22   0.12   0.49   0.06   5.12   0.30   0.42   0.22   4.63   1.02
+cero                           3.21   0.22  64.37   0.30   0.07   0.00   0.26   0.00   0.18   0.00    nan    nan    nan    nan
+latin claro                    3.31   0.16  64.61   0.25   0.03   0.00   0.22  -0.00   0.25   0.10   0.28   5.49   0.00
+Naibbe publicada lat           2.17   0.69  89.12  -0.01   0.00  -0.00   0.52  -0.00   0.16  -0.00   0.00   0.22   4.84   0.31
+Naibbe publicada ita           2.21   0.68  88.67   0.00   0.01   0.00   0.53   0.00   0.21  -0.00   0.00   0.22   4.77   0.75
+Naibbe encadenada lat          2.17   0.72  86.41   0.66   0.19   0.04   0.51   0.00   0.27   0.00   0.00   0.21   4.69   0.36
+Naibbe encadenada ita          2.21   0.71  85.71   0.68   0.22   0.05   0.51  -0.00   0.17   0.00   0.00   0.20   4.59   0.80
+Naibbe puntero lat             2.15   0.70  89.75   0.07   0.08   0.03   0.53   0.00   0.19   0.00   0.00   0.22   4.84   0.40
+Naibbe puntero ita             2.19   0.69  89.53   0.18   0.13   0.04   0.52   0.00   0.20   0.00   0.00   0.21   4.74   0.84
+Naibbe enc.+baraja/secc. lat   2.11   0.76  88.63   0.68   0.19   0.03   0.51   0.00   0.27   0.01   0.02   0.18   4.64   0.35
+Naibbe enc.+baraja/secc. ita   2.15   0.75  87.99   0.70   0.19   0.03   0.53  -0.00   0.22   0.01   0.02   0.18   4.57   0.76
+rejilla unica -                2.30   0.65  80.32  -0.01   0.00   0.00   0.44  -0.00   0.13  -0.02  -0.03   0.24   4.68   0.88
+rejilla/secc. -                2.32   0.65  78.15  -0.00   0.00   0.00   0.43  -0.00   0.15   0.21   0.33   0.28   4.68   1.11
+rejilla/secc.+union -          2.31   0.65  73.94   0.42   0.16   0.00   0.43  -0.00   0.19   0.21   0.30   0.24   4.64   0.93
+barajado variedad -            2.07   0.77  84.92   0.03  -0.00   0.00   0.49   0.00   0.26  -0.00  -0.00   0.16   4.62   0.97
+barajado seccion -             2.07   0.77  84.74  -0.01  -0.00  -0.00   0.49   0.00   0.27   0.39   0.59   0.16   4.64   0.99
+barajado secc.+union -         2.08   0.79  82.65   0.64   0.13   0.01   0.47  -0.00   0.25   0.40   0.65   0.15   4.52   1.17
+
+AB comun, div {'Naibbe publicada lat': (0.95, 2.16), 'Naibbe publicada ita': (0.96, 2.21), 'Naibbe encadenada lat': (0.96, 2.01), 'Naibbe encadenada ita': (0.96, 2.15), 'Naibbe puntero lat': (0.96, 1.8), 'Naibbe puntero ita': (0.97, 1.64), 'Naibbe enc.+baraja/secc. lat': (0.98, -0.3), 'Naibbe enc.+baraja/secc. ita': (0.98, -0.45), 'rejilla unica -': (0.81, 4.03), 'rejilla/secc. -': (0.84, 3.59), 'rejilla/secc.+union -': (0.84, 3.53), 'barajado variedad -': (0.89, 3.63), 'barajado seccion -': (0.88, 3.51), 'barajado secc.+union -': (0.89, 3.45)}
+d- interior/inicio, semilla 0: {'Naibbe publicada lat': ((51, 52), (46, 47)), 'Naibbe publicada ita': ((41, 38), (32, 32)), 'Naibbe encadenada lat': ((52, 28), (47, 33)), 'Naibbe encadenada ita': ((42, 21), (32, 26)), 'Naibbe puntero lat': ((48, 29), (44, 33)), 'Naibbe puntero ita': ((35, 21), (33, 20)), 'Naibbe enc.+baraja/secc. lat': ((41, 27), (44, 36)), 'Naibbe enc.+baraja/secc. ita': ((35, 22), (27, 27)), 'rejilla unica -': ((24, 25), (14, 16)), 'rejilla/secc. -': ((26, 26), (12, 10)), 'rejilla/secc.+union -': ((18, 23), (11, 15)), 'barajado variedad -': ((72, 75), (31, 34)), 'barajado seccion -': ((73, 74), (34, 36)), 'barajado secc.+union -': ((79, 74), (25, 37))} Voynich ((76, 78), (31, 82))
+
+Exceso de palabras enteras en los textos de cada modelo (Ip, E, % exclusivas), media de 3 semillas; Voynich: A 0,104 +0,0018 6,7 | B 0,134 +0,0101 6,3
+Naibbe publicada lat         -0.009 -0.0008 2.6 | -0.009 -0.0009 1.8
+Naibbe publicada ita         -0.009 -0.0013 3.1 | -0.008 -0.0009 1.9
+Naibbe encadenada lat        -0.006 -0.0004 2.9 | -0.007 -0.0011 2.5
+Naibbe encadenada ita        -0.003 -0.0008 3.5 | -0.006 -0.0009 2.2
+Naibbe puntero lat           -0.008 +0.0000 3.1 | -0.009 -0.0008 2.1
+Naibbe puntero ita           -0.006 -0.0012 3.2 | -0.008 -0.0016 1.8
+Naibbe enc.+baraja/secc. lat 0.003 +0.0005 3.8 | 0.000 +0.0007 2.9
+Naibbe enc.+baraja/secc. ita 0.002 +0.0011 3.7 | 0.004 +0.0007 3.4
+rejilla unica -              -0.023 -0.0027 3.0 | -0.025 -0.0026 2.2
+rejilla/secc. -              0.103 +0.0034 8.6 | 0.154 +0.0056 7.9
+rejilla/secc.+union -        0.114 +0.0039 10.7 | 0.139 +0.0068 10.9
+barajado variedad -          -0.012 -0.0021 2.9 | -0.011 -0.0021 1.8
+barajado seccion -           0.163 +0.0348 13.3 | 0.196 +0.0452 12.2
+barajado secc.+union -       0.151 +0.0301 13.2 | 0.209 +0.0505 13.1

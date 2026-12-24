@@ -1,0 +1,65 @@
+('P', 'dos') 1.00 0.88 0.83 1.00 0.75 1.00 1.00 1.00 0.95 total 8.41 | uni B 0.227 ini A 0.052 ini B 0.102 | huella 3 por semilla [0.67, 0.83, 0.67, 0.67, 0.83, 0.83, 0.67, 0.83] | qo+g -3.9 o+g -8.9 motivos True | correlacion A 0.83 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.563, 0.714), (('A', 'ini'), 0.052, 0.076), (('A', 'ren'), 0.012, 0.043)]
+('P', 'clase') 1.00 0.88 0.83 1.00 0.75 1.00 1.00 1.00 0.95 total 8.41 | uni B 0.221 ini A 0.051 ini B 0.111 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.6 o+g -8.9 motivos True | correlacion A 0.96 B 1.00
+    fuera de tolerancia: [(('A', 'rho'), 0.562, 0.714), (('A', 'ini'), 0.051, 0.076), (('A', 'ren'), 0.015, 0.043)]
+('V', 'dos') 1.00 0.62 0.83 1.00 0.75 1.00 1.00 0.25 1.00 total 7.46 | uni B 0.220 ini A 0.050 ini B 0.103 | huella 3 por semilla [0.83, 0.67, 0.83, 0.83, 0.83, 0.83, 0.83, 0.67] | qo+g -4.2 o+g -8.9 motivos True | correlacion A 0.83 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.62, 0.714), (('A', 'ini'), 0.05, 0.076), (('A', 'ren'), 0.016, 0.043), (('B', 'rho'), 0.418, 0.573)]
+('V', 'clase') 1.00 0.75 0.83 1.00 0.75 1.00 1.00 0.25 1.00 total 7.58 | uni B 0.225 ini A 0.055 ini B 0.111 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -5.0 o+g -9.3 motivos True | correlacion A 0.96 B 1.00
+    fuera de tolerancia: [(('A', 'ini'), 0.055, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.434, 0.573)]
+Ultimo signo al cierre frente al interior, puntos ['y', 'n', 'l', 'r', 'm', 'o', 's', 'd']
+  A Voynich [  4.6   6.7 -10.7  -8.7   6.5  -4.1   1.1   2.9] | Piezas [ 2.1 -1.6 -4.7 -1.7  6.   0.2 -0.3  0.1]
+  B Voynich [-3.9 -6.4 -1.8 -5.3 16.8 -1.1  0.4  0.5] | Piezas [  8.5 -10.5  -7.6  -6.5  16.7  -0.3   0.1  -0.1]
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+('P', 'dos') 1.00 0.75 0.83 1.00 0.75 1.00 1.00 1.00 0.95 total 8.28 | uni B 0.225 ini A 0.052 ini B 0.108 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -3.9 o+g -9.8 motivos True | correlacion A 0.82 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.58, 0.714), (('A', 'ini'), 0.052, 0.076), (('A', 'ren'), 0.014, 0.043), (('B', 'rho'), 0.451, 0.573)]
+('P', 'clase') 1.00 0.88 0.83 1.00 0.75 1.00 1.00 1.00 0.93 total 8.38 | uni B 0.229 ini A 0.048 ini B 0.116 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.6 o+g -9.1 motivos True | correlacion A 0.96 B 1.00
+    fuera de tolerancia: [(('A', 'rho'), 0.573, 0.714), (('A', 'ini'), 0.048, 0.076), (('A', 'ren'), 0.014, 0.043)]
+('V', 'dos') 1.00 0.75 0.83 0.75 0.75 1.00 1.00 0.50 1.00 total 7.58 | uni B 0.221 ini A 0.049 ini B 0.109 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.2 o+g -9.6 motivos True | correlacion A 0.84 B 0.94
+    fuera de tolerancia: [(('A', 'ini'), 0.049, 0.076), (('A', 'proh'), 0.494, 0.454), (('A', 'ren'), 0.016, 0.043), (('B', 'rho'), 0.4, 0.573)]
+('V', 'clase') 1.00 0.88 0.83 0.75 0.75 1.00 1.00 0.25 1.00 total 7.46 | uni B 0.226 ini A 0.052 ini B 0.115 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.9 o+g -9.4 motivos True | correlacion A 0.94 B 1.00
+    fuera de tolerancia: [(('A', 'ini'), 0.052, 0.076), (('A', 'proh'), 0.501, 0.454), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.462, 0.573)]
+Ultimo signo al cierre frente al interior, puntos ['y', 'n', 'l', 'r', 'm', 'o', 's', 'd']
+  A Voynich [  4.6   6.7 -10.7  -8.7   6.5  -4.1   1.1   2.9] | Piezas [ 1.9 -2.1 -4.1 -2.   6.5 -0.  -0.1 -0.1]
+  B Voynich [-3.9 -6.4 -1.8 -5.3 16.8 -1.1  0.4  0.5] | Piezas [  8.  -10.8  -7.9  -6.6  17.6  -0.1  -0.1   0. ]
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+~/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+('P', 'dos') 1.00 0.62 0.67 1.00 0.75 1.00 1.00 1.00 0.95 total 7.99 | uni B 0.212 ini A 0.054 ini B 0.101 | huella 3 por semilla [0.67, 0.83, 0.67, 0.83, 0.67, 0.67, 0.83, 0.83] | qo+g -3.4 o+g -8.2 motivos True | correlacion A 0.83 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.554, 0.714), (('A', 'ini'), 0.054, 0.076), (('A', 'ren'), 0.016, 0.043), (('B', 'rho'), 0.426, 0.573), (('B', 'ini'), 0.101, 0.123)]
+('P', 'clase') 1.00 0.75 0.83 1.00 0.75 1.00 1.00 1.00 0.95 total 8.28 | uni B 0.210 ini A 0.048 ini B 0.111 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.4 o+g -7.5 motivos True | correlacion A 0.96 B 0.99
+    fuera de tolerancia: [(('A', 'rho'), 0.55, 0.714), (('A', 'ini'), 0.048, 0.076), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.461, 0.573)]
+('V', 'dos') 1.00 0.62 0.67 0.75 0.75 1.00 1.00 0.25 1.00 total 7.04 | uni B 0.211 ini A 0.056 ini B 0.100 | huella 3 por semilla [0.67, 0.67, 0.67, 0.83, 0.67, 0.67, 0.67, 0.83] | qo+g -4.1 o+g -8.1 motivos True | correlacion A 0.84 B 0.94
+    fuera de tolerancia: [(('A', 'rho'), 0.616, 0.714), (('A', 'ini'), 0.056, 0.076), (('A', 'proh'), 0.484, 0.454), (('A', 'ren'), 0.015, 0.043), (('B', 'rho'), 0.427, 0.573), (('B', 'ini'), 0.1, 0.123)]
+('V', 'clase') 1.00 1.00 0.83 1.00 0.75 1.00 1.00 0.25 1.00 total 7.83 | uni B 0.212 ini A 0.054 ini B 0.111 | huella 3 por semilla [0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83, 0.83] | qo+g -4.8 o+g -7.8 motivos True | correlacion A 0.95 B 0.99
+    fuera de tolerancia: [(('A', 'ini'), 0.054, 0.076), (('A', 'ren'), 0.015, 0.043)]
+Ultimo signo al cierre frente al interior, puntos ['y', 'n', 'l', 'r', 'm', 'o', 's', 'd']
+  A Voynich [  4.6   6.7 -10.7  -8.7   6.5  -4.1   1.1   2.9] | Piezas [ 2.8 -2.5 -4.5 -3.3  7.1  0.4 -0.3  0.2]
+  B Voynich [-3.9 -6.4 -1.8 -5.3 16.8 -1.1  0.4  0.5] | Piezas [ 7.1 -9.8 -7.7 -6.3 16.4  0.1  0.2 -0. ]

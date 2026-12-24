@@ -1,0 +1,29 @@
+total de 9 con tolerancia 0,10 | 0,15 | 0,20 | dudosos unidos || por semilla (min-max)
+Naibbe, 2 margenes, 0 cambios, latin         5.25 | 5.50 | 5.75 | 5.38 || 5.08-6.15
+Naibbe, 2 margenes, 0 cambios, recetario     5.61 | 5.86 | 6.11 | 5.28 || 5.40-5.90
+Naibbe, 2 margenes, 20 cambios, latin        5.67 | 6.17 | 6.30 | 5.80 || 5.97-6.33
+Naibbe, 2 margenes, 20 cambios, recetario    5.63 | 6.17 | 6.30 | 5.92 || 6.01-6.33
+Naibbe, 2 margenes, tablas a fondo, latin    6.95 | 7.49 | 7.49 | 7.12 || 7.03-7.52
+Naibbe, 2 margenes, tablas a fondo, recetario 7.15 | 7.69 | 7.69 | 7.32 || 6.72-7.64
+Naibbe a tope (+619 pesos), latin            6.98 | 7.23 | 7.40 | 6.86 || 6.63-7.38
+Naibbe a tope (+619 pesos), recetario        7.03 | 7.16 | 7.41 | 6.66 || 6.84-7.53
+Piezas, todos los pares, 2 margenes          7.85 | 7.97 | 8.22 | 7.97 || 7.45-8.22
+Piezas, 40 pesos por bloque                  6.89 | 7.02 | 7.02 | 6.89 || 6.64-7.68
+Piezas, 20 pesos por bloque                  7.00 | 7.12 | 7.12 | 6.96 || 6.83-7.12
+Piezas, 10 pesos por bloque                  6.53 | 6.66 | 7.03 | 6.78 || 6.47-6.88
+Piezas, 0 pesos, 2 margenes                  4.68 | 5.18 | 5.18 | 4.81 || 5.03-5.54
+Barajado + union + 2 margenes                7.14 | 7.64 | 7.64 | 7.27 || 7.39-7.81
+LISTON: Voynich barajado por bloque          5.62 | 5.62 | 5.62 | 5.50 || 5.60-5.88
+(19) Barajado + union + cierre               7.14 | 7.14 | 7.27 | 7.14 || 6.77-7.29
+(19) Piezas, todos los pares                 7.24 | 7.49 | 7.49 | 7.37 || 7.02-7.52
+(19) Naibbe + cierre + e+d, latin            5.17 | 5.29 | 5.42 | 5.00 || 4.95-5.74
+
+Duelos sueltos (9 pruebas, % de 200 remuestreos)
+  Piezas, 20 pesos por bloque (124) frente a Naibbe, 2 margenes, 20 cambios, recetario (184): gana 100%, +0.94
+  Piezas, 20 pesos por bloque (124) frente a Naibbe, 2 margenes, 20 cambios, latin (184): gana 98%, +0.62
+  Piezas, 40 pesos por bloque (224) frente a Naibbe, 2 margenes, 20 cambios, latin (184): gana 96%, +0.50
+  Piezas, 10 pesos por bloque (74) frente a Naibbe, 2 margenes, 0 cambios, recetario (84): gana 96%, +0.65
+  Piezas, 0 pesos, 2 margenes (24) frente a Naibbe, 2 margenes, 0 cambios, recetario (84): gana 1%, -0.62
+  Piezas, todos los pares, 2 margenes (691) frente a Naibbe, 2 margenes, tablas a fondo, recetario (1243): gana 98%, +0.72
+  Piezas, todos los pares, 2 margenes (691) frente a Barajado + union + 2 margenes (72): gana 68%, +0.09
+  Piezas, todos los pares, 2 margenes (691) frente a Piezas, 20 pesos por bloque (124): gana 99%, +0.57

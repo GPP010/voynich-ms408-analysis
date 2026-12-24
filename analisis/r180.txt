@@ -1,0 +1,6 @@
+tamano x2 | S1, sin mensaje                        | por hoja: detecta 1/12, z +0.45 | por pagina: detecta 2/12, z +0.46
+tamano x2 | S2, con mensaje                        | por hoja: detecta 7/10, z +2.71 | por pagina: detecta 8/10, z +2.52
+tamano x2 | Celso cifrado, tablas fijas (Naibbe)   | por hoja: detecta 8/10, z +2.59 | por pagina: detecta 6/10, z +2.12
+tamano x4 | S1, sin mensaje                        | por hoja: detecta 2/12, z +0.45 | por pagina: detecta 3/12, z +0.65
+tamano x4 | S2, con mensaje                        | por hoja: detecta 6/6, z +5.38 | por pagina: detecta 6/6, z +3.76
+tamano x4 | Celso cifrado, tablas fijas (Naibbe)   | por hoja: detecta 8/8, z +5.55 | por pagina: detecta 8/8, z +4.44

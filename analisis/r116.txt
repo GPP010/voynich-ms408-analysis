@@ -1,0 +1,15 @@
+== A hojas 28 finales 1259
+  empieza por d-: interior 11.6 %, fin de renglon 26.4 % | cambio +14.8 (+12.5 a +17.4)
+  d- y acaba en l,r,n,m: interior 8.9 %, fin de renglon 17.2 % | cambio +8.3 (+6.2 a +10.9)
+  dy: interior 0.6 %, fin de renglon 3.3 % | cambio +2.6 (+1.8 a +3.6)
+  ch-,sh- y acaba en l,r: interior 13.6 %, fin de renglon 3.1 % | cambio -10.5 (-12.3 a -8.9)
+  acaba en l,r sin ch-,sh- ni d-: interior 21.1 %, fin de renglon 10.6 % | cambio -10.5 (-12.7 a -8.0)
+  acaba en -m: interior 1.8 %, fin de renglon 11.4 % | cambio +9.5 (+7.1 a +12.3)
+== B hojas 20 finales 1951
+  empieza por d-: interior 4.8 %, fin de renglon 11.3 % | cambio +6.5 (+5.0 a +8.5)
+  d- y acaba en l,r,n,m: interior 3.6 %, fin de renglon 6.8 % | cambio +3.2 (+2.1 a +4.5)
+  dy: interior 0.4 %, fin de renglon 1.6 % | cambio +1.3 (+0.7 a +2.0)
+  ch-,sh- y acaba en l,r: interior 5.6 %, fin de renglon 1.2 % | cambio -4.4 (-5.4 a -3.4)
+  acaba en l,r sin ch-,sh- ni d-: interior 21.4 %, fin de renglon 16.5 % | cambio -4.9 (-8.4 a -1.9)
+  acaba en -m: interior 0.5 %, fin de renglon 20.7 % | cambio +20.1 (+14.8 a +24.9)
+control dudoso sellado: diferencia 0.3187, IC 95 % de 0.0037 a 0.7791

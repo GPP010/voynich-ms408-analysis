@@ -1,0 +1,23 @@
+notas por folio de la Botanica tardia: {'f87': 0.8, 'f90': 1.07, 'f93': 0.4, 'f96': 0.85} | una sola hoja, placebo desv. 0.21
+distancia tardia-Farmaceutica 0.50 | tardia-temprana 0.89 | temprana-Farmaceutica 0.98 | O2-S nan
+dentro de Botanica: O1+Q1 frente al resto, puesto entre las 276 parejas posibles: 1
+fraccion del cambio tardia-temprana que va hacia Farmaceutica (coseno): 0.86
+plano, dos hojas frente a Farmaceutica: tardia Ip +0.011 E -0.0004 | 40 parejas tempranas de mas texto (858-731 palabras; tardia 849) Ip +0.055 (-0.019 a +0.136)
+Celso con esos mismos tamanos, Ip: {'celso5/celso7': [0.074, 0.127, 0.227], 'celso2/celso5': [0.042, 0.161, 0.145], 'celso4/celso5': [0.037, 0.159, 0.14], 'celso2/celso7': [0.033, 0.019, 0.026], 'celso5/celso5': [0.062, 0.125, 0.207], 'celso7/celso7': [-0.012, -0.006, 0.002]}
+
+piezas que mas se mueven: % en Botanica A-G | Botanica O,Q | Farmaceutica
+inicio Ce 2.2|4.5|7.9 ok 3.0|3.1|7.5 Se 1.0|3.5|3.9 T 3.3|2.9|0.9 S 5.7|3.3|2.6 C 10.4|4.1|6.2 kC 1.3|0.6|0.2 dC 1.2|1.1|0.2 yt 1.5|1.8|0.4
+centro e 5.0|11.2|14.7 ke 0.5|1.9|3.5 C 4.7|2.2|1.5 t 3.2|1.4|0.9 ee 0.4|2.9|2.0 o 14.8|12.6|10.9 a 6.6|4.2|4.8 i 8.3|4.1|6.4 S 0.9|0.4|0.4
+final Cy 4.1|1.1|0.5 ey 4.4|6.8|10.6 ol 5.8|9.5|12.7 y 12.3|5.1|6.1 o 4.1|3.3|1.9 ody 0.4|2.0|1.7 dy 3.3|6.6|5.9 ty 1.1|0.6|0.2 in 13.1|5.4|10.7
+palabras Ty 1.2|0.2|0.1 Ceol 0.3|0.9|1.6 Cy 1.4|0.1|0.2 Sol 1.3|0.8|0.3 So 1.3|0.2|0.3 ol 0.7|1.3|1.8 aiin 0.5|0.2|1.5 Tor 0.6|0.0|0.0 qokCy 0.5|0.1|0.0 qotCy 0.6|0.1|0.1 y 1.0|0.5|0.3 dy 1.5|0.1|0.6 Cor 2.0|0.6|1.0 qokol 0.3|0.2|1.0
+
+misma hoja frente a otra hoja del mismo cuaderno (dist^2), permutando que folios comparten hoja
+  Botanica A, A-G  todo     misma hoja 0.42 | otra 0.95 | p=0.0007 | contiguos de hojas distintas 0.81 (n=24) | misma hoja separados 3 o mas 0.50 (n=14)
+  Botanica A, A-G  interior misma hoja 0.37 | otra 1.25 | p=0.0007 | contiguos de hojas distintas 0.97 (n=24) | misma hoja separados 3 o mas 0.48 (n=14)
+  Balnearia        todo     misma hoja 0.27 | otra 0.51 | p=0.0140 | contiguos de hojas distintas 0.50 (n=8) | misma hoja separados 3 o mas 0.22 (n=4)
+  Balnearia        interior misma hoja 0.32 | otra 0.65 | p=0.0233 | contiguos de hojas distintas 0.59 (n=8) | misma hoja separados 3 o mas 0.23 (n=4)
+  Recetas          todo     misma hoja 0.33 | otra 0.67 | p=0.0013 | contiguos de hojas distintas 0.60 (n=10) | misma hoja separados 3 o mas 0.36 (n=5)
+  Recetas          interior misma hoja 0.31 | otra 0.81 | p=0.0027 | contiguos de hojas distintas 0.72 (n=10) | misma hoja separados 3 o mas 0.36 (n=5)
+
+Eje Botanica B mano 2 (0) -> Balnearia mano 2 (1): {'f76 N T2': 0.68, 'f85 N T2': 0.18, 'f86 N T2': 0.03, 'f41 F H5': 0.49, 'f48 F H5': 0.04, 'f57 H H5': 0.06, 'f66 H H5': 0.2, 'f94 Q H3': 0.0, 'f95 Q H3': 0.12}
+Eje Botanica B mano 2 (0) -> Recetas mano 3 (1): Botanica Q2 mano 3 0.18 | Botanica mano 5 0.29 | distancias: Q2-Recetas 0.76, Q2-Bot. mano 2 0.52

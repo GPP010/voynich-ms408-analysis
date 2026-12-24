@@ -1,0 +1,12 @@
+Currier B: uniones debiles definidas con la mitad 1: ['l|a', 'l|k', 'l|s', 'o|k', 'o|l', 'o|r', 'r|a', 's|a']
+   en la mitad 2 son el 8% de los espacios; dudosos 32% frente a 6% en el resto
+   debiles: n=487 la fusion existe como palabra 29.6% (misma union, otras palabras 26.7%, p=0.02)
+   firmes: n=8722 la fusion existe como palabra 2.7% (misma union, otras palabras 2.3%, p=0.01)
+   longitud media 4.62±1.64 -> uniendo debiles 4.97±1.78; palabras unicas/tipos 0.68 -> 0.72
+   d- tras r,s: 4% (652) | tras cualquier otro signo: 46% (1318)
+Currier A: uniones debiles definidas con la mitad 1: ['l|a', 'l|s', 'o|d', 'o|k', 'o|l', 'o|r', 'o|s', 'r|a', 's|a']
+   en la mitad 2 son el 6% de los espacios; dudosos 34% frente a 7% en el resto
+   debiles: n=118 la fusion existe como palabra 14.4% (misma union, otras palabras 15.9%, p=0.81)
+   firmes: n=3623 la fusion existe como palabra 2.7% (misma union, otras palabras 2.4%, p=0.08)
+   longitud media 4.16±1.63 -> uniendo debiles 4.38±1.75; palabras unicas/tipos 0.70 -> 0.72
+   d- tras r,s: 42% (259) | tras cualquier otro signo: 84% (816)

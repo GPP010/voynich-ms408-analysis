@@ -1,0 +1,6 @@
+tamano x2 | S2, con mensaje                        trios utiles [6636, 11644] de [9274, 16502] | detecta 7/12, z media +2.37
+tamano x2 | Celso cifrado, tablas fijas (Naibbe)   trios utiles [5152, 9920] de [9274, 16502] | detecta 11/12, z media +2.80
+tamano x2 | S1, sin mensaje                        trios utiles [6885, 11748] de [9274, 16502] | detecta 1/6, z media +0.28
+tamano x4 | S2, con mensaje                        trios utiles [13240, 23387] de [18548, 33004] | detecta 10/10, z media +4.95
+tamano x4 | Celso cifrado, tablas fijas (Naibbe)   trios utiles [10297, 19821] de [18548, 33004] | detecta 10/10, z media +5.84
+tamano x4 | S1, sin mensaje                        trios utiles [13749, 23599] de [18548, 33004] | detecta 2/5, z media +1.39

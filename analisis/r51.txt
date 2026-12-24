@@ -1,0 +1,88 @@
+
+== A tercios dudosos=espacio todo
+   salto J 0.89 | nota tardia +0.78 (90%: +0.53 a +1.04; placebo -0.01±0.16, max 0.43) por hoja O1 +0.96 Q1 +0.57
+      al quitar una hoja de Farmaceutica: sin O2 +0.68 sin S1 +0.89 sin S2 +0.81
+   pendiente Botanica A..Q +0.88 (95%: +0.29 a +1.46) p=0.001 | solo A..G +0.24±0.17 p=0.184 | mitades A..G -0.17, /salto -0.18
+   mayor distancia entre grupos de cuadernos A..G, cualquier orden: 0.37 (BDE frente al resto), /salto 0.38
+   reparto al azar de hojas: p=0.0026, maximo 0.92
+   dentro de cuaderno (A..G, 7 cuadernos): cada folio de separacion suma +0.0086±0.0381 de distancia^2 (7 folios = +0.08 saltos^2) p=0.424 | misma hoja 0.40, otra hoja del cuaderno 0.95 (dist^2)
+   cuaderno O: f87 +0.77 f88 +0.95 f89 +0.61 f90 +1.07 | Farm-Bot = -0.21
+
+== A tercios dudosos=espacio solo interior
+   salto J 0.93 | nota tardia +0.89 (90%: +0.58 a +1.20; placebo -0.02±0.19, max 0.49) por hoja O1 +1.08 Q1 +0.65
+      al quitar una hoja de Farmaceutica: sin O2 +0.80 sin S1 +0.97 sin S2 +0.92
+   pendiente Botanica A..Q +1.04 (95%: +0.38 a +1.71) p=0.001 | solo A..G +0.35±0.21 p=0.098 | mitades A..G -0.19, /salto -0.18
+   mayor distancia entre grupos de cuadernos A..G, cualquier orden: 0.40 (BDE frente al resto), /salto 0.40
+   reparto al azar de hojas: p=0.0028, maximo 0.98
+   dentro de cuaderno (A..G, 7 cuadernos): cada folio de separacion suma +0.0709±0.0558 de distancia^2 (7 folios = +0.58 saltos^2) p=0.096 | misma hoja 0.38, otra hoja del cuaderno 1.24 (dist^2)
+   cuaderno O: f87 +0.99 f88 +0.98 f89 +0.61 f90 +1.11 | Farm-Bot = -0.34
+
+== A eva dudosos=espacio todo
+   salto J 0.69 | nota tardia +0.71 (90%: +0.38 a +1.03; placebo -0.02±0.20, max 0.58) por hoja O1 +0.76 Q1 +0.64
+      al quitar una hoja de Farmaceutica: sin O2 +0.55 sin S1 +0.89 sin S2 +0.74
+   pendiente Botanica A..Q +0.81 (95%: +0.23 a +1.39) p=0.002 | solo A..G +0.25±0.21 p=0.241 | mitades A..G -0.16, /salto -0.22
+   mayor distancia entre grupos de cuadernos A..G, cualquier orden: 0.32 (BCE frente al resto), /salto 0.44
+   reparto al azar de hojas: p=0.0040, maximo 0.74
+   dentro de cuaderno (A..G, 7 cuadernos): cada folio de separacion suma -0.0046±0.0231 de distancia^2 (7 folios = -0.07 saltos^2) p=0.589 | misma hoja 0.25, otra hoja del cuaderno 0.77 (dist^2)
+   cuaderno O: f87 +0.58 f88 +0.72 f89 +0.56 f90 +0.82 | Farm-Bot = -0.09
+
+== A mitades dudosos=espacio todo
+   salto J 0.79 | nota tardia +0.77 (90%: +0.48 a +1.05; placebo -0.01±0.17, max 0.49) por hoja O1 +0.95 Q1 +0.54
+      al quitar una hoja de Farmaceutica: sin O2 +0.64 sin S1 +0.85 sin S2 +0.82
+   pendiente Botanica A..Q +0.86 (95%: +0.27 a +1.45) p=0.001 | solo A..G +0.25±0.18 p=0.198 | mitades A..G -0.08, /salto -0.10
+   mayor distancia entre grupos de cuadernos A..G, cualquier orden: 0.33 (BDE frente al resto), /salto 0.38
+   reparto al azar de hojas: p=0.0026, maximo 0.81
+   dentro de cuaderno (A..G, 7 cuadernos): cada folio de separacion suma +0.0060±0.0338 de distancia^2 (7 folios = +0.07 saltos^2) p=0.470 | misma hoja 0.25, otra hoja del cuaderno 0.74 (dist^2)
+   cuaderno O: f87 +0.76 f88 +0.83 f89 +0.62 f90 +1.04 | Farm-Bot = -0.22
+
+== A tercios dudosos=union todo
+   salto J 0.91 | nota tardia +0.73 (90%: +0.48 a +0.98; placebo -0.01±0.15, max 0.43) por hoja O1 +0.93 Q1 +0.49
+      al quitar una hoja de Farmaceutica: sin O2 +0.62 sin S1 +0.83 sin S2 +0.77
+   pendiente Botanica A..Q +0.83 (95%: +0.27 a +1.39) p=0.001 | solo A..G +0.24±0.16 p=0.151 | mitades A..G -0.18, /salto -0.18
+   mayor distancia entre grupos de cuadernos A..G, cualquier orden: 0.38 (BDE frente al resto), /salto 0.39
+   reparto al azar de hojas: p=0.0012, maximo 0.93
+   dentro de cuaderno (A..G, 7 cuadernos): cada folio de separacion suma +0.0088±0.0438 de distancia^2 (7 folios = +0.07 saltos^2) p=0.455 | misma hoja 0.38, otra hoja del cuaderno 1.05 (dist^2)
+   cuaderno O: f87 +0.80 f88 +0.92 f89 +0.59 f90 +0.98 | Farm-Bot = -0.21
+
+== B tercios dudosos=espacio todo
+   B mano2 Botanica/Balnearia: J 0.92, reparto p=0.0079 | mitades Botanica B -0.40 | pendiente -0.35±0.45 p=0.530 (sin potencia)
+   B mano3 Botanica Q2/Recetas: lejania de Q2 a Recetas -2.97 frente a cada hoja de Recetas -2.89 -3.00 -2.90 -2.99 -3.01 -2.92 (menos norma propia; mayor = mas lejos)
+   Balnearia M: por folio -0.0145±0.0127 p=0.870 | primera/segunda mitad del cuaderno -0.17 | misma hoja 0.27, otra hoja 0.51 (dist^2)
+   Recetas T: por folio +0.0209±0.0179 p=0.148 | primera/segunda mitad del cuaderno -0.12 | misma hoja 0.33, otra hoja 0.67 (dist^2)
+
+== B tercios dudosos=espacio solo interior
+   B mano2 Botanica/Balnearia: J 0.95, reparto p=0.0079 | mitades Botanica B -0.32 | pendiente -0.29±0.61 p=0.651 (sin potencia)
+   B mano3 Botanica Q2/Recetas: lejania de Q2 a Recetas -2.95 frente a cada hoja de Recetas -2.84 -3.00 -2.84 -3.00 -3.04 -2.90 (menos norma propia; mayor = mas lejos)
+   Balnearia M: por folio -0.0139±0.0178 p=0.735 | primera/segunda mitad del cuaderno -0.14 | misma hoja 0.32, otra hoja 0.65 (dist^2)
+   Recetas T: por folio +0.0316±0.0260 p=0.137 | primera/segunda mitad del cuaderno -0.12 | misma hoja 0.31, otra hoja 0.81 (dist^2)
+
+== B eva dudosos=espacio todo
+   B mano2 Botanica/Balnearia: J 0.81, reparto p=0.0079 | mitades Botanica B -0.46 | pendiente -0.03±0.32 p=0.970 (sin potencia)
+   B mano3 Botanica Q2/Recetas: lejania de Q2 a Recetas -3.01 frente a cada hoja de Recetas -2.93 -3.00 -2.90 -2.99 -3.01 -2.94 (menos norma propia; mayor = mas lejos)
+   Balnearia M: por folio -0.0175±0.0140 p=0.909 | primera/segunda mitad del cuaderno -0.15 | misma hoja 0.21, otra hoja 0.46 (dist^2)
+   Recetas T: por folio +0.0127±0.0158 p=0.257 | primera/segunda mitad del cuaderno -0.09 | misma hoja 0.28, otra hoja 0.57 (dist^2)
+
+== B mitades dudosos=espacio todo
+   B mano2 Botanica/Balnearia: J 0.83, reparto p=0.0079 | mitades Botanica B -0.48 | pendiente -0.20±0.46 p=0.711 (sin potencia)
+   B mano3 Botanica Q2/Recetas: lejania de Q2 a Recetas -2.97 frente a cada hoja de Recetas -2.92 -3.00 -2.93 -2.98 -3.02 -2.93 (menos norma propia; mayor = mas lejos)
+   Balnearia M: por folio -0.0046±0.0108 p=0.612 | primera/segunda mitad del cuaderno -0.16 | misma hoja 0.21, otra hoja 0.41 (dist^2)
+   Recetas T: por folio +0.0112±0.0131 p=0.204 | primera/segunda mitad del cuaderno -0.09 | misma hoja 0.24, otra hoja 0.52 (dist^2)
+
+== B tercios dudosos=union todo
+   B mano2 Botanica/Balnearia: J 0.93, reparto p=0.0079 | mitades Botanica B -0.41 | pendiente -0.25±0.45 p=0.634 (sin potencia)
+   B mano3 Botanica Q2/Recetas: lejania de Q2 a Recetas -2.98 frente a cada hoja de Recetas -2.88 -2.99 -2.90 -2.99 -3.02 -2.91 (menos norma propia; mayor = mas lejos)
+   Balnearia M: por folio -0.0168±0.0154 p=0.837 | primera/segunda mitad del cuaderno -0.14 | misma hoja 0.25, otra hoja 0.49 (dist^2)
+   Recetas T: por folio +0.0174±0.0189 p=0.210 | primera/segunda mitad del cuaderno -0.19 | misma hoja 0.32, otra hoja 0.67 (dist^2)
+
+PLANO (Ip, E):
+  Botanica A / Farmaceutica                  Ip +0.110 E +0.0019 (folios 47/6)
+  Botanica B / Balnearia                     Ip +0.139 E +0.0107 (folios 10/10)
+  Botanica A, primera / segunda mitad        Ip -0.008 E -0.0014 (folios 23/24)
+  Botanica A, cuadernos A-G / O y Q          Ip +0.075 E +0.0026 (folios 43/4)
+  Farmaceutica / Botanica de O y Q           Ip +0.005 E +0.0000 (folios 6/4)
+  Balnearia, 1.a / 2.a mitad                 Ip -0.036 E -0.0016 (folios 5/5)
+  Recetas, 1.a / 2.a mitad                   Ip -0.029 E -0.0040 (folios 6/6)
+  Botanica B, D-E / F-G                      Ip -0.049 E -0.0031 (folios 6/4)
+  Recetas / Balnearia (cambia mano)          Ip +0.099 E +0.0026 (folios 12/10)
+  Botanica A / Botanica B (cambia mano)      Ip +0.214 E +0.0146 (folios 47/10)
+python3 -B corre15.py  11.57s user 0.33s system 578% cpu 2.058 total

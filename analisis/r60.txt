@@ -1,0 +1,27 @@
+hojas 49 piezas 93 renglones 4024
+A:A-G 22 media 0.03 desv. observada en media X 0.142 ruido 0.073 real 0.122 B2:-0.16 B3:-0.12 D4:-0.12 C3:-0.08 G1:-0.07 F2:-0.06 B1:-0.06 D1:-0.02 E4:-0.02 D3:-0.01 B4:-0.01 A4:0.03 A2:0.03 A3:0.04 F4:0.07 C4:0.08 E3:0.08 A1:0.13 C1:0.17 C2:0.18 G4:0.25 G3:0.39
+A:O-S 5 media 0.50 desv. observada en media X 0.135 ruido 0.059 real 0.123 Q1:0.32 S2:0.44 O1:0.52 O2:0.57 S1:0.66
+A:mano3 1 media 0.70  ruido 0.054  H2:0.70
+B:Baln2 5 media 1.15 desv. observada en media X 0.126 ruido 0.055 real 0.116 M5:1.00 M4:1.11 M1:1.12 M2:1.23 M3:1.32
+B:Bot2 5 media 0.79 desv. observada en media X 0.121 ruido 0.080 real 0.096 E2:0.70 E1:0.72 G2:0.75 F3:0.80 D2:0.97
+B:Bot3 1 media 0.84  ruido 0.051  Q2:0.84
+B:Bot5 1 media 1.06  ruido 0.091  F1:1.06
+B:Rec3 6 media 1.03 desv. observada en media X 0.138 ruido 0.043 real 0.132 T3:0.89 T4:0.96 T2:1.01 T1:1.01 T5:1.04 T6:1.28
+B:Rec? 1 media 0.92  ruido 0.085  T2:0.92
+B:Texto2 1 media 0.81  ruido 0.037  N1:0.81
+B:Texto5 1 media 0.95  ruido 0.084  H1:0.95
+coseno desde A-G hacia O-S y hacia B todo: 0.58 (0.39 a 0.66); largos 1.08 y 1.28
+coseno desde A-G hacia O-S y hacia Bot B: 0.53 (0.26 a 0.62); largos 1.04 y 1.19
+coseno desde A-G hacia O-S y hacia Baln: 0.56 (0.35 a 0.59); largos 1.01 y 1.66
+coseno desde A-G hacia O-S y hacia Rec: 0.60 (0.43 a 0.62); largos 1.02 y 1.46
+coseno desde A-G hacia Bot B y hacia Baln: 0.75 (0.60 a 0.79); largos 1.16 y 1.67
+coseno desde A-G hacia Bot B y hacia Rec: 0.73 (0.59 a 0.80); largos 1.19 y 1.45
+coseno desde A-G hacia Baln y hacia Rec: 0.82 (0.67 a 0.87); largos 1.67 y 1.43
+d_inicial  escala unica   bloques: R med +1.00 (10-90 +0.5 a +1.5), p<0,05 83%, techo<0,5 0% | A: R med +0.96 (10-90 +0.7 a +1.3), p<0,05 100%, techo<0,5 0% | B: R med +1.07 (10-90 +0.7 a +1.5), p<0,05 94%, techo<0,5 0% | A-G: R med +0.98 (10-90 +0.2 a +1.7), p<0,05 53%, techo<0,5 2% | 2o eje p<0,025 2%
+d_inicial  escala media   bloques: R med +0.47 (10-90 +0.0 a +1.0), p<0,05 40%, techo<0,5 12% | A: R med +0.86 (10-90 +0.6 a +1.1), p<0,05 100%, techo<0,5 0% | B: R med +0.86 (10-90 +0.5 a +1.3), p<0,05 87%, techo<0,5 0% | A-G: R med +0.45 (10-90 -0.3 a +1.1), p<0,05 22%, techo<0,5 13% | 2o eje p<0,025 9%
+d_inicial  estados        bloques: R med +0.00 (10-90 -0.4 a +0.4), p<0,05 3%, techo<0,5 43% | A: R med +0.80 (10-90 +0.5 a +1.0), p<0,05 97%, techo<0,5 0% | B: R med +0.67 (10-90 +0.3 a +1.1), p<0,05 61%, techo<0,5 1% | A-G: R med +0.09 (10-90 -0.6 a +0.6), p<0,05 7%, techo<0,5 23% | 2o eje p<0,025 9%
+d_inicial  dos perillas   bloques: R med +1.35 (10-90 +0.9 a +1.9), p<0,05 100%, techo<0,5 0% | A: R med +1.38 (10-90 +1.1 a +1.6), p<0,05 100%, techo<0,5 0% | B: R med +1.19 (10-90 +0.9 a +1.6), p<0,05 99%, techo<0,5 0% | A-G: R med +1.49 (10-90 +0.8 a +2.2), p<0,05 81%, techo<0,5 0% | 2o eje p<0,025 47%
+m_cierre   escala unica   bloques: R med +0.89 (10-90 -0.6 a +3.2), p<0,05 19%, techo<0,5 3% | A: R med +0.99 (10-90 -0.1 a +2.1), p<0,05 37%, techo<0,5 1% | B: R med +1.05 (10-90 -0.6 a +2.6), p<0,05 19%, techo<0,5 1% | A-G: R med +0.46 (10-90 -1.8 a +3.7), p<0,05 16%, techo<0,5 6% | 2o eje p<0,025 7%
+m_cierre   escala media   bloques: R med +0.32 (10-90 -1.2 a +2.4), p<0,05 10%, techo<0,5 7% | A: R med +0.88 (10-90 -0.2 a +1.9), p<0,05 31%, techo<0,5 1% | B: R med +0.91 (10-90 -0.8 a +2.3), p<0,05 16%, techo<0,5 2% | A-G: R med -0.05 (10-90 -2.0 a +2.7), p<0,05 8%, techo<0,5 10% | 2o eje p<0,025 7%
+m_cierre   estados        bloques: R med -0.09 (10-90 -2.0 a +1.8), p<0,05 4%, techo<0,5 16% | A: R med +0.76 (10-90 -0.4 a +1.5), p<0,05 27%, techo<0,5 2% | B: R med +0.67 (10-90 -0.5 a +2.7), p<0,05 17%, techo<0,5 4% | A-G: R med -0.27 (10-90 -1.8 a +2.0), p<0,05 2%, techo<0,5 10% | 2o eje p<0,025 2%
+m_cierre   dos perillas   bloques: R med +2.14 (10-90 +0.4 a +4.6), p<0,05 46%, techo<0,5 1% | A: R med +2.20 (10-90 +1.3 a +4.1), p<0,05 82%, techo<0,5 0% | B: R med +1.39 (10-90 -0.2 a +3.4), p<0,05 30%, techo<0,5 1% | A-G: R med +2.46 (10-90 -0.1 a +5.6), p<0,05 27%, techo<0,5 1% | 2o eje p<0,025 41%

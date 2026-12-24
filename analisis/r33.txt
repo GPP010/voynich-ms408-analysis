@@ -1,0 +1,106 @@
+EXPLORATORIO. espacios 5139 folios 20 renglones 608 dudosos 439
+
+== 1a. por letra siguiente, tras y: medias. alta_p = del borde del cuerpo de la anterior al punto alto mas a la izquierda; vol = voladizo a la izquierda; cen = entre centros
+  k   n  89 Dnuc +0.92 caja +0.81 alta_p +0.79 vol +0.02 cen +1.71 euc +0.78 anN +0.85
+  t   n  51 Dnuc +1.13 caja +1.03 alta_p +0.50 vol +0.54 cen +1.86 euc +0.87 anN +0.79
+  p   n  23 Dnuc +1.25 caja +1.11 alta_p +0.54 vol +0.56 cen +1.75 euc +0.74 anN +0.51
+  f   n   8 Dnuc +1.48 caja +1.38 alta_p +0.98 vol +0.42 cen +1.98 euc +1.03 anN +0.30
+  l   n 190 Dnuc +1.19 caja +1.05 alta_p +1.25 vol -0.16 cen +1.89 euc +0.77 anN +0.88
+  q   n 581 Dnuc +1.18 caja +1.02 alta_p +1.57 vol -0.54 cen +2.07 euc +0.99 anN +1.18
+  d   n 169 Dnuc +1.29 caja +1.12 alta_p +1.46 vol -0.34 cen +2.06 euc +1.04 anN +0.92
+  o   n 456 Dnuc +1.52 caja +1.37 alta_p +1.84 vol -0.54 cen +2.32 euc +1.31 anN +1.00
+  a   n  31 Dnuc +1.29 caja +1.12 alta_p +1.12 vol -0.29 cen +2.14 euc +1.05 anN +1.14
+  ch  n 277 Dnuc +1.38 caja +1.23 alta_p +1.90 vol -0.55 cen +2.52 euc +1.17 anN +1.67
+  sh  n 119 Dnuc +1.36 caja +1.20 alta_p +1.88 vol -0.67 cen +2.52 euc +1.14 anN +1.75
+  cth n  16 Dnuc +1.36 caja +1.23 alta_p +1.58 vol -0.35 cen +2.96 euc +1.16 anN +2.52
+  ckh n  15 Dnuc +1.34 caja +1.20 alta_p +1.93 vol -0.73 cen +2.91 euc +1.18 anN +2.53
+  cph n   6 Dnuc +1.34 caja +1.22 alta_p +1.29 vol -0.07 cen +3.09 euc +1.21 anN +2.50
+  s   n  44 Dnuc +1.20 caja +1.08 alta_p +0.84 vol +0.23 cen +1.95 euc +0.89 anN +0.81
+  r   n  33 Dnuc +1.20 caja +1.06 alta_p +1.14 vol -0.07 cen +1.93 euc +1.03 anN +0.80
+  y   n  40 Dnuc +1.51 caja +1.37 alta_p +1.80 vol -0.63 cen +2.33 euc +1.29 anN +1.02
+
+== 1b. grupos frente a y|o, dentro de folio
+  horcas k,t,p,f | Dnuc -0.44 [-0.51,-0.38] | caja -0.39 [-0.45,-0.32] | cen -0.52 [-0.59,-0.45] | euc -0.48 [-0.55,-0.41] n 171
+  asta/lazo l,q,d | Dnuc -0.30 [-0.34,-0.26] | caja -0.31 [-0.35,-0.27] | cen -0.27 [-0.31,-0.23] | euc -0.34 [-0.38,-0.29] n 940
+  bajas a,ch,sh | Dnuc -0.14 [-0.19,-0.09] | caja -0.15 [-0.20,-0.10] | cen +0.17 [+0.11,+0.22] | euc -0.15 [-0.20,-0.09] n 427
+  horca con banco | Dnuc -0.11 [-0.27,+0.03] | caja -0.06 [-0.21,+0.08] | cen +0.72 [+0.52,+0.88] | euc -0.07 [-0.26,+0.08] n 40
+  cada horca frente a y|o: k -0.60 [-0.67,-0.52] (n 89) | t -0.37 [-0.47,-0.27] (n 51) | p -0.22 [-0.36,-0.10] (n 23) | f +0.01 [-0.39,+0.38] (n 8)
+  t,p,f (con voladizo) - k (sin el), tras y: {'Dnuc': '+0.32 [+0.20,+0.43]', 'caja': '+0.29 [+0.17,+0.40]', 'alta_p': '-0.16 [-0.29,-0.03]', 'cen': '+0.16 [+0.03,+0.27]', 'euc': '+0.09 [-0.03,+0.20]'}
+  idem tras cualquier letra, ajustado por letra anterior y folio: {'Dnuc': '+0.28 [+0.20,+0.36]', 'caja': '+0.26 [+0.18,+0.35]', 'alta_p': '-0.17 [-0.26,-0.07]'}
+  horca con banco - ch, tras y: -0.06 [-0.20,+0.08] | horca con banco - horca simple: +0.16 [+0.02,+0.29]
+
+== 1c. ¿se iguala la franja alta? alta_p de cada horca frente a la caja (cuerpo) de y|o, misma escala
+  k -0.55 [-0.62,-0.47]
+  t -0.82 [-0.94,-0.71]
+  p -0.78 [-0.98,-0.58]
+  f -0.35 [-0.92,+0.22]
+
+== 1d. dentro de cada horca: caja segun voladizo (1 = compensa todo; 0 = nada), con folio, letra anterior y tipo de horca fijos
+  con tipo de horca fijo +0.13 [-0.09,+0.35] n 333
+  entre horcas y dentro +0.36 [+0.22,+0.51] n 333
+
+== 1e. ¿importa que la letra ANTERIOR suba? (r,n,s con rasgo alto; y,l,o sin el) diferencia horca - o
+  tras y: -0.44 [-0.51,-0.38] n 171/452; tinta alta en la anterior 45%; franja alta fila a fila, horca 2.07 (medible 75%)
+  tras l: -0.34 [-0.43,-0.25] n 106/165; tinta alta en la anterior 63%; franja alta fila a fila, horca 1.15 (medible 86%)
+  tras o: -0.19 [-0.64,+0.38] n 26/16; tinta alta en la anterior 16%; franja alta fila a fila, horca 2.60 (medible 65%)
+  tras n: +0.14 [-0.08,+0.39] n 12/265; tinta alta en la anterior 91%; franja alta fila a fila, horca 1.45 (medible 92%)
+  tras r: -0.01 [-0.26,+0.24] n 16/238; tinta alta en la anterior 94%; franja alta fila a fila, horca 1.06 (medible 94%)
+  tras s: +0.72 [-0.42,+1.71] n 4/33; tinta alta en la anterior 92%; franja alta fila a fila, horca 1.32 (medible 75%)
+  interaccion (n,r) - y [kerning predice > 0]: +0.51 [+0.32,+0.70]
+  separado: k tras y -0.56 [-0.63,-0.49] | t,p,f tras y -0.31 [-0.39,-0.22] | extra de k tras n,r +0.39 [+0.21,+0.60] | extra de t,p,f tras n,r +0.58 [+0.36,+0.81]
+
+== 1f. centros: ¿el hueco es solo consecuencia del ancho de la letra? caja ~ ancho del cuerpo siguiente (centros fijos predice -0,5)
+  pendiente entre letras +0.03 [+0.00,+0.05] n 4646
+  dentro de y|o -0.13 [-0.27,+0.04] n 453
+  frente a o, todas las letras anteriores ajustadas: a -0.31 [-0.36,-0.26] | k -0.42 [-0.47,-0.38] | t -0.20 [-0.29,-0.12] | p -0.23 [-0.35,-0.12] | f +0.04 [-0.23,+0.33] | l -0.21 [-0.26,-0.16] | q -0.22 [-0.25,-0.19] | d -0.16 [-0.21,-0.11] | ch -0.10 [-0.13,-0.06] | sh -0.12 [-0.17,-0.08] n 4603
+  idem ajustando ademas el ancho de la letra siguiente: a -0.32 [-0.37,-0.27] | k -0.41 [-0.46,-0.37] | t -0.19 [-0.27,-0.10] | p -0.19 [-0.32,-0.07] | f +0.09 [-0.18,+0.37] | l -0.20 [-0.25,-0.15] | q -0.24 [-0.28,-0.21] | d -0.15 [-0.21,-0.11] | ch -0.16 [-0.21,-0.12] | sh -0.20 [-0.25,-0.14]
+
+== 2. segunda letra
+  y|l n 190 {'k': 64, 'ch': 45, 'sh': 21, 'o': 21, '-': 14, 't': 7, 'd': 6, 'a': 5, 's': 2, 'p': 1, 'l': 1, 'y': 1, 'r': 1, 'f': 1}
+    medias {'k,t': (71, 1.3, 'dudosos 1'), 'o,e,a,ch,sh': (92, 1.15, 'dudosos 6'), 'l sola': (14, 1.15, 'dudosos 1')}
+    k,t - o,e,a,ch,sh: +0.18 [+0.07,+0.28] n 71/92  solo seguros +0.16 [+0.05,+0.27]
+    l sola - o,e,a,ch,sh: +0.06 [-0.18,+0.28] n 14/92  solo seguros +0.08 [-0.15,+0.30]
+    y|l + k,t  frente a x|o: -0.18 [-0.26,-0.10]
+    y|l + o,e,a,ch,sh  frente a x|o: -0.40 [-0.48,-0.33]
+    y|l + l sola  frente a x|o: -0.35 [-0.54,-0.17]
+  o|l n 52 {'-': 26, 'k': 14, 'ch': 6, 'o': 1, 'e': 1, 'f': 1, 't': 1, 'sh': 1, 'p': 1}
+    medias {'k,t': (15, 0.84, 'dudosos 7'), 'o,e,a,ch,sh': (9, 0.96, 'dudosos 3'), 'l sola': (26, 0.76, 'dudosos 16')}
+    k,t - o,e,a,ch,sh: -0.01 [-0.54,+0.51] n 15/9  solo seguros -0.26 [-0.39,-0.13]
+    l sola - o,e,a,ch,sh: -0.29 [-0.57,-0.02] n 26/9  solo seguros -0.34 [-0.68,+0.04]
+  otras|l (y,n,r,l,s,d) n 263 {'k': 98, 'ch': 51, 'o': 34, 'sh': 25, '-': 22, 't': 8, 'a': 7, 'd': 7, 's': 3, 'p': 2, 'y': 2, 'f': 2, 'l': 1, 'r': 1}
+    medias {'k,t': (106, 1.34, 'dudosos 2'), 'o,e,a,ch,sh': (117, 1.16, 'dudosos 10'), 'l sola': (22, 1.13, 'dudosos 3')}
+    k,t - o,e,a,ch,sh: +0.21 [+0.11,+0.31] n 106/117  solo seguros +0.19 [+0.09,+0.29]
+    l sola - o,e,a,ch,sh: +0.03 [-0.16,+0.21] n 22/117  solo seguros +0.09 [-0.09,+0.26]
+    otras|l (y,n,r,l,s,d) + k,t  frente a x|o: 
+    otras|l (y,n,r,l,s,d) + o,e,a,ch,sh  frente a x|o: 
+    otras|l (y,n,r,l,s,d) + l sola  frente a x|o: 
+  x|l, k,t - bajas, ajustado por letra anterior y folio: +0.21 [+0.11,+0.30] n 223
+  comparacion: y|o + kt - + eaCSlrdo: +0.09 [+0.01,+0.18] n 328/75
+  comparacion: y|o + kt - + lr: +0.08 [-0.02,+0.19] n 328/65
+  comparacion: y|ch + kt - + eoy: -0.14 [-0.46,+0.23] n 6/213
+  comparacion: y|d + a - + yoC: +0.07 [-0.12,+0.28] n 129/26
+  comparacion: y|a + l - + ri: +0.17 [-0.24,+0.58] n 9/18
+
+== 3. mapa de y|, 20 folios: media ajustada por folio (y|o fijada en su media)
+  y|m    0.93 | bruta 0.86 | n   1 dudosos  0 (0%) | frente a o -0.58 [-0.63,+0.00]  (muy pocos casos)
+  y|k    0.94 | bruta 0.92 | n  89 dudosos 16 (18%) | frente a o -0.58 [-0.64,-0.51] | puesto 1 [1-1] | seguros -0.52 | 8 previos -0.56 (29) 12 nuevos -0.59 (60) | A -0.36 (33) B -0.66 (56)
+  y|t    1.14 | bruta 1.13 | n  51 dudosos  7 (14%) | frente a o -0.37 [-0.47,-0.28] | puesto 2 [2-7] | seguros -0.33 | 8 previos -0.33 (18) 12 nuevos -0.40 (33) | A -0.19 (16) B -0.43 (35)
+  y|i    1.15 | bruta 1.01 | n   1 dudosos  0 (0%) | frente a o -0.36 [-0.41,+0.00]  (muy pocos casos)
+  y|s    1.18 | bruta 1.20 | n  44 dudosos  4 (9%) | frente a o -0.33 [-0.45,-0.22] | puesto 3 [2-10] | seguros -0.28 | 8 previos -0.22 (17) 12 nuevos -0.40 (27) | A -0.20 (13) B -0.37 (31)
+  y|q    1.19 | bruta 1.18 | n 581 dudosos  4 (1%) | frente a o -0.33 [-0.37,-0.28] | puesto 4 [2-7] | seguros -0.33 | 8 previos -0.27 (186) 12 nuevos -0.35 (395) | A -0.12 (69) B -0.36 (512)
+  y|r    1.22 | bruta 1.20 | n  33 dudosos  0 (0%) | frente a o -0.30 [-0.41,-0.18] | puesto 5 [2-11] | seguros -0.30 | 8 previos -0.21 (15) 12 nuevos -0.35 (18) | A -0.34 (1) B -0.32 (32)
+  y|l    1.23 | bruta 1.19 | n 190 dudosos 10 (5%) | frente a o -0.29 [-0.35,-0.23] | puesto 6 [3-10] | seguros -0.28 | 8 previos -0.27 (61) 12 nuevos -0.30 (129) | A -0.12 (1) B -0.32 (189)
+  y|p    1.26 | bruta 1.25 | n  23 dudosos  2 (9%) | frente a o -0.26 [-0.39,-0.13] | puesto 7 [2-13] | seguros -0.21 | 8 previos -0.39 (9) 12 nuevos -0.17 (14) | A -0.14 (8) B -0.29 (15)
+  y|d    1.28 | bruta 1.29 | n 169 dudosos  8 (5%) | frente a o -0.24 [-0.31,-0.17] | puesto 8 [5-12] | seguros -0.21 | 8 previos -0.16 (76) 12 nuevos -0.29 (93) | A -0.14 (63) B -0.26 (106)
+  y|a    1.28 | bruta 1.29 | n  31 dudosos  1 (3%) | frente a o -0.24 [-0.36,-0.11] | puesto 9 [3-14] | seguros -0.22 | 8 previos -0.28 (9) 12 nuevos -0.23 (22) | A -0.23 (6) B -0.25 (25)
+  y|cfh  1.28 | bruta 1.28 | n   3 dudosos  0 (0%) | frente a o -0.23 [-0.84,+0.43]  (muy pocos casos)
+  y|ckh  1.30 | bruta 1.34 | n  15 dudosos  0 (0%) | frente a o -0.22 [-0.40,-0.05] | puesto 10 [2-15] | seguros -0.22 | 8 previos -0.19 (9) 12 nuevos -0.23 (6) | A -0.00 (12) B -0.65 (3)
+  y|cph  1.30 | bruta 1.34 | n   6 dudosos  0 (0%) | frente a o -0.22 [-0.51,+0.04] | puesto 11 [2-17] | seguros -0.22 | 8 previos +0.07 (2) 12 nuevos -0.37 (4) | A -0.24 (4) B +0.01 (2)
+  y|cth  1.34 | bruta 1.36 | n  16 dudosos  0 (0%) | frente a o -0.18 [-0.35,+0.01] | puesto 12 [4-16] | seguros -0.18 | 8 previos -0.11 (8) 12 nuevos -0.25 (8) | A -0.12 (12) B -0.06 (4)
+  y|sh   1.35 | bruta 1.36 | n 119 dudosos  3 (3%) | frente a o -0.16 [-0.24,-0.08] | puesto 13 [9-15] | seguros -0.14 | 8 previos -0.07 (51) 12 nuevos -0.22 (68) | A -0.09 (28) B -0.17 (91)
+  y|e    1.36 | bruta 1.31 | n   1 dudosos  0 (0%) | frente a o -0.16 [-0.21,+0.00]  (muy pocos casos)
+  y|ch   1.39 | bruta 1.38 | n 277 dudosos  5 (2%) | frente a o -0.13 [-0.18,-0.07] | puesto 14 [11-15] | seguros -0.12 | 8 previos -0.07 (92) 12 nuevos -0.15 (185) | A +0.01 (71) B -0.16 (206)
+  y|y    1.48 | bruta 1.51 | n  40 dudosos  1 (2%) | frente a o -0.03 [-0.17,+0.09] | puesto 15 [12-17] | seguros -0.01 | 8 previos +0.01 (16) 12 nuevos -0.06 (24) | A +0.06 (16) B -0.06 (24)
+  y|f    1.50 | bruta 1.48 | n   8 dudosos  0 (0%) | frente a o -0.02 [-0.37,+0.36] | puesto 16 [3-17] | seguros -0.03 | 8 previos +0.11 (6) 12 nuevos -0.30 (2) | A -0.00 (0) B -0.04 (8)
+  y|o    1.52 | bruta 1.52 | n 456 dudosos  3 (1%) | frente a o +0.00 [+0.00,+0.00] | puesto 17 [15-17] | seguros +0.00 | 8 previos +0.00 (160) 12 nuevos +0.00 (296) | A +0.00 (90) B +0.00 (366)
+  acuerdo de orden entre los 8 previos y los 12 nuevos: rho 0.64 con 14 letras ['k', 't', 's', 'q', 'r', 'l', 'p', 'd', 'a', 'cth', 'sh', 'ch', 'y', 'o']

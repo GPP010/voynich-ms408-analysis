@@ -1,0 +1,32 @@
+
+== A: finales de renglon 1259, hojas 28; largo medio interior 4.04 y al acabar 4.16
+  ultimo signo, puntos frente al interior: -l -10.8 (-13.3 a -8.4) | -r -8.1 (-10.4 a -6.0) | -n +6.6 (+3.3 a +10.4) | -y +0.3 (-2.6 a +3.2) | -m +9.5 (+7.0 a +12.3) | -d +2.9 (+1.7 a +4.1) | -s +0.5 (-1.1 a +1.9) | -o -4.1 (-5.4 a -2.8)
+  ganan al acabar [('dy', 41, 7.9), ('daiin', 78, 51.0), ('dam', 22, 2.3), ('dar', 25, 8.0), ('dal', 22, 8.6), ('sy', 11, 0.2), ('am', 11, 0.5), ('dain', 17, 7.9), ('Ty', 20, 11.2), ('sal', 7, 0.3), ('dan', 7, 0.3), ('oty', 10, 3.5), ('d', 10, 3.8), ('dom', 5, 0.0)]
+  pierden [('Col', 1, 42.5), ('Cor', 3, 25.7), ('Sol', 0, 16.4), ('Cy', 3, 15.4), ('Cey', 2, 14.3), ('So', 0, 11.0), ('ol', 5, 14.3), ('Ceol', 2, 10.5), ('or', 5, 13.1), ('o', 1, 8.7), ('Ceor', 1, 8.4), ('Co', 1, 8.2)]
+  ganan al empezar [('So', 29, 10.4), ('yCor', 13, 0.0), ('qotCy', 14, 4.8), ('qokCy', 13, 4.1), ('dCor', 10, 1.5), ('tol', 9, 1.0), ('qotCor', 8, 0.3), ('sor', 8, 0.8), ('qotor', 8, 1.0), ('sol', 7, 0.5), ('dor', 11, 5.0), ('qo', 8, 2.1), ('yCol', 6, 0.2), ('daiin', 54, 48.2)]
+  pierden [('Col', 10, 40.1), ('Cor', 7, 24.3), ('s', 5, 21.3), ('Cey', 0, 13.5), ('Cy', 2, 14.5), ('aiin', 0, 10.7), ('Ty', 0, 10.6), ('Ceol', 0, 9.9), ('r', 0, 8.3), ('dal', 0, 8.1)]
+  tras a,o: l,r,m interior {'l': 20.5, 'r': 15.1, 'm': 1.7} al acabar {'l': 10.1, 'r': 8.0, 'm': 10.6} | -iin,-in interior 13.6 al acabar 18.5
+
+== A mano 1: finales de renglon 1187, hojas 27; largo medio interior 4.00 y al acabar 4.14
+  ultimo signo, puntos frente al interior: -l -10.9 (-13.4 a -8.6) | -r -7.5 (-9.6 a -5.6) | -n +7.5 (+4.6 a +10.6) | -y +0.1 (-3.4 a +3.3) | -m +8.5 (+6.3 a +10.6) | -d +3.0 (+1.8 a +4.4) | -s +0.4 (-1.1 a +2.0) | -o -4.4 (-5.8 a -3.0)
+  ganan al acabar [('dy', 40, 7.5), ('daiin', 78, 51.3), ('dar', 25, 7.5), ('dam', 19, 2.3), ('dal', 21, 7.0), ('sy', 10, 0.2), ('am', 10, 0.2), ('dain', 17, 8.1), ('Ty', 20, 11.5), ('sal', 7, 0.4), ('dan', 7, 0.4), ('d', 10, 3.9), ('oty', 9, 3.4), ('aiin', 15, 9.7)]
+  pierden [('Col', 1, 42.2), ('Cor', 3, 25.8), ('Sol', 0, 16.1), ('Cey', 2, 14.5), ('Cy', 3, 15.3), ('So', 0, 11.1), ('ol', 5, 14.0), ('Ceol', 2, 10.2), ('o', 1, 8.6), ('or', 5, 12.4), ('Ceor', 1, 8.3), ('Co', 1, 8.3)]
+  ganan al empezar [('So', 29, 10.5), ('yCor', 13, 0.0), ('qotCy', 14, 4.9), ('qokCy', 13, 4.2), ('dCor', 10, 1.5), ('tol', 9, 1.0), ('qotCor', 8, 0.3), ('sor', 8, 0.8), ('qotor', 8, 1.0), ('sol', 7, 0.5), ('dor', 11, 5.1), ('dar', 13, 7.1), ('yCol', 6, 0.2), ('qo', 8, 2.2)]
+  pierden [('Col', 10, 39.7), ('Cor', 7, 24.3), ('s', 4, 20.8), ('Cey', 0, 13.7), ('Cy', 2, 14.4), ('Ty', 0, 10.8), ('Ceol', 0, 9.6), ('aiin', 0, 9.1), ('r', 0, 8.3), ('Ceor', 0, 7.8)]
+  tras a,o: l,r,m interior {'l': 20.3, 'r': 14.6, 'm': 1.5} al acabar {'l': 9.8, 'r': 7.9, 'm': 9.6} | -iin,-in interior 13.8 al acabar 19.5
+
+== A otras manos: finales de renglon 72, hojas 1; largo medio interior 4.48 y al acabar 4.50
+  ultimo signo, puntos frente al interior: -l -7.8 (-7.8 a -7.8) | -r -13.8 (-13.8 a -13.8) | -n -9.3 (-9.3 a -9.3) | -y +2.3 (+2.3 a +2.3) | -m +26.8 (+26.8 a +26.8) | -d +0.0 (+0.0 a +0.0) | -s +0.8 (+0.8 a +0.8) | -o -1.4 (-1.4 a -1.4)
+  ganan al acabar [('alam', 4, 0.0), ('dam', 3, 0.0), ('dalar', 2, 0.2), ('okaly', 2, 0.4), ('ytolkal', 1, 0.0), ('ytaipom', 1, 0.0), ('tCy', 1, 0.0), ('sydy', 1, 0.0), ('sy', 1, 0.0), ('podaiir', 1, 0.0), ('otam', 1, 0.0), ('otals', 1, 0.0), ('otaldy', 1, 0.0), ('otakas', 1, 0.0)]
+  pierden [('ar', 0, 3.2), ('aiin', 0, 1.3), ('Col', 0, 1.0), ('qokar', 0, 0.9), ('daiin', 0, 0.7), ('or', 0, 0.7), ('qokaly', 0, 0.7), ('qokeey', 0, 0.7), ('okal', 1, 1.7), ('air', 0, 0.6), ('qokaiin', 0, 0.6), ('qokair', 0, 0.6)]
+  ganan al empezar [('daiin', 3, 0.7), ('todal', 2, 0.0), ('taiin', 2, 0.1), ('ytor', 1, 0.0), ('yteor', 1, 0.0), ('ysSeol', 1, 0.0), ('yroleeey', 1, 0.0), ('ykeCod', 1, 0.0), ('ykam', 1, 0.0), ('ykair', 1, 0.0), ('ySolSy', 1, 0.0), ('ySeoKy', 1, 0.0), ('ySealkair', 1, 0.0), ('yCeoKy', 1, 0.0)]
+  pierden [('ar', 0, 3.2), ('okal', 0, 1.7), ('aiin', 0, 1.3), ('dal', 0, 1.2), ('Col', 0, 1.0), ('al', 0, 0.9), ('otal', 0, 0.9), ('qokaly', 0, 0.7), ('qokeey', 0, 0.7), ('Cal', 0, 0.6)]
+  tras a,o: l,r,m interior {'l': 23.1, 'r': 20.5, 'm': 3.6} al acabar {'l': 15.3, 'r': 9.7, 'm': 26.4} | -iin,-in interior 10.7 al acabar 1.4
+
+== B: finales de renglon 1951, hojas 20; largo medio interior 4.59 y al acabar 4.29
+  ultimo signo, puntos frente al interior: -l -2.2 (-4.5 a +0.1) | -r -6.2 (-8.9 a -4.0) | -n -7.1 (-9.9 a -4.1) | -y -6.0 (-9.8 a -2.7) | -m +20.1 (+14.6 a +25.2) | -d +0.9 (+0.1 a +1.9) | -s +0.2 (-0.6 a +0.9) | -o -0.8 (-1.7 a -0.0)
+  ganan al acabar [('am', 42, 0.9), ('oly', 35, 0.5), ('dy', 32, 7.4), ('dam', 23, 1.1), ('otam', 22, 1.4), ('qokam', 19, 0.3), ('ldy', 17, 0.4), ('okam', 17, 0.7), ('lol', 16, 1.3), ('qoky', 23, 9.0), ('ary', 12, 0.0), ('oldy', 12, 0.3), ('oky', 14, 3.3), ('y', 20, 9.9)]
+  pierden [('Sedy', 10, 43.1), ('Cedy', 23, 48.8), ('qokeedy', 4, 29.4), ('aiin', 15, 37.7), ('qokeey', 4, 24.9), ('qokain', 7, 26.4), ('qokedy', 8, 26.1), ('Cey', 7, 24.7), ('qokaiin', 7, 22.9), ('or', 10, 25.0), ('l', 1, 14.6), ('Sey', 7, 20.0)]
+  ganan al empezar [('daiin', 90, 19.2), ('saiin', 47, 3.3), ('y', 49, 9.8), ('sain', 32, 1.8), ('dSedy', 27, 0.3), ('dain', 33, 7.2), ('sol', 26, 1.6), ('sar', 26, 1.7), ('sor', 21, 0.7), ('dair', 19, 2.5), ('dCedy', 17, 0.9), ('tCedy', 15, 1.0), ('yCeey', 11, 0.1), ('tol', 10, 0.8)]
+  pierden [('Cedy', 7, 48.3), ('aiin', 0, 37.3), ('Sedy', 7, 42.6), ('ar', 2, 26.4), ('ol', 18, 39.7), ('Cey', 5, 24.5), ('al', 0, 17.5), ('Sey', 4, 19.8), ('l', 1, 14.5), ('otedy', 2, 14.0)]
+  tras a,o: l,r,m interior {'l': 13.3, 'r': 12.1, 'm': 0.5} al acabar {'l': 11.2, 'r': 6.9, 'm': 19.3} | -iin,-in interior 16.9 al acabar 9.5

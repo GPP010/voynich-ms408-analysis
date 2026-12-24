@@ -1,0 +1,17 @@
+fuerza de union elegida (pu): {'Pt': {'A0': 0.67, 'A1': 1.0, 'A2': 1.0, 'B0': 0.67, 'B1': 1.0, 'B2': 0.67}, 'P20': {'A0': 0.33, 'A1': 0.67, 'A2': 0.67, 'B0': 0.67, 'B1': 1.0, 'B2': 0.67}, 'Vm': {'A0': 1.0, 'A1': 1.0, 'A2': 1.0, 'B0': 1.0, 'B1': 1.0, 'B2': 0.67}}
+clases: ['o+galaza', 'y+galaza', 'qo+galaza', 'galaza sola', 'd,s,t+o', 'o+otra', 'otras']
+A Voynich            [-0.8  3.5  5.  -7.1  3.5  5.2 -9.4]
+  Piezas regla 20             [ 1.5  0.9  4.4  2.9 -0.9  0.9 -9.8] uni 0.238 ini 0.049
+  Piezas ampliada             [ -1.9   4.8   5.7   2.3  -0.8   0.3 -10.5] uni 0.242 ini 0.061
+  Piezas ampliada doble       [ -2.3   4.5   4.8   4.    3.8  -4.7 -10. ] uni 0.238 ini 0.067
+  Piezas doble, union A=0     [-4.2  4.5  0.   2.4  4.9 -6.2 -1.4] uni 0.001 ini 0.043
+  Piezas doble, union A=0,33  [-3.8  4.2  1.8  3.9  4.3 -5.7 -4.6] uni 0.024 ini 0.049
+B Voynich            [-9.6  5.2 -4.9  2.2  6.4  0.2  0.6]
+  Piezas regla 20             [  2.5   1.2   9.6  -1.6   0.6   2.2 -14.6] uni 0.169 ini 0.093
+  Piezas ampliada             [ -1.9   4.8   9.1  -1.4   0.3   2.3 -13.1] uni 0.166 ini 0.098
+  Piezas ampliada doble       [ -2.    5.6   9.1   0.7   5.5  -4.  -14.9] uni 0.166 ini 0.113
+  Piezas doble, union A=0     [ -2.    5.6   9.1   0.7   5.5  -4.  -14.9] uni 0.166 ini 0.113
+  Piezas doble, union A=0,33  [ -2.    5.6   9.1   0.7   5.5  -4.  -14.9] uni 0.166 ini 0.113
+objetivos {'A': (0.106, 0.076), 'B': (0.22, 0.123)}
+union A=0.5 {1: 1.0, 2: 1.0, 3: 0.67, 4: 0.75, 5: 0.75, 6: 1.0, 7: 1.0} 1.0 0.97 total 8.14 uni A 0.066 ini A 0.056
+union A=0.6 {1: 1.0, 2: 1.0, 3: 0.67, 4: 0.75, 5: 0.75, 6: 1.0, 7: 1.0} 1.0 0.97 total 8.14 uni A 0.099 ini A 0.058

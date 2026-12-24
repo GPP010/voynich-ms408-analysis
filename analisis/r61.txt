@@ -1,0 +1,105 @@
+principal          d_inicial  bloques    n=43 R=+0.36 (IC90 -0.23 a +0.98) p=0.1708 r=-0.14 | dispersion real del eje 0.105, salto A-B -2.38
+principal          d_inicial  todo       n=49 R=+0.93 (IC90 +0.74 a +1.12) p=0.0010 r=-0.77 | dispersion real del eje 0.463, salto A-B -2.38
+principal          d_inicial  A          n=28 R=+0.99 (IC90 +0.61 a +1.38) p=0.0010 r=-0.62 | dispersion real del eje 0.254, salto A-B -2.38
+principal          d_inicial  A-G        n=22 R=+0.71 (IC90 -0.17 a +1.45) p=0.1259 r=-0.23 | dispersion real del eje 0.120, salto A-B -2.38
+principal          d_inicial  O-S        n= 5 R=-0.64 (IC90 -2.10 a +2.05) p=0.7273 r=+0.28 | dispersion real del eje 0.104, salto A-B -2.38
+principal          d_inicial  bloques A  n=27 R=+0.50 (IC90 -0.20 a +1.10) p=0.1618 r=-0.17 | dispersion real del eje 0.114, salto A-B -2.38
+principal          d_inicial  B          n=21 R=+0.16 (IC90 -0.45 a +0.88) p=0.3556 r=-0.07 | dispersion real del eje 0.171, salto A-B -2.38
+principal          d_inicial  bloques B  n=16 R=+0.17 (IC90 -0.70 a +0.93) p=0.4226 r=-0.08 | dispersion real del eje 0.095, salto A-B -2.38
+principal          d_inicial  mano1      n=27 R=+0.84 (IC90 +0.56 a +1.28) p=0.0010 r=-0.51 | dispersion real del eje 0.229, salto A-B -2.38
+principal          d_inicial  mano2      n=11 R=-0.42 (IC90 -0.66 a -0.11) p=0.9760 r=+0.51 | dispersion real del eje 0.203, salto A-B -2.38
+principal          d_inicial  mano3      n= 8 R=+1.24 (IC90 +0.60 a +4.34) p=0.0340 r=-0.62 | dispersion real del eje 0.163, salto A-B -2.38
+principal          d_inicial  Recetas    n= 6 R=+0.90 (IC90 -0.40 a +5.59) p=0.1449 r=-0.40 | dispersion real del eje 0.127, salto A-B -2.38
+principal          d_inicial  Balnearia  n= 5 R=-0.85 (IC90 -3.36 a +1.47) p=0.8382 r=+0.49 | dispersion real del eje 0.100, salto A-B -2.38
+principal          d_inicial  Bot2       n= 5 R=-0.44 (IC90 -26.36 a +0.19) p=0.7303 r=+0.20 | dispersion real del eje 0.080, salto A-B -2.38
+principal          m_cierre   bloques    n=43 R=+2.06 (IC90 +0.44 a +3.80) p=0.0150 r=+0.25 | dispersion real del eje 0.109, salto A-B +0.68
+principal          m_cierre   todo       n=49 R=+0.88 (IC90 +0.31 a +1.39) p=0.0050 r=+0.34 | dispersion real del eje 0.440, salto A-B +0.68
+principal          m_cierre   A          n=28 R=+2.18 (IC90 +1.27 a +3.09) p=0.0010 r=+0.49 | dispersion real del eje 0.263, salto A-B +0.68
+principal          m_cierre   A-G        n=22 R=+4.38 (IC90 +2.82 a +6.05) p=0.0040 r=+0.45 | dispersion real del eje 0.135, salto A-B +0.68
+principal          m_cierre   O-S        n= 5 R=+2.98 (IC90 -0.82 a +10.14) p=0.0709 r=+0.47 | dispersion real del eje 0.108, salto A-B +0.68
+principal          m_cierre   bloques A  n=27 R=+4.14 (IC90 +2.85 a +5.40) p=0.0020 r=+0.45 | dispersion real del eje 0.125, salto A-B +0.68
+principal          m_cierre   B          n=21 R=-2.48 (IC90 -5.30 a -0.49) p=0.9780 r=-0.38 | dispersion real del eje 0.164, salto A-B +0.68
+principal          m_cierre   bloques B  n=16 R=-0.91 (IC90 -4.99 a +1.09) p=0.7383 r=-0.14 | dispersion real del eje 0.095, salto A-B +0.68
+principal          m_cierre   mano1      n=27 R=+1.85 (IC90 +1.13 a +3.06) p=0.0050 r=+0.39 | dispersion real del eje 0.238, salto A-B +0.68
+principal          m_cierre   mano2      n=11 R=-4.97 (IC90 -6.79 a -3.62) p=0.9980 r=-0.79 | dispersion real del eje 0.199, salto A-B +0.68
+principal          m_cierre   mano3      n= 8 R=+0.49 (IC90 -1.68 a +2.02) p=0.3197 r=+0.16 | dispersion real del eje 0.158, salto A-B +0.68
+principal          m_cierre   Recetas    n= 6 R=+1.37 (IC90 -0.24 a +7.28) p=0.1588 r=+0.37 | dispersion real del eje 0.123, salto A-B +0.68
+principal          m_cierre   Balnearia  n= 5 R=-3.93 (IC90 -8.77 a +0.78) p=0.8671 r=-0.50 | dispersion real del eje 0.106, salto A-B +0.68
+principal          m_cierre   Bot2       n= 5 R=-6.70 (IC90 -10.43 a +22.70) p=0.8511 r=-0.41 | dispersion real del eje 0.070, salto A-B +0.68
+primera particion  d_inicial  bloques    n=43 R=+0.59 (IC90 -0.16 a +1.30) p=0.0549 r=-0.25 | dispersion real del eje 0.109, salto A-B -2.60
+primera particion  m_cierre   bloques    n=43 R=+2.65 (IC90 +0.44 a +4.56) p=0.0070 r=+0.36 | dispersion real del eje 0.115, salto A-B +0.70
+sin edy            edy        bloques    n=43 R=-0.13 (IC90 -0.42 a +0.08) p=0.8012 r=-0.14 | dispersion real del eje 0.104, salto A-B +3.73
+sin edy            edy        todo       n=49 R=+0.85 (IC90 +0.77 a +0.95) p=0.0010 r=+0.77 | dispersion real del eje 0.380, salto A-B +3.73
+sin edy            edy        A          n=28 R=+0.03 (IC90 -0.14 a +0.13) p=0.2817 r=+0.09 | dispersion real del eje 0.351, salto A-B +3.73
+sin edy            edy        A-G        n=22 R=-0.16 (IC90 -0.34 a -0.07) p=0.9730 r=-0.33 | dispersion real del eje 0.162, salto A-B +3.73
+sin edy            edy        O-S        n= 5 R=+0.18 (IC90 -0.84 a +3.34) p=0.3816 r=+0.15 | dispersion real del eje 0.135, salto A-B +3.73
+sin edy            edy        bloques A  n=27 R=-0.09 (IC90 -0.26 a +0.07) p=0.7083 r=-0.13 | dispersion real del eje 0.151, salto A-B +3.73
+sin edy            edy        B          n=21 R=+0.08 (IC90 -0.20 a +0.42) p=0.3716 r=+0.08 | dispersion real del eje 0.152, salto A-B +3.73
+sin edy            edy        bloques B  n=16 R=-0.18 (IC90 -1.00 a +0.20) p=0.7343 r=-0.15 | dispersion real del eje 0.083, salto A-B +3.73
+sin edy            edy        mano1      n=27 R=-0.00 (IC90 -0.19 a +0.16) p=0.4565 r=-0.00 | dispersion real del eje 0.303, salto A-B +3.73
+sin edy            edy        mano2      n=11 R=+0.31 (IC90 -0.19 a +0.91) p=0.2008 r=+0.26 | dispersion real del eje 0.150, salto A-B +3.73
+sin ol             ol         bloques    n=43 R=-0.66 (IC90 -1.45 a -0.11) p=0.9451 r=+0.20 | dispersion real del eje 0.113, salto A-B -0.90
+sin ol             ol         todo       n=49 R=+0.74 (IC90 +0.52 a +1.02) p=0.0010 r=-0.51 | dispersion real del eje 0.472, salto A-B -0.90
+sin ol             ol         A          n=28 R=-0.51 (IC90 -1.37 a +0.31) p=0.9271 r=+0.25 | dispersion real del eje 0.246, salto A-B -0.90
+sin ol             ol         A-G        n=22 R=-1.42 (IC90 -2.76 a -0.85) p=0.9980 r=+0.43 | dispersion real del eje 0.139, salto A-B -0.90
+sin ol             ol         O-S        n= 5 R=+0.50 (IC90 -5.72 a +14.15) p=0.4266 r=-0.10 | dispersion real del eje 0.084, salto A-B -0.90
+sin ol             ol         bloques A  n=27 R=-1.23 (IC90 -2.28 a -0.65) p=0.9920 r=+0.35 | dispersion real del eje 0.126, salto A-B -0.90
+sin ol             ol         B          n=21 R=-1.27 (IC90 -2.08 a -0.59) p=0.9950 r=+0.53 | dispersion real del eje 0.197, salto A-B -0.90
+sin ol             ol         bloques B  n=16 R=+0.56 (IC90 -0.88 a +1.45) p=0.2108 r=-0.20 | dispersion real del eje 0.095, salto A-B -0.90
+sin ol             ol         mano1      n=27 R=-1.04 (IC90 -1.55 a -0.61) p=1.0000 r=+0.52 | dispersion real del eje 0.229, salto A-B -0.90
+sin ol             ol         mano2      n=11 R=-1.59 (IC90 -2.56 a -1.00) p=0.9940 r=+0.70 | dispersion real del eje 0.250, salto A-B -0.90
+segundo eje, correlacion parcial y p: {'d_inicial': (0.12635746912350482, 0.3386613386613387), 'm_cierre': (-0.15080968548863302, 0.22077922077922077)}
+
+VEREDICTO SELLADO: SIN DECIDIR
+
+hoja, eje, d- (log-razon, todos los renglones), -m
+  B2  m1 A:A-G     f10-15    -0.16±0.06 d- +0.84±0.44 -m -0.89±0.55
+  B3  m1 A:A-G     f11-14    -0.12±0.06 d- +1.88±0.41 -m -1.50±0.80
+  D4  m1 A:A-G     f28-29    -0.12±0.08 d- +0.97±0.45 -m -0.70±0.56
+  C3  m1 A:A-G     f19-22    -0.08±0.06 d- +1.87±0.35 -m -0.18±0.40
+  G1  m1 A:A-G     f49-56    -0.07±0.06 d- +1.29±0.37 -m -2.24±0.75
+  F2  m1 A:A-G     f42-47    -0.06±0.06 d- +0.10±0.39 -m -0.65±0.45
+  B1  m1 A:A-G     f9-16     -0.06±0.06 d- +0.56±0.45 -m -0.87±0.56
+  D1  m1 A:A-G     f25-32    -0.02±0.07 d- +2.90±0.44 -m -1.60±0.79
+  E4  m1 A:A-G     f36-37    -0.02±0.07 d- +2.25±0.46 -m -1.40±0.63
+  D3  m1 A:A-G     f27-30    -0.01±0.07 d- +1.55±0.33 -m -0.83±0.56
+  B4  m1 A:A-G     f13       -0.01±0.09 d- +1.63±0.54 -m -1.95±1.18
+  A4  m1 A:A-G     f4-5      +0.03±0.09 d- +0.77±0.55 -m -0.73±0.56
+  A2  m1 A:A-G     f2-7      +0.03±0.07 d- +1.06±0.40 -m -2.45±1.08
+  A3  m1 A:A-G     f3-6      +0.04±0.08 d- +0.45±0.43 -m +0.42±0.29
+  F4  m1 A:A-G     f44-45    +0.07±0.08 d- +1.00±0.40 -m +0.27±0.37
+  C4  m1 A:A-G     f20-21    +0.08±0.07 d- +0.20±0.38 -m -2.50±1.07
+  E3  m1 A:A-G     f35-38    +0.08±0.08 d- +0.67±0.41 -m -1.80±0.78
+  A1  m1 A:A-G     f1-8      +0.13±0.06 d- +1.24±0.32 -m -0.47±0.39
+  C1  m1 A:A-G     f17-24    +0.17±0.08 d- +1.08±0.35 -m -0.06±0.34
+  C2  m1 A:A-G     f18-23    +0.18±0.06 d- +1.51±0.36 -m -0.20±0.43
+  G4  m1 A:A-G     f52-53    +0.25±0.09 d- +1.22±0.43 -m -0.12±0.43
+  Q1  m1 A:O-S     f93-96    +0.32±0.08 d- -0.06±0.57 -m -0.75±0.45
+  G3  m1 A:A-G     f51-54    +0.39±0.09 d- +0.05±0.40 -m +0.58±0.31
+  S2  m1 A:O-S     f100-101  +0.44±0.06 d- -0.14±0.33 -m -0.45±0.50
+  O1  m1 A:O-S     f87-90    +0.52±0.06 d- -0.88±0.54 -m -0.25±0.37
+  O2  m1 A:O-S     f88-89    +0.57±0.05 d- +0.33±0.23 -m +0.23±0.28
+  S1  m1 A:O-S     f99-102   +0.66±0.05 d- +0.26±0.28 -m -0.21±0.31
+  E2  m2 B:Bot2    f34-39    +0.70±0.07 d- -1.18±0.29 -m +0.38±0.32
+  H2  m3 A:mano3   f58       +0.70±0.05 d- -1.16±0.27 -m +0.73±0.25
+  E1  m2 B:Bot2    f33-40    +0.72±0.09 d- -0.70±0.32 -m +0.22±0.36
+  G2  m2 B:Bot2    f50-55    +0.75±0.07 d- -0.91±0.36 -m +0.40±0.35
+  F3  m2 B:Bot2    f43-46    +0.80±0.07 d- -0.70±0.31 -m +0.93±0.28
+  N1  m2 B:Texto2  f85-86    +0.81±0.04 d- -1.12±0.19 -m +0.81±0.16
+  Q2  m3 B:Bot3    f94-95    +0.84±0.05 d- -0.81±0.36 -m +0.28±0.32
+  T3  m3 B:Rec3    f105-114  +0.89±0.04 d- -1.12±0.20 -m +0.40±0.19
+  T2  m? B:Rec?    f115      +0.92±0.08 d- -0.76±0.44 -m -0.00±0.40
+  H1  m5 B:Texto5  f57-66    +0.95±0.08 d- +0.41±0.37 -m +0.04±0.36
+  T4  m3 B:Rec3    f106-113  +0.96±0.04 d- -2.53±0.31 -m +0.30±0.18
+  D2  m2 B:Bot2    f26-31    +0.97±0.09 d- -0.85±0.40 -m -0.83±0.56
+  M5  m2 B:Baln2   f79-80    +1.00±0.05 d- -1.16±0.25 -m -0.38±0.24
+  T2  m3 B:Rec3    f104-115  +1.01±0.05 d- -1.87±0.30 -m +0.89±0.19
+  T1  m3 B:Rec3    f103-116  +1.01±0.04 d- -2.36±0.29 -m +0.15±0.22
+  T5  m3 B:Rec3    f107-112  +1.04±0.04 d- -3.06±0.28 -m +0.54±0.17
+  F1  m5 B:Bot5    f41-48    +1.06±0.09 d- -1.35±0.47 -m +0.50±0.38
+  M4  m2 B:Baln2   f78-81    +1.11±0.05 d- -0.56±0.21 -m -1.27±0.40
+  M1  m2 B:Baln2   f75-84    +1.12±0.05 d- -0.32±0.21 -m -0.29±0.24
+  M2  m2 B:Baln2   f76-83    +1.23±0.07 d- -0.80±0.23 -m -1.53±0.40
+  T6  m3 B:Rec3    f108-111  +1.28±0.05 d- -2.29±0.22 -m +0.74±0.16
+  M3  m2 B:Baln2   f77-82    +1.32±0.06 d- -0.31±0.27 -m -0.97±0.34
+python3 -B corre17.py  63.77s user 0.60s system 685% cpu 9.385 total

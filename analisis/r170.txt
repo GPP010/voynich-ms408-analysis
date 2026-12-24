@@ -1,0 +1,36 @@
+ZODIACO: anillo de texto Cc y grupos de rotulos (separados por comentario)
+f70v2 Piscis, marzo | anillos de texto [42, 32, 22] | rotulos [['Nymph labels, outer ring:', 19, 22], ['Inner ring:', 10, 12], ['Central star:', 1, 1]]
+f70v1 Aries, abril (oscuro) | anillos de texto [38, 23] | rotulos [['Nymph labels, outer ring:', 10, 15], ['Inner ring:', 5, 10]]
+f71r Aries, abril (claro) | anillos de texto [38, 25, 10] | rotulos [['Nymph labels, outer ring', 10, 12], ['Nymph labels, inner ring', 5, 5]]
+f71v Tauro, mayo (claro) | anillos de texto [37, 30, 11] | rotulos [['Nymph labels, outer ring:', 10, 16], ['Nymph labels, inner ring:', 5, 6]]
+f72r1 Tauro, mayo (oscuro) | anillos de texto [42, 27, 13] | rotulos [['Nymph labels, outer ring', 10, 17], ['Nymph labels, inner ring', 5, 6]]
+f72r2 Géminis, junio | anillos de texto [41, 26, 15] | rotulos [['Top row of nymphs', 5, 5], ['Nymph labels, second ring:', 15, 17], ['Nymph labels, inner ring:', 9, 9]]
+f72r3 Cáncer, julio | anillos de texto [48, 41, 26, 9] | rotulos [['Outer band of labels', 12, 17], ['Middle band of labels', 11, 16], ['Inner band of labels', 7, 8]]
+f72v3 Leo, agosto | anillos de texto [41, 32, 12] | rotulos [['Outer band of labels', 18, 21], ['Inner band of labels', 12, 13]]
+f72v2 Virgo, septiembre | anillos de texto [37, 28, 12] | rotulos [['Outer band of labels', 18, 19], ['Inner band of labels', 12, 12]]
+f72v1 Libra, octubre | anillos de texto [41, 22, 11] | rotulos [['Outer band of labels', 20, 20], ['Inner band of labels', 10, 10]]
+f73r Escorpio, noviembre | anillos de texto [34, 25, 7] | rotulos [['Top four nymphs with labels', 4, 4], ['Outer full circle of labels', 16, 16], ['Inner full circle of labels', 10, 10]]
+f73v Sagitario, diciembre | anillos de texto [35, 22, 11] | rotulos [['Top four nymphs with labels', 4, 4], ['Outer full circle of labels', 16, 17], ['Inner full circle of labels', 10, 10]]
+{'cc': 36, 'pcc': 966, 'rot': 299, 'prot': 350}
+BALNEARIA
+f75r {'parr': 4, 'rengl': 53, 'pal': 418, 'cortes': 33, 'dud': 28, 'rot': 0, 'prot': 0} {'P0': 46, 'Pb': 7}
+f75v {'parr': 5, 'rengl': 37, 'pal': 324, 'cortes': 11, 'dud': 26, 'rot': 27, 'prot': 30} {'P0': 23, 'L0': 6, 'Ln': 20, 'Lt': 7, 'Pb': 3, 'P1': 11}
+f76r {'parr': 4, 'rengl': 47, 'pal': 561, 'cortes': 0, 'dud': 45, 'rot': 0, 'prot': 0} {'P0': 47, 'L0': 9}
+f76v {'parr': 6, 'rengl': 41, 'pal': 400, 'cortes': 6, 'dud': 22, 'rot': 0, 'prot': 0} {'P0': 41}
+f77r {'parr': 3, 'rengl': 40, 'pal': 321, 'cortes': 0, 'dud': 23, 'rot': 10, 'prot': 11} {'Ln': 3, 'Lt': 7, 'P0': 40}
+f77v {'parr': 3, 'rengl': 37, 'pal': 321, 'cortes': 0, 'dud': 15, 'rot': 8, 'prot': 11} {'Lt': 6, 'P0': 37, 'Ln': 2}
+f78r {'parr': 2, 'rengl': 41, 'pal': 290, 'cortes': 1, 'dud': 25, 'rot': 6, 'prot': 8} {'Lt': 6, 'P0': 41}
+f78v {'parr': 2, 'rengl': 32, 'pal': 295, 'cortes': 1, 'dud': 26, 'rot': 0, 'prot': 0} {'P0': 32}
+f79r {'parr': 8, 'rengl': 44, 'pal': 383, 'cortes': 0, 'dud': 29, 'rot': 0, 'prot': 0} {'P0': 44}
+f79v {'parr': 7, 'rengl': 42, 'pal': 356, 'cortes': 0, 'dud': 29, 'rot': 0, 'prot': 0} {'P0': 42}
+f80r {'parr': 5, 'rengl': 43, 'pal': 436, 'cortes': 1, 'dud': 25, 'rot': 10, 'prot': 10} {'Ln': 10, 'P0': 43}
+f80v {'parr': 8, 'rengl': 44, 'pal': 376, 'cortes': 0, 'dud': 28, 'rot': 0, 'prot': 0} {'P0': 44}
+f81r {'parr': 2, 'rengl': 31, 'pal': 210, 'cortes': 0, 'dud': 16, 'rot': 0, 'prot': 0} {'P0': 31}
+f81v {'parr': 2, 'rengl': 27, 'pal': 253, 'cortes': 0, 'dud': 14, 'rot': 1, 'prot': 2} {'P0': 27, 'Lt': 1}
+f82r {'parr': 3, 'rengl': 32, 'pal': 278, 'cortes': 5, 'dud': 14, 'rot': 13, 'prot': 13} {'P0': 31, 'Lt': 3, 'Pr': 1, 'Ln': 10}
+f82v {'parr': 6, 'rengl': 34, 'pal': 306, 'cortes': 0, 'dud': 21, 'rot': 14, 'prot': 14} {'Ln': 6, 'Lt': 8, 'P0': 34}
+f83r {'parr': 7, 'rengl': 51, 'pal': 341, 'cortes': 0, 'dud': 12, 'rot': 4, 'prot': 4} {'P0': 24, 'P1': 20, 'Lt': 4, 'Pb': 7}
+f83v {'parr': 3, 'rengl': 31, 'pal': 257, 'cortes': 1, 'dud': 14, 'rot': 4, 'prot': 4} {'P0': 31, 'Lt': 3, 'Ln': 1}
+f84r {'parr': 6, 'rengl': 34, 'pal': 354, 'cortes': 0, 'dud': 42, 'rot': 13, 'prot': 14} {'Lt': 2, 'Ln': 11, 'P0': 24, 'P1': 10}
+f84v {'parr': 4, 'rengl': 51, 'pal': 341, 'cortes': 0, 'dud': 21, 'rot': 0, 'prot': 0} {'P1': 2, 'P0': 39, 'Pb': 10}
+{'parr': 90, 'rengl': 792, 'pal': 6821, 'cortes': 59, 'dud': 475, 'rot': 110, 'prot': 121}

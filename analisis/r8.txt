@@ -1,0 +1,4 @@
+p n 1203 sin cambiar 0.339 | t 0.562  k 0.544  d 0.397  s 0.22  l 0.455  r 0.272  C 0.212  borrar 0.655  
+f n 325 sin cambiar 0.148 | t 0.551  k 0.575  d 0.394  s 0.185  l 0.345  r 0.218  C 0.194  borrar 0.591  
+ref t sin cambiar 0.71 -> k 0.725
+ref k sin cambiar 0.722 -> t 0.662

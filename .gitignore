@@ -1,0 +1,12 @@
+# Imágenes y PDF pesados (disponibles públicamente desde Yale IIIF)
+imagenes/
+pdf/
+
+# Caché y archivos de sistema
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pkl
+analisis/intermedios/
+.venv/
+venv/

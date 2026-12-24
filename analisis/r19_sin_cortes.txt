@@ -1,0 +1,18 @@
+                                             rho todo | sin palabras de 1 signo (pares,p) | palabras barajadas en la linea | fuerza lambda, ganancia en pliegos no vistos (milibits/union)
+Voynich A                                    +0.75 | +0.70 (53, 0.002) | +0.38 | 0.20 +19
+Voynich B                                    +0.62 | +0.61 (73, 0.002) | +0.25 | 0.20 +24
+Italiano                                     +0.38 | +0.20 (145, 0.017) | +0.08 | 0.10 +3
+Latin                                        +0.09 | +0.08 (198, 0.142) | +0.00 | 0.00 +0
+Espanol                                      -0.03 | -0.01 (156, 0.591) | -0.03 | 0.00 +0
+Ingles medio                                 +0.12 | +0.11 (219, 0.115) | +0.03 | 0.00 +0
+Latin con grafias de copista                 +0.05 | +0.05 (189, 0.329) | +0.05 | 0.00 +0
+Italiano, espacios por silaba                +0.50 | +0.50 (124, 0.002) | +0.20 | 0.25 +51
+Italiano, bloques al azar                    +0.97 | +0.96 (300, 0.002) | +0.53 | 1.10 +601
+Cifra verbosa (letra->grupo, esp. reales)    +0.01 | +0.01 (65, 0.501) | +0.06 | 0.05 -0
+Cifra tipo Naibbe (trozos de Voy B)          +0.21 | +0.11 (49, 0.267) | +0.11 | 0.00 +0
+
+Prueba d- sin palabras de un signo antes:
+   Voynich A {'y': '91% (294)', 'l': '86% (256)', 'n': '76% (140)', 'r': '48% (189)', 's': '29% (24)'}
+   Voynich B {'y': '64% (581)', 'l': '44% (257)', 'n': '21% (359)', 'r': '5% (490)', 's': '1% (111)'}
+
+Por seccion en B (rho sin palabras de 1 signo): {'H': (37, 0.56), 'B': (40, 0.64), 'S': (62, 0.61)}

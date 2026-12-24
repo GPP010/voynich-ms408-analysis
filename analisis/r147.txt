@@ -1,0 +1,7 @@
+vistas/esperadas y log2; media de las dos mitades
+A voynich  a un signo: 171/100 +0.77 | a dos signos: 13/13 +0.01 | mismo final (2): 37/17 +1.10 | mismo comienzo (2): 27/11 +1.21 | sin parecido: 488/431 +0.18
+A S1       a un signo: 103/89 +0.13 (±0.33) | a dos signos: 8/8 -0.08 (±0.52) | mismo final (2): 16/18 -0.24 (±0.22) | mismo comienzo (2): 31/26 +0.14 (±0.65) | sin parecido: 499/492 +0.00 (±0.16)
+A S2       a un signo: 63/55 +0.15 (±0.31) | a dos signos: 7/5 +0.42 (±0.42) | mismo final (2): 19/15 +0.32 (±0.07) | mismo comienzo (2): 27/19 +0.47 (±0.23) | sin parecido: 546/370 +0.56 (±0.10)
+B voynich  a un signo: 290/187 +0.63 | a dos signos: 144/112 +0.35 | mismo final (2): 490/259 +0.91 | mismo comienzo (2): 80/111 -0.47 | sin parecido: 1611/1309 +0.30
+B S1       a un signo: 127/109 +0.22 (±0.16) | a dos signos: 61/59 +0.04 (±0.22) | mismo final (2): 163/139 +0.19 (±0.27) | mismo comienzo (2): 51/51 -0.03 (±0.37) | sin parecido: 986/928 +0.08 (±0.06)
+B S2       a un signo: 77/77 -0.10 (±0.46) | a dos signos: 90/44 +0.99 (±0.32) | mismo final (2): 194/94 +0.99 (±0.31) | mismo comienzo (2): 68/38 +0.79 (±0.40) | sin parecido: 1232/792 +0.64 (±0.08)

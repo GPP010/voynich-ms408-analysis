@@ -1,0 +1,28 @@
+1. Por mano, entre palabras que podrian llevarla: % (casos)
+   -m       mano 1       interior 2.8 (103/3706) | (a) fin de renglon 17.5 (115/657) | (b) fin de parrafo 18.6 (21/113) | (c) ante un dibujo 6.3 (13/205) | (d) etiqueta 13.1 (17/130) | (d) radio 0.0 (0/1) | (d) circulo 0.0 (0/1)
+   -m       otras manos  interior 1.5 (136/9221) | (a) fin de renglon 34.5 (394/1143) | (b) fin de parrafo 15.7 (37/235) | (c) ante un dibujo 5.7 (5/88) | (d) etiqueta 11.3 (42/372) | (d) radio 14.9 (7/47) | (d) circulo 15.2 (7/46)
+   -ly,-ldy mano 1       interior 2.3 (87/3706) | (a) fin de renglon 6.2 (41/657) | (b) fin de parrafo 8.8 (10/113) | (c) ante un dibujo 9.3 (19/205) | (d) etiqueta 17.7 (23/130) | (d) radio 0.0 (0/1) | (d) circulo 0.0 (0/1)
+   -ly,-ldy otras manos  interior 2.7 (252/9221) | (a) fin de renglon 11.3 (129/1143) | (b) fin de parrafo 7.2 (17/235) | (c) ante un dibujo 22.7 (20/88) | (d) etiqueta 18.0 (67/372) | (d) radio 21.3 (10/47) | (d) circulo 17.4 (8/46)
+2. Fin de parrafo / fin de renglon a igual largo relativo (tramos de 0,1) e igual seccion y mano
+   -m       todas        razon 0.90 (0.50 a 1.59) n=345
+   -m       mano 1       razon 1.31 (0.48 a 5.64) n=111
+   -m       otras manos  razon 0.62 (0.34 a 0.98) n=234
+   -ly,-ldy todas        razon 1.50 (0.53 a 2.67) n=345
+   -ly,-ldy mano 1       razon 1.59 (0.38 a 3.41) n=111
+   -ly,-ldy otras manos  razon 1.32 (0.42 a 2.71) n=234
+3. ¿A que se parece la ultima palabra del parrafo? % en cada posicion, mismas secciones y manos
+   empieza por ch-,sh-    interior 28.9 | fin de renglon 14.3 | fin de parrafo 32.2 || parrafo/interior 1.11 (1.00 a 1.24) | parrafo/renglon 2.26 (2.05 a 2.50)
+   empieza por q-         interior 16.3 | fin de renglon 9.7 | fin de parrafo 5.2 || parrafo/interior 0.32 (0.21 a 0.40) | parrafo/renglon 0.53 (0.37 a 0.74)
+   de 1 a 3 signos        interior 28.9 | fin de renglon 34.6 | fin de parrafo 17.8 || parrafo/interior 0.62 (0.51 a 0.73) | parrafo/renglon 0.51 (0.42 a 0.63)
+   de 5 o mas signos      interior 48.1 | fin de renglon 43.3 | fin de parrafo 59.3 || parrafo/interior 1.23 (1.15 a 1.32) | parrafo/renglon 1.37 (1.27 a 1.46)
+   acaba en -y            interior 41.2 | fin de renglon 36.6 | fin de parrafo 46.7 || parrafo/interior 1.13 (1.04 a 1.24) | parrafo/renglon 1.28 (1.15 a 1.44)
+   acaba en i*n           interior 16.5 | fin de renglon 12.9 | fin de parrafo 21.3 || parrafo/interior 1.29 (1.15 a 1.44) | parrafo/renglon 1.64 (1.36 a 1.88)
+   acaba en -m            interior 1.0 | fin de renglon 20.1 | fin de parrafo 9.3 || parrafo/interior 8.98 (6.66 a 12.46) | parrafo/renglon 0.47 (0.34 a 0.63)
+   acaba en -ly,-ldy      interior 1.1 | fin de renglon 6.1 | fin de parrafo 4.6 || parrafo/interior 3.83 (2.44 a 5.98) | parrafo/renglon 0.76 (0.54 a 1.04)
+4. Palabras cortas al final por largo del renglon: renglones no finales; % de 1 a 3 signos en la ultima palabra
+   0-0.8: 36 % (n=131), -m entre las que podrian 21 %
+   0.8-0.95: 34 % (n=539), -m entre las que podrian 25 %
+   0.95-1.05: 34 % (n=1895), -m entre las que podrian 31 %
+   1.05-3: 42 % (n=663), -m entre las que podrian 25 %
+5. Penultima linea y -m al final de pagina con el parrafo cerrado
+   {'penultima': '31 % (119/378)', 'ultima': '18 % (55/313)'}

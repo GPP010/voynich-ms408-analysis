@@ -1,0 +1,80 @@
+== SIN PARECIDO, menos el propio texto barajado (principal): orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A +0.00 (0.18) B -0.06 (0.13) | parejas A -0.02 (0.17) B -0.08 (0.11) | {'NADA': 46, 'SOLO PAREJAS': 1, 'SOLO ORDEN': 1}
+  S1 de la seccion 27            orden A +0.00 (0.16) B -0.03 (0.11) | parejas A +0.06 (0.15) B +0.04 (0.09) | {'NADA': 22, 'SOLO PAREJAS': 2}
+  S2, con mensaje                orden A +0.59 (0.20) B +0.54 (0.14) | parejas A +0.75 (0.18) B +0.64 (0.12) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.69 (0.19) B +0.67 (0.11) | parejas A +0.88 (0.18) B +0.92 (0.14) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.08 (0.23) B -0.09 (0.13) | parejas A +0.06 (0.18) B +0.04 (0.10) | {'NADA': 19, 'SOLO PAREJAS': 5}
+  Autocopia de Timm              orden A +0.22 (0.16) B +0.02 (0.07) | parejas A +0.10 (0.10) B -0.01 (0.07) | {'SOLO PAREJAS': 1, 'NADA': 9, 'SEÑAL': 1, 'SOLO ORDEN': 1}
+  Celso en claro                 orden A +2.43 (0.41) B +2.50 (0.25) | parejas A +2.06 (0.40) B +2.05 (0.32) | {'SEÑAL': 12}
+  Recetario en claro             orden A +3.59 (0.15) B +3.35 (0.11) | parejas A +3.47 (0.13) B +3.42 (0.05) | {'SEÑAL': 12}
+== SIN PARECIDO ESTRICTA, menos el propio texto barajado: orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A +0.03 (0.20) B -0.04 (0.13) | parejas A +0.02 (0.22) B -0.06 (0.11) | {'NADA': 46, 'SOLO ORDEN': 2}
+  S1 de la seccion 27            orden A +0.02 (0.23) B -0.02 (0.13) | parejas A +0.07 (0.20) B +0.07 (0.10) | {'NADA': 22, 'SOLO ORDEN': 1, 'SOLO PAREJAS': 1}
+  S2, con mensaje                orden A +0.56 (0.20) B +0.54 (0.15) | parejas A +0.73 (0.22) B +0.61 (0.12) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.71 (0.26) B +0.67 (0.12) | parejas A +0.83 (0.21) B +0.87 (0.17) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.06 (0.24) B -0.09 (0.13) | parejas A +0.06 (0.21) B +0.03 (0.12) | {'NADA': 22, 'SOLO PAREJAS': 2}
+  Autocopia de Timm              orden A +0.31 (0.18) B +0.09 (0.07) | parejas A +0.22 (0.11) B +0.08 (0.08) | {'SEÑAL': 4, 'NADA': 6, 'SOLO PAREJAS': 1, 'SOLO ORDEN': 1}
+  Celso en claro                 orden A +2.42 (0.45) B +2.52 (0.28) | parejas A +2.06 (0.38) B +2.08 (0.31) | {'SEÑAL': 12}
+  Recetario en claro             orden A +3.50 (0.20) B +3.24 (0.13) | parejas A +3.36 (0.16) B +3.35 (0.06) | {'SEÑAL': 12}
+== SIN PARECIDO, sin restar el barajado: orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A -0.42 (0.17) B -0.36 (0.12) | parejas A -0.47 (0.17) B -0.38 (0.10) | {'NADA': 44, 'SOLO PAREJAS': 2, 'SOLO ORDEN': 2}
+  S1 de la seccion 27            orden A -0.39 (0.16) B -0.33 (0.12) | parejas A -0.37 (0.18) B -0.23 (0.09) | {'NADA': 15, 'SOLO ORDEN': 1, 'SOLO PAREJAS': 8}
+  S2, con mensaje                orden A +0.11 (0.19) B +0.24 (0.13) | parejas A +0.11 (0.17) B +0.31 (0.11) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.30 (0.16) B +0.40 (0.11) | parejas A +0.38 (0.17) B +0.64 (0.12) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.57 (0.23) B -0.43 (0.11) | parejas A -0.57 (0.18) B -0.31 (0.09) | {'NADA': 24}
+  Autocopia de Timm              orden A -0.36 (0.14) B -0.26 (0.05) | parejas A -0.54 (0.09) B -0.24 (0.05) | {'NADA': 12}
+  Celso en claro                 orden A +1.90 (0.41) B +2.17 (0.22) | parejas A +1.39 (0.37) B +1.74 (0.29) | {'SEÑAL': 12}
+  Recetario en claro             orden A +3.17 (0.13) B +3.12 (0.10) | parejas A +3.00 (0.07) B +3.20 (0.04) | {'SEÑAL': 12}
+== SIN PARECIDO, solo dentro del renglon (sin la primera ni la ultima): orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A -0.71 (0.23) B -0.39 (0.16) | parejas A -0.89 (0.24) B -0.43 (0.13) | {'NADA': 43, 'SOLO ORDEN': 3, 'SEÑAL': 1, 'SOLO PAREJAS': 1}
+  S1 de la seccion 27            orden A -0.72 (0.26) B -0.39 (0.15) | parejas A -0.81 (0.22) B -0.32 (0.12) | {'NADA': 22, 'SOLO PAREJAS': 2}
+  S2, con mensaje                orden A -0.06 (0.30) B +0.17 (0.14) | parejas A -0.43 (0.24) B +0.16 (0.11) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.03 (0.28) B +0.31 (0.14) | parejas A -0.05 (0.24) B +0.56 (0.14) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.93 (0.34) B -0.54 (0.14) | parejas A -1.13 (0.29) B -0.43 (0.10) | {'NADA': 24}
+  Autocopia de Timm              orden A -0.68 (0.18) B -0.33 (0.09) | parejas A -0.94 (0.27) B -0.31 (0.08) | {'NADA': 12}
+  Celso en claro                 orden A +1.33 (0.48) B +2.04 (0.23) | parejas A +0.87 (0.35) B +1.65 (0.31) | {'SEÑAL': 12}
+  Recetario en claro             orden A +3.01 (0.25) B +3.08 (0.14) | parejas A +2.68 (0.12) B +3.14 (0.04) | {'SEÑAL': 12}
+== SIN PARECIDO, descontando el enlace de dos signos con dos: orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A -0.46 (0.17) B -0.33 (0.12) | parejas A -0.54 (0.16) B -0.37 (0.10) | {'NADA': 45, 'SOLO PAREJAS': 1, 'SOLO ORDEN': 2}
+  S1 de la seccion 27            orden A -0.45 (0.16) B -0.33 (0.12) | parejas A -0.47 (0.17) B -0.26 (0.09) | {'NADA': 17, 'SOLO ORDEN': 1, 'SOLO PAREJAS': 6}
+  S2, con mensaje                orden A +0.03 (0.19) B +0.22 (0.13) | parejas A -0.00 (0.16) B +0.26 (0.10) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.22 (0.16) B +0.36 (0.11) | parejas A +0.26 (0.16) B +0.59 (0.12) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.67 (0.24) B -0.50 (0.11) | parejas A -0.69 (0.18) B -0.40 (0.08) | {'NADA': 24}
+  Autocopia de Timm              orden A -0.46 (0.14) B -0.33 (0.05) | parejas A -0.62 (0.08) B -0.28 (0.05) | {'NADA': 12}
+  Celso en claro                 orden A +1.52 (0.38) B +1.66 (0.21) | parejas A +1.06 (0.33) B +1.35 (0.26) | {'SEÑAL': 12}
+  Recetario en claro             orden A +2.78 (0.12) B +2.63 (0.10) | parejas A +2.42 (0.03) B +2.57 (0.03) | {'SEÑAL': 12}
+== SIN PARECIDO, con lo esperado igualado palabra a palabra: orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A -0.56 (0.17) B -0.50 (0.11) | parejas A -0.65 (0.15) B -0.44 (0.09) | {'NADA': 45, 'SOLO PAREJAS': 1, 'SOLO ORDEN': 2}
+  S1 de la seccion 27            orden A -0.50 (0.17) B -0.41 (0.12) | parejas A -0.59 (0.15) B -0.36 (0.09) | {'NADA': 20, 'SOLO ORDEN': 2, 'SOLO PAREJAS': 2}
+  S2, con mensaje                orden A -0.05 (0.19) B +0.10 (0.13) | parejas A -0.11 (0.16) B +0.18 (0.10) | {'SEÑAL': 48}
+  S2 de la seccion 27            orden A +0.18 (0.16) B +0.31 (0.11) | parejas A +0.14 (0.14) B +0.48 (0.12) | {'SEÑAL': 24}
+  S2 desordenado en el renglon   orden A -0.72 (0.24) B -0.55 (0.11) | parejas A -0.79 (0.18) B -0.49 (0.07) | {'NADA': 24}
+  Autocopia de Timm              orden A -0.54 (0.15) B -0.37 (0.05) | parejas A -0.62 (0.08) B -0.22 (0.05) | {'SOLO PAREJAS': 5, 'NADA': 7}
+  Celso en claro                 orden A +1.80 (0.40) B +2.12 (0.21) | parejas A +1.14 (0.35) B +1.52 (0.27) | {'SEÑAL': 12}
+  Recetario en claro             orden A +2.96 (0.13) B +2.95 (0.10) | parejas A +2.47 (0.05) B +2.69 (0.04) | {'SEÑAL': 12}
+== CON PARECIDO, menos el propio texto barajado (informa): orden propio y parejas repetidas, log2: media (desviacion) | que dice la regla con textos de cada modelo
+  S1, sin mensaje                orden A +0.00 (0.30) B -0.02 (0.15) | parejas A +0.20 (0.32) B +0.16 (0.15) | {'NADA': 44, 'SOLO ORDEN': 3, 'SOLO PAREJAS': 1}
+  S1 de la seccion 27            orden A -0.11 (0.20) B -0.13 (0.18) | parejas A -0.01 (0.25) B +0.00 (0.20) | {'NADA': 24}
+  S2, con mensaje                orden A +0.61 (0.33) B +0.46 (0.24) | parejas A +0.68 (0.30) B +0.73 (0.24) | {'SEÑAL': 40, 'SOLO ORDEN': 3, 'NADA': 1, 'SOLO PAREJAS': 4}
+  S2 de la seccion 27            orden A +0.65 (0.40) B +0.64 (0.17) | parejas A +0.52 (0.42) B +0.85 (0.20) | {'SEÑAL': 20, 'NADA': 3, 'SOLO ORDEN': 1}
+  S2 desordenado en el renglon   orden A -0.14 (0.36) B -0.04 (0.24) | parejas A +0.00 (0.43) B -0.02 (0.28) | {'NADA': 23, 'SOLO PAREJAS': 1}
+  Autocopia de Timm              orden A +1.19 (0.20) B +1.06 (0.11) | parejas A +1.05 (0.21) B +1.42 (0.10) | {'SEÑAL': 12}
+  Celso en claro                 orden A +2.91 (0.65) B +3.04 (0.35) | parejas A +1.39 (1.00) B +1.17 (0.63) | {'SEÑAL': 11, 'SOLO ORDEN': 1}
+  Recetario en claro             orden A +5.56 (0.50) B +6.44 (0.34) | parejas A +3.79 (0.63) B +3.91 (0.29) | {'SEÑAL': 12}
+== las 8 cifras de la seccion 27, sin partidas
+  A S1 1 agrupacion en la p 0.70 (0.12) | 2 parejas repetidas, -0.30 (0.17) | 3 orden propio de la -0.48 (0.16) | 4 distancia entre re 0.18 (0.03) | 5 iguales cerca, en  0.47 (0.10) | 6 a un signo cerca,  0.20 (0.11) | 7 renglon menos salt 0.50 (0.19) | 8 palabras nuevas % 22.44 (0.71)
+  A S2 1 agrupacion en la p 0.83 (0.11) | 2 parejas repetidas, 0.17 (0.15) | 3 orden propio de la 0.02 (0.15) | 4 distancia entre re 0.26 (0.03) | 5 iguales cerca, en  0.29 (0.16) | 6 a un signo cerca,  0.06 (0.19) | 7 renglon menos salt 0.38 (0.25) | 8 palabras nuevas % 27.19 (0.75)
+  B S1 1 agrupacion en la p 0.73 (0.11) | 2 parejas repetidas, -0.23 (0.06) | 3 orden propio de la -0.35 (0.09) | 4 distancia entre re 0.22 (0.02) | 5 iguales cerca, en  0.56 (0.07) | 6 a un signo cerca,  0.39 (0.07) | 7 renglon menos salt 0.98 (0.20) | 8 palabras nuevas % 21.36 (1.12)
+  B S2 1 agrupacion en la p 0.67 (0.12) | 2 parejas repetidas, 0.39 (0.12) | 3 orden propio de la 0.18 (0.11) | 4 distancia entre re 0.27 (0.03) | 5 iguales cerca, en  0.48 (0.14) | 6 a un signo cerca,  0.35 (0.07) | 7 renglon menos salt 0.69 (0.23) | 8 palabras nuevas % 23.53 (0.88)
+  la regla con sus propios textos: {'S1': ({'GANA S1': 32}, 'cae S1', 1, 'cae S2', 32), 'S2': ({'GANA S2': 32}, 'cae S1', 32, 'cae S2', 1)}
+== las 8 cifras de la seccion 27, parejas en bruto
+  A S1 1 agrupacion en la p 0.70 (0.12) | _parejas con partida 0.31 (0.10) | 3 orden propio de la -0.48 (0.16) | 4 distancia entre re 0.18 (0.03) | 5 iguales cerca, en  0.47 (0.10) | 6 a un signo cerca,  0.20 (0.11) | 7 renglon menos salt 0.50 (0.19) | 8 palabras nuevas % 22.44 (0.71)
+  A S2 1 agrupacion en la p 0.83 (0.11) | _parejas con partida 0.47 (0.10) | 3 orden propio de la 0.02 (0.15) | 4 distancia entre re 0.26 (0.03) | 5 iguales cerca, en  0.29 (0.16) | 6 a un signo cerca,  0.06 (0.19) | 7 renglon menos salt 0.38 (0.25) | 8 palabras nuevas % 27.19 (0.75)
+  B S1 1 agrupacion en la p 0.73 (0.11) | _parejas con partida 0.65 (0.06) | 3 orden propio de la -0.35 (0.09) | 4 distancia entre re 0.22 (0.02) | 5 iguales cerca, en  0.56 (0.07) | 6 a un signo cerca,  0.39 (0.07) | 7 renglon menos salt 0.98 (0.20) | 8 palabras nuevas % 21.36 (1.12)
+  B S2 1 agrupacion en la p 0.67 (0.12) | _parejas con partida 0.92 (0.08) | 3 orden propio de la 0.18 (0.11) | 4 distancia entre re 0.27 (0.03) | 5 iguales cerca, en  0.48 (0.14) | 6 a un signo cerca,  0.35 (0.07) | 7 renglon menos salt 0.69 (0.23) | 8 palabras nuevas % 23.53 (0.88)
+  la regla con sus propios textos: {'S1': ({'GANA S1': 32}, 'cae S1', 1, 'cae S2', 32), 'S2': ({'GANA S2': 32}, 'cae S1', 32, 'cae S2', 0)}
+S2 se descifra sin errores sabiendo los cortes en 140 de 192 textos (140 de 140 si no se pierde ninguna letra); nulas 5.0 %; partidas 4.0 %; sin saber los cortes se leen bien 75 % de los renglones
+  distancia, veces lo esperado, palabras no muy frecuentes: A S1 1-2: 5.3 | 3-5: 3.3
+  distancia, veces lo esperado, palabras no muy frecuentes: A S2 1-2: 12.0 | 3-5: 8.1
+  distancia, veces lo esperado, palabras no muy frecuentes: B S1 1-2: 6.4 | 3-5: 3.9
+  distancia, veces lo esperado, palabras no muy frecuentes: B S2 1-2: 12.5 | 3-5: 8.6

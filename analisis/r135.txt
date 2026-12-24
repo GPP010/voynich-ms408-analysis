@@ -1,0 +1,13 @@
+rotulos de Farmaceutica con medida 164
+f18v 212 koldarod mas parecidas en la pagina: [(0.5, 'daror', 1), (0.38, 'tolol', 1), (0.38, 'told', 1), (0.38, 'dar', 2)] | valor 0.80; puesto del rotulo entre todos los rotulos para esa pagina: 40 de 164; media de todos los rotulos en esa pagina 0.54 (media general 0.45)
+f19r 240 loralody mas parecidas en la pagina: [(0.62, 'qolody', 1), (0.5, 'Cordy', 2), (0.5, 'Coldy', 1), (0.38, 'dorl', 1)] | valor 2.09; puesto del rotulo entre todos los rotulos para esa pagina: 6 de 164; media de todos los rotulos en esa pagina 0.37 (media general 0.45)
+f23r 213 odalydary mas parecidas en la pagina: [(0.56, 'dalory', 1), (0.44, 'ololdy', 1), (0.44, 'olCar', 1), (0.44, 'odal', 1)] | valor 2.15; puesto del rotulo entre todos los rotulos para esa pagina: 6 de 164; media de todos los rotulos en esa pagina 0.51 (media general 0.45)
+largo (signos distintos) de las paginas {'f18v': (68, 59), 'f19r': (75, 49), 'f23r': (109, 79)} mediana 84.0
+rotulos de f102r2 cambiados entre si: (0.48978408363905934, 0.11861017372828396, 3)
+misma pagina, otros rotulos: (1.2, 0.02112235970503687)
+quitando cada uno: p {'f18v': 0.016, 'f19r': 0.051, 'f23r': 0.036}
+solo las cinco dudosas: (-0.10610170006022901, 0.5531808523934508, 5)
+trozo comun mas largo ((0.9744138284138298, 0.029121359830021246, 3), {'f18v': 9, 'f19r': 5, 'f23r': 26})
+trios de signos ((1.1845201617683867, 0.01937257842769654, 3), {'f18v': 14, 'f19r': 5, 'f23r': 13})
+distancia sin normalizar ((1.3043876599298148, 0.012373453318335208, 3), {'f18v': 9, 'f19r': 2, 'f23r': 5})
+mismas letras iniciales ((0.3771937414960157, 0.17347831521059867, 3), {'f18v': 60, 'f19r': 31, 'f23r': 3})

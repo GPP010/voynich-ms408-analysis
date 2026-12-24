@@ -1,0 +1,68 @@
+sin G3               d_inicial  bloques  R=+0.14 (-0.36 a +0.66) p=0.359
+sin G3               d_inicial  A-G      R=+0.34 (-0.46 a +1.42) p=0.316
+sin G3               d_inicial  mano2    R=-0.41 (-0.63 a -0.12) p=0.980
+sin G3               m_cierre   bloques  R=+1.11 (+0.19 a +2.69) p=0.143
+sin G3               m_cierre   A-G      R=+3.67 (+1.70 a +5.84) p=0.042
+sin G3               m_cierre   mano2    R=-4.47 (-6.27 a -3.35) p=0.997
+sin O-S              d_inicial  bloques  R=+0.47 (-0.14 a +1.11) p=0.100
+sin O-S              d_inicial  A-G      R=+0.71 (-0.11 a +1.32) p=0.140
+sin O-S              d_inicial  mano2    R=-0.42 (-0.63 a -0.12) p=0.980
+sin O-S              m_cierre   bloques  R=+1.96 (+0.28 a +3.88) p=0.032
+sin O-S              m_cierre   A-G      R=+4.38 (+2.57 a +5.94) p=0.005
+sin O-S              m_cierre   mano2    R=-4.97 (-6.97 a -3.73) p=0.997
+mitades              d_inicial  bloques  R=+0.39 (-0.34 a +0.94) p=0.186
+mitades              d_inicial  A-G      R=+0.59 (-0.33 a +1.21) p=0.210
+mitades              d_inicial  mano2    R=-0.46 (-0.70 a -0.12) p=0.987
+mitades              m_cierre   bloques  R=+2.55 (+1.27 a +3.91) p=0.005
+mitades              m_cierre   A-G      R=+4.53 (+2.63 a +6.31) p=0.002
+mitades              m_cierre   mano2    R=-5.10 (-7.06 a -3.65) p=0.997
+rejilla EVA          d_inicial  bloques  R=+0.21 (-0.72 a +0.84) p=0.333
+rejilla EVA          d_inicial  A-G      R=+0.40 (-0.76 a +0.91) p=0.275
+rejilla EVA          d_inicial  mano2    R=-0.47 (-0.65 a -0.16) p=0.995
+rejilla EVA          m_cierre   bloques  R=+2.69 (+1.02 a +4.06) p=0.003
+rejilla EVA          m_cierre   A-G      R=+4.41 (+2.95 a +6.53) p=0.003
+rejilla EVA          m_cierre   mano2    R=-4.60 (-6.92 a -2.88) p=0.997
+sin primeras lineas  d_inicial  bloques  R=+0.34 (-0.21 a +0.87) p=0.173
+sin primeras lineas  d_inicial  A-G      R=+0.66 (-0.22 a +1.36) p=0.135
+sin primeras lineas  d_inicial  mano2    R=-0.41 (-0.66 a -0.13) p=0.982
+sin primeras lineas  m_cierre   bloques  R=+2.73 (+1.28 a +4.45) p=0.007
+sin primeras lineas  m_cierre   A-G      R=+5.73 (+4.39 a +7.90) p=0.002
+sin primeras lineas  m_cierre   mano2    R=-5.47 (-7.51 a -4.09) p=0.997
+polo Botanica B      d_inicial  bloques  R=-0.01 (-0.64 a +0.56) p=0.544
+polo Botanica B      d_inicial  A-G      R=+0.18 (-0.58 a +0.70) p=0.371
+polo Botanica B      d_inicial  mano2    R=-0.97 (-1.42 a -0.50) p=0.997
+polo Botanica B      m_cierre   bloques  R=+2.55 (+1.37 a +3.89) p=0.003
+polo Botanica B      m_cierre   A-G      R=+3.84 (+2.50 a +5.17) p=0.002
+polo Botanica B      m_cierre   mano2    R=-8.68 (-12.27 a -4.55) p=1.000
+quitando una hoja: d_inicial bloques p entre 0.113 (sin B1) y 0.372 (sin G3); R de 0.14 a 0.50
+quitando una hoja: m_cierre bloques p entre 0.010 (sin D2) y 0.156 (sin G3); R de 1.11 a 2.49
+quitando una hoja: m_cierre A-G p entre 0.003 (sin A3) y 0.050 (sin G3); R de 3.67 a 4.70
+
+PERILLAS. Prediccion de cada hoja sin usarla, % de la variacion real entre hojas
+   d_inicial {'media': 0, 'A o B': 59, 'escala': 67, 'escala curva': 67, 'bloques': 85, '2 componentes': 66, '3 componentes': 65, '4 componentes': 70, 'bloques + escala': 83}
+   m_cierre {'media': 0, 'A o B': 13, 'escala': 15, 'escala curva': 31, 'bloques': 60, '2 componentes': 16, '3 componentes': 42, '4 componentes': 56, 'bloques + escala': 56}
+   edy {'media': 0, 'A o B': 98, 'escala': 88, 'escala curva': 86, 'bloques': 93, '2 componentes': 90, '3 componentes': 91, '4 componentes': 91, 'bloques + escala': 96}
+   ol {'media': 0, 'A o B': 59, 'escala': 31, 'escala curva': 28, 'bloques': 82, '2 componentes': 40, '3 componentes': 40, '4 componentes': 48, 'bloques + escala': 81}
+todas                  n=49 % de la variacion real por componente: 42* 10* 9* 7* 4* 4* 4* 3*
+A                      n=28 % de la variacion real por componente: 35* 17* 10* 9* 6* 4* 3* 2*
+A-G                    n=22 % de la variacion real por componente: 29* 29* 12* 6* 4 3* 2* 2
+B                      n=21 % de la variacion real por componente: 31* 22* 15* 6* 5* 4* 3* 3*
+
+medias por bloque: eje, d-, -m, % -edy, % -ol
+  A:A-G     +0.03 d- +1.14 -m -0.32 edy 0.0 ol 15.0
+  A:O-S     +0.50 d- +0.11 -m -0.17 edy 0.4 ol 20.6
+  A:mano3   +0.70 d- -1.16 -m +0.73 edy 0.7 ol 6.6
+  B:Bot2    +0.79 d- -0.88 -m +0.42 edy 14.8 ol 4.3
+  B:Bot3    +0.84 d- -0.81 -m +0.28 edy 9.5 ol 5.8
+  B:Bot5    +1.06 d- -1.35 -m +0.50 edy 24.8 ol 7.0
+  B:Texto2  +0.81 d- -1.12 -m +0.81 edy 9.7 ol 6.9
+  B:Texto5  +0.95 d- +0.41 -m +0.04 edy 14.1 ol 7.0
+  B:Rec3    +1.03 d- -2.05 -m +0.53 edy 15.9 ol 5.7
+  B:Rec?    +0.92 d- -0.76 -m -0.00 edy 17.3 ol 7.0
+  B:Baln2   +1.15 d- -0.62 -m -0.68 edy 27.4 ol 10.6
+  % -edy por hoja en orden del eje: B2:0 B3:0 D4:0 C3:0 G1:0 F2:0 B1:0 D1:0 E4:0 D3:0 B4:0 A4:0 A2:0 A3:0 F4:0 C4:0 E3:0 A1:0 C1:0 C2:0 G4:0 Q1:0 G3:0 S2:0 O1:0 O2:1 S1:0 E2:12 H2:1 E1:10 G2:9 F3:19 N1:10 Q2:9 T3:13 T2:17 H1:14 T4:13 D2:23 M5:16 T2:14 T1:16 T5:15 F1:25 M4:31 M1:30 M2:31 T6:23 M3:31
+d- frente a -m dentro de bloques: r=-0.18 p(dos colas)=0.291
+d- frente a -m dentro de A-G: r=-0.30 p(dos colas)=0.187
+d- frente a -m dentro de bloques B: r=+0.03 p(dos colas)=0.896
+-m y eje dentro de A-G, todos los renglones: r=+0.52 p=0.0047; descontando palabras por renglon r=+0.52 p=0.0050; y orden en el libro r=+0.52 p=0.0127
+python3 -B robusto17.py  175.37s user 1.10s system 680% cpu 25.925 total

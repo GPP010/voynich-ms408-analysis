@@ -1,0 +1,47 @@
+Botanica A y Farmaceutica: [('f52', 'G4', 'H1', 147), ('f53', 'G4', 'H1', 134), ('f54', 'G3', 'H1', 202), ('f56', 'G1', 'H1', 192), ('f87', 'O1', 'H1', 193), ('f88', 'O2', 'P1', 265), ('f89', 'O2', 'P1', 645), ('f90', 'O1', 'H1', 277), ('f93', 'Q1', 'H1', 239), ('f96', 'Q1', 'H1', 140), ('f99', 'S1', 'P1', 304), ('f100', 'S2', 'P1', 166), ('f101', 'S2', 'P1', 407), ('f102', 'S1', 'P1', 519)] 53
+
+POTENCIA. delta = fraccion del camino Botanica -> otra seccion que se recorre a lo largo del orden
+A orden     delta 0.00 | distancia entre secciones 0.90 | nota de la Botanica tardia -0.06 (desv. 0.20; placebo 0.26); limite sup. <0,5 en 65%, inf. >0,5 en 0% | mitades/salto +0.02 (desv. 0.22) | pendiente -0.04 (desv. 0.23) detectada 0%
+A orden     delta 0.25 | distancia entre secciones 0.79 | nota de la Botanica tardia +0.19 (desv. 0.21; placebo 0.27); limite sup. <0,5 en 13%, inf. >0,5 en 0% | mitades/salto +0.02 (desv. 0.24) | pendiente +0.33 (desv. 0.28) detectada 10%
+A orden     delta 0.50 | distancia entre secciones 0.70 | nota de la Botanica tardia +0.47 (desv. 0.18; placebo 0.30); limite sup. <0,5 en 0%, inf. >0,5 en 2% | mitades/salto +0.14 (desv. 0.27) | pendiente +0.78 (desv. 0.27) detectada 42%
+A orden     delta 1.00 | distancia entre secciones 0.51 | nota de la Botanica tardia +1.24 (desv. 0.10; placebo 0.41); limite sup. <0,5 en 0%, inf. >0,5 en 33% | mitades/salto +0.48 (desv. 0.20) | pendiente +2.18 (desv. 0.32) detectada 100%
+B orden     delta 0.00 | distancia entre secciones 0.92 | pendiente -0.09 (desv. 0.46) detectada 0%
+B orden     delta 0.25 | distancia entre secciones 0.80 | pendiente +0.34 (desv. 0.43) detectada 2%
+B orden     delta 0.50 | distancia entre secciones 0.69 | pendiente +0.92 (desv. 0.47) detectada 3%
+B orden     delta 1.00 | distancia entre secciones 0.43 | pendiente +4.05 (desv. 1.55) detectada 12%
+A cuaderno  delta 0.00 | distancia entre secciones 0.90 | dentro de cuaderno detectada (p<0,025) 0%
+A cuaderno  delta 0.25 | distancia entre secciones 0.77 | dentro de cuaderno detectada (p<0,025) 2%
+A cuaderno  delta 0.50 | distancia entre secciones 0.65 | dentro de cuaderno detectada (p<0,025) 18%
+A cuaderno  delta 1.00 | distancia entre secciones 0.41 | dentro de cuaderno detectada (p<0,025) 100%
+
+LIBROS DE CELSO vertidos en los mismos folios. J = distancia Botanica/otra; mitades = principio/final dentro del bloque de Botanica
+A celso2 -> celso2 mismo libro J +0.67 mitades +0.17 Ip +0.110 E +0.0351 nota tardia -0.05 dentro p=0.139
+A celso3 -> celso3 mismo libro J +0.27 mitades +0.24 Ip +0.004 E +0.0027 nota tardia +0.55 dentro p=0.274
+A celso5 -> celso5 mismo libro J +0.52 mitades +0.25 Ip +0.040 E +0.0069 nota tardia +1.10 dentro p=0.060
+A celso7 -> celso7 mismo libro J +0.14 mitades +0.14 Ip -0.006 E -0.0010 nota tardia +1.26 dentro p=0.030
+A celso4 -> celso4 mismo libro J +0.16 mitades +0.16 Ip -0.005 E -0.0008 nota tardia -0.15 dentro p=0.060
+A celso6 -> celso6 mismo libro J +0.31 mitades +0.20 Ip +0.012 E -0.0003 nota tardia +0.09 dentro p=0.030
+B celso2 -> celso2 mismo libro J +0.26 mitades +0.41 Ip +0.022 E +0.0070 nota tardia +nan dentro p=0.512
+B celso3 -> celso3 mismo libro J +0.22 mitades +0.39 Ip +0.005 E +0.0002 nota tardia +nan dentro p=0.512
+B celso5 -> celso5 mismo libro J +0.40 mitades +0.92 Ip +0.037 E +0.0207 nota tardia +nan dentro p=0.512
+B celso7 -> celso7 mismo libro J +0.21 mitades +0.23 Ip -0.004 E -0.0009 nota tardia +nan dentro p=0.512
+B celso4 -> celso4 mismo libro J +0.23 mitades +0.32 Ip -0.000 E +0.0003 nota tardia +nan dentro p=0.512
+B celso6 -> celso6 mismo libro J +0.19 mitades -0.27 Ip -0.010 E -0.0017 nota tardia +nan dentro p=0.512
+B celso8 -> celso8 mismo libro J +0.37 mitades +0.26 Ip +0.030 E +0.0030 nota tardia +nan dentro p=1.000
+A celso5 -> celso7 otro libro  J +0.67 mitades +0.27 Ip +0.112 E +0.0343 nota tardia +0.84 dentro p=0.065
+A celso7 -> celso5 otro libro  J +0.50 mitades +0.18 Ip +0.060 E +0.0310 nota tardia -0.01 dentro p=0.040
+A celso2 -> celso7 otro libro  J +0.32 mitades +0.16 Ip +0.027 E +0.0115 nota tardia +0.44 dentro p=0.159
+A celso2 -> celso5 otro libro  J +0.56 mitades +0.16 Ip +0.083 E +0.0359 nota tardia -0.14 dentro p=0.204
+A celso3 -> celso8 otro libro  J +0.59 mitades +0.24 Ip +0.095 E +0.0056 nota tardia +0.27 dentro p=0.199
+A celso6 -> celso7 otro libro  J +0.44 mitades +0.20 Ip +0.045 E +0.0181 nota tardia -0.51 dentro p=0.035
+A celso4 -> celso5 otro libro  J +0.48 mitades +0.17 Ip +0.047 E +0.0288 nota tardia -0.04 dentro p=0.104
+A celso7 -> celso8 otro libro  J +0.38 mitades +0.15 Ip +0.022 E -0.0006 nota tardia -0.07 dentro p=0.020
+B celso5 -> celso7 otro libro  J +0.53 mitades +0.96 Ip +0.098 E +0.0364 nota tardia +nan dentro p=0.512
+B celso7 -> celso5 otro libro  J +0.78 mitades +0.05 Ip +0.158 E +0.0393 nota tardia +nan dentro p=0.512
+B celso2 -> celso7 otro libro  J +0.40 mitades +0.45 Ip +0.054 E +0.0119 nota tardia +nan dentro p=0.512
+B celso2 -> celso5 otro libro  J +0.81 mitades +0.44 Ip +0.182 E +0.0463 nota tardia +nan dentro p=0.512
+B celso3 -> celso8 otro libro  J +0.42 mitades +0.34 Ip +0.049 E +0.0143 nota tardia +nan dentro p=0.512
+B celso6 -> celso7 otro libro  J +0.25 mitades -0.37 Ip +0.013 E +0.0077 nota tardia +nan dentro p=0.512
+B celso4 -> celso5 otro libro  J +0.77 mitades +0.32 Ip +0.152 E +0.0436 nota tardia +nan dentro p=0.512
+B celso7 -> celso8 otro libro  J +0.20 mitades +0.20 Ip +0.002 E -0.0003 nota tardia +nan dentro p=0.512
+python3 -B calibra15.py  100.70s user 1.10s system 842% cpu 12.085 total

@@ -1,0 +1,46 @@
+== A. y|l + k,t frente a y|l + bajas
+  {'Dnuc': '+0.18 [+0.07,+0.28]', 'Dmin': '+0.18 [+0.07,+0.28]', 'caja': '+0.17 [+0.06,+0.28]', 'euc': '+0.21 [+0.09,+0.33]', 'cen': '+0.19 [+0.06,+0.31]'} p perm 0.0013
+  sin un folio: de +0.15 (sin f113v) a +0.24 (sin f111r); IC95 que incluyen 0: 0 de 20
+   lote 1: +0.21 [-0.05,+0.46] n 20/32
+   lote 2: +0.17 [+0.05,+0.28] n 51/60
+   mano 2: +0.16 [-0.06,+0.39] n 14/53
+   mano 3: +0.23 [+0.09,+0.33] n 53/32
+   mano 5: -0.16 [-0.50,+0.23] n 4/6
+   lk - lch: +0.14 [+0.02,+0.25] n 64/45
+   lk - lsh: -0.04 [-0.22,+0.18] n 64/21
+   lk - lo: +0.27 [-0.05,+0.60] n 64/21
+   ajustando posicion en el renglon y longitud de palabra +0.16 [+0.05,+0.26] n 163
+   dentro del mismo renglon -0.01 [-0.23,+0.22] renglones con ambos 11
+   sin y|lk, y|l - y|o: -0.39 [-0.46,-0.32] | todo y|l - y|o: -0.32 [-0.38,-0.25]
+
+== B. ¿el estrechamiento desaparece tras n,r solo ante horcas, o ante cualquier letra? diferencia con x|o
+  tras y k -0.60 [-0.67,-0.52] n 89 | tpf -0.29 [-0.37,-0.20] n 82 | l -0.32 [-0.38,-0.25] n 190 | q -0.32 [-0.37,-0.28] n 581 | d -0.22 [-0.30,-0.15] n 169 | a -0.24 [-0.36,-0.11] n 31 | ch -0.12 [-0.17,-0.07] n 277 | sh -0.16 [-0.24,-0.08] n 119
+  tras l k -0.40 [-0.49,-0.32] n 79 | tpf -0.17 [-0.33,-0.01] n 27 | l -0.08 [-0.22,+0.07] n 49 | q -0.12 [-0.23,-0.02] n 83 | d -0.15 [-0.29,-0.03] n 74 | a -0.43 [-0.57,-0.28] n 37 | ch -0.12 [-0.24,-0.02] n 167 | sh -0.22 [-0.33,-0.11] n 93
+  tras nr k -0.12 [-0.32,+0.10] n 15 | tpf +0.29 [+0.08,+0.50] n 13 | l +0.14 [-0.08,+0.33] n 12 | q -0.06 [-0.14,+0.03] n 82 | d -0.12 [-0.24,+0.02] n 61 | a -0.26 [-0.32,-0.20] n 287 | ch -0.08 [-0.13,-0.02] n 352 | sh -0.06 [-0.13,+0.01] n 200
+  interaccion (extra tras n,r respecto a y): ktpf +0.48 [+0.29,+0.65] | a -0.03 [-0.17,+0.11] | ch +0.04 [-0.03,+0.11] | sh +0.08 [-0.03,+0.17] | d +0.09 [-0.05,+0.22] | q +0.27 [+0.18,+0.35] | l +0.45 [+0.23,+0.65]
+  casos x|horca tras n,r: [('f58v', 2, 'C?aiin', 'tair', 1.46, 1), ('f58v', 14, 'ar', 'tar', 1.63, 1), ('f58v', 31, 'Cor', 'kar', 1.12, 1), ('f105v', 8, 'araiin', 'kSeeol', 1.49, 1), ('f105v', 11, 'ypar', 'kaiii?dy', 0.92, 1), ('f105v', 14, 'aiiin', 'tail', 1.99, 1), ('f105v', 14, 'odar', 'kard', 2.03, 1), ('f105v', 15, 'Cdor', 'kalCedy', 1.63, 1), ('f105v', 18, 'orair', 'karaim', 0.75, 1), ('f105v', 32, 'poar', 'keeodaiin', 1.19, 1), ('f113v', 8, 'otar', 'toky', 1.89, 1), ('f113v', 10, 'aiin', 'kCey', 1.22, 1), ('f113v', 47, 'polaiin', 'kSeeol', 0.72, 1), ('f113v', 47, 'lkaiin', 'tair', 1.55, 1), ('f66r', 14, 'otalor', 'fCedyr', 2.26, 1), ('f58r', 2, 'Car', 'tal', 1.37, 1), ('f58r', 26, 'opydaiin', 'podaiir', 1.31, 1), ('f1r', 8, 'Cor', 'kos', 1.32, 1), ('f1r', 16, 'Sodan', 'kSy', 1.27, 1), ('f1r', 23, 'Sear', 'kaiin', 1.6, 1), ('f1r', 24, 'daiin', 'far', 1.63, 1), ('f76r', 35, 'opar', 'kolpy', 1.07, 1), ('f111r', 15, 'otedar', 'tar', 1.89, 1), ('f111r', 15, 'tar', 'pCdam', 1.34, 1), ('f111r', 16, 'Star', 'keedy', 1.19, 1), ('f111r', 21, 'ain', 'teey', 0.94, 1), ('f111r', 45, 'ain', 'keeey', 1.43, 1), ('f48v', 5, 'dain', 'tolkain', 2.2, 1)]
+  interaccion de horcas sin un folio: de (0.4266082280198775, 0.24646532192897436, 'f48v') a (0.5132260207237014, 0.30634790000309176, 'f113v')
+  solo seguros +0.38 [+0.19,+0.56] | distancia minima entre tintas, horca - o: tras y -0.48 [-0.55,-0.41] tras n,r -0.07 [-0.24,+0.10]
+
+== C. ¿es mas plana la escala en A que en B? media del estrechamiento frente a y|o
+   lang A: -0.15 [-0.24,-0.06]
+   lang B: -0.35 [-0.40,-0.30]
+   mano 1: -0.15 [-0.27,-0.02]
+   mano 2: -0.44 [-0.52,-0.36]
+   mano 3: -0.29 [-0.35,-0.23]
+   mano 5: -0.29 [-0.42,-0.19]
+   menos estrechamiento en A que en B (misma letra): +0.19 [+0.10,+0.30]
+
+== D. ¿coincide el mapa con las uniones que mas veces se escriben SIN espacio? 20 folios
+   sin espacio: {'k': '51% (91/180)', 't': '51% (54/105)', 's': '6% (3/47)', 'q': '1% (4/585)', 'r': '6% (2/35)', 'l': '1% (2/192)', 'p': '34% (12/35)', 'd': '11% (20/189)', 'a': '9% (3/34)', 'ckh': '6% (1/16)', 'cth': '0% (0/16)', 'sh': '16% (22/141)', 'ch': '9% (28/305)', 'y': '0% (0/40)', 'f': '11% (1/9)', 'o': '1% (4/460)'}
+   rho (hueco, sin espacio): -0.32 con 16 letras; sin k -0.18
+
+== E. dentro de la misma forma: a frente a o, ajustado por letra anterior y folio
+   a - o -0.28 [-0.32,-0.23] n 1563 | anchos del cuerpo a/o [1.08, 0.92]
+
+== F. o + l sola
+   [(('okeeo', 'dudoso'), 3), (('o', 'dudoso'), 2), (('Ceeo', 'dudoso'), 2), (('qo', 'dudoso'), 2), (('To', 'dudoso'), 1), (('okairo', 'seguro'), 1), (('o', 'seguro'), 1), (('okCeeo', 'seguro'), 1), (('Seo', 'dudoso'), 1), (('yCeo', 'dudoso'), 1), (('ykeSo', 'seguro'), 1), (('To', 'seguro'), 1), (('Co', 'dudoso'), 1), (('Co', 'seguro'), 1), (('oteo', 'dudoso'), 1), (('olCeeo', 'seguro'), 1), (('okalo', 'dudoso'), 1), (('poro', 'seguro'), 1), (('qokeo', 'seguro'), 1), (('sSeo', 'dudoso'), 1)]
+
+== G. rasgo alto a la izquierda: distancia minima entre tintas (euc) frente a x|o; tras n,r y tras y
+  tras y ktpf -0.48 [-0.55,-0.41] | l -0.54 [-0.61,-0.47] | q -0.30 [-0.35,-0.26] | d -0.25 [-0.33,-0.17] | a -0.27 [-0.43,-0.14] | ch -0.12 [-0.18,-0.06]
+  tras nr ktpf -0.07 [-0.24,+0.10] | l +0.01 [-0.19,+0.21] | q -0.09 [-0.17,-0.01] | d -0.11 [-0.22,+0.01] | a -0.25 [-0.30,-0.19] | ch -0.08 [-0.14,-0.02]

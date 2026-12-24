@@ -1,0 +1,94 @@
+== A: media ± desviacion entre textos
+                                       1 agrupacion  2a otro parr  2b otra cara  3a parejas r  3b trios rep  4a palabras   4b freno del  5 distancia   6 iguales fr   iguales / parecidas
+Piezas 8,80 (sin mensaje)               -0.00±0.17    -0.03±0.22     0.02±0.06    -0.00±0.10    -0.24±0.76     0.08±0.76     0.07±0.79    -0.00±0.02    -0.01±0.23    -0.01 / -0.00
+Celso                                    1.51±0.21     1.26±0.24     0.50±0.16     1.75±0.38     2.86±0.42     9.52±3.35     2.80±1.61     0.41±0.11     0.67±0.17    1.62 / 0.95
+Recetario s. XIV                         1.94±0.11     1.70±0.16     0.67±0.13     1.66±0.06     3.01±0.09    19.85±4.35     6.39±1.69     0.62±0.07     1.37±0.14    2.07 / 0.70
+Celso en bloques (Naibbe enc.)           0.07±0.14     0.09±0.22     0.06±0.09     0.45±0.09     0.61±0.64     0.03±1.17     0.11±0.56     0.01±0.02     0.07±0.17    0.08 / 0.00
+Recetario en bloques (Naibbe enc.)       0.06±0.12     0.07±0.12     0.06±0.08     0.45±0.09     0.94±0.52     0.45±1.16     0.48±0.63     0.01±0.03     0.06±0.15    0.07 / 0.01
+Celso en bloques (Naibbe orig.)          0.02±0.15     0.04±0.17    -0.00±0.09     0.41±0.12     0.37±0.92     0.14±0.80     0.15±0.58     0.00±0.03     0.04±0.15    0.02 / -0.02
+Celso en bloques, baraja por pagina      1.01±0.12     0.97±0.15     0.04±0.10     0.47±0.10     0.56±0.55     2.95±1.72     0.47±0.73     0.13±0.03     0.54±0.13    1.03 / 0.49
+Autocopia, memoria 45                    4.69±0.07     4.37±0.08     2.57±0.09     0.06±0.13    -0.09±0.27   162.45±18.52   18.80±1.93     2.63±0.03     2.30±0.11    4.71 / 2.41
+Autocopia, memoria 200                   2.55±0.11     2.43±0.13     1.61±0.07     0.43±0.05     0.01±0.28    20.94±4.54    25.25±1.27     1.39±0.05     1.67±0.10    2.58 / 0.91
+Autocopia, memoria 800                   1.05±0.14     0.98±0.16     0.77±0.09     0.93±0.05     0.49±0.11     1.30±1.40    25.04±2.51     0.52±0.03     0.62±0.16    1.07 / 0.45
+Timm, texto publicado (sin mensaje)      2.98±0.10     2.69±0.09     1.23±0.11     0.55±0.06    -0.13±0.44    50.63±7.63     9.24±2.52     1.11±0.04     1.43±0.09    3.13 / 1.70
+Piezas con habitos de pagina             0.83±0.13     0.72±0.13     0.11±0.08     0.01±0.10    -0.76±0.80     2.16±2.26    -0.10±0.51     0.13±0.02     0.35±0.16    0.92 / 0.56
+idem sobre texto sin habitos             0.31±0.15     0.33±0.17     0.00±0.07    -0.03±0.06    -0.53±0.63     0.37±0.87    -0.32±0.85     0.04±0.02     0.14±0.15    0.33 / 0.19
+Piezas por tercios de hojas              0.31±0.12     0.28±0.13     0.28±0.08    -0.01±0.11    -0.24±0.49     0.08±0.76     0.92±0.98     0.03±0.02     0.39±0.17    0.39 / 0.00
+Celso, 3 homofonos por palabra           1.16±0.21     1.01±0.20     0.34±0.13     1.38±0.73     1.29±1.10     4.30±2.41     1.37±0.91     0.21±0.07     0.27±0.13    1.24 / 0.98
+Celso, mitad de relleno                  0.73±0.14     0.68±0.19     0.23±0.08     0.05±0.11     0.38±0.68     3.95±1.71     1.22±0.82     0.13±0.04     0.88±0.18    0.90 / 0.03
+Celso, desordenado en la pagina          1.51±0.20     1.44±0.25     0.49±0.16    -0.21±0.09    -0.35±0.46     9.31±4.51     2.65±1.19     0.36±0.10     0.69±0.24    1.61 / 0.93
+bandas:
+   1 agrupacion en la pagina          Piezas -0.22 a 0.25 | suelo del texto con mensaje 1.14 | bloques -0.25 a 1.12
+   2a otro parrafo, misma pagina      Piezas -0.36 a 0.39 | suelo del texto con mensaje 0.98 | bloques -0.27 a 1.17
+   2b otra cara o folio del pliego    Piezas -0.08 a 0.11 | suelo del texto con mensaje 0.24 | bloques -0.16 a 0.26
+   3a parejas repetidas               Piezas -0.19 a 0.17 | suelo del texto con mensaje 1.50 | bloques 0.25 a 0.61
+   3b trios repetidos                 Piezas -1.98 a 0.99 | suelo del texto con mensaje 2.38 | bloques -1.13 a 1.77
+   4a palabras clave por 100 pag.     Piezas -0.84 a 1.99 | suelo del texto con mensaje 4.52 | bloques -0.78 a 5.30
+   4b freno del vocabulario %         Piezas -1.21 a 1.62 | suelo del texto con mensaje 0.63 | bloques -1.08 a 1.42
+   5 distancia entre repeticiones     Piezas -0.05 a 0.02 | suelo del texto con mensaje 0.24 | bloques -0.04 a 0.17
+   6 iguales frente a parecidas       Piezas -0.30 a 0.30 | suelo del texto con mensaje 0.45 | bloques -0.27 a 0.66
+regla sobre textos no usados para las bandas:
+   Piezas 8,80 (sin mensaje)              {'BLOQUES CORTOS': 1, 'INDISTINGUIBLE DEL GENERADOR': 11}
+   Celso                                  {'CONTENIDO DIRECTO': 7, 'AGRUPACION CON ORDEN DEBIL': 5}
+   Recetario s. XIV                       {'CONTENIDO DIRECTO': 12}
+   Celso en bloques (Naibbe enc.)         {'BLOQUES CORTOS': 12}
+   Recetario en bloques (Naibbe enc.)     {'BLOQUES CORTOS': 12}
+   Celso en bloques (Naibbe orig.)        {'BLOQUES CORTOS': 11, 'AGRUPACION CON ORDEN DEBIL': 1}
+   Celso en bloques, baraja por pagina    {'AGRUPACION CON ORDEN DEBIL': 12}
+   Autocopia, memoria 45                  {'HABITOS O MEMORIA LOCAL, SIN FRASES': 9, 'AGRUPACION CON ORDEN DEBIL': 3}
+   Autocopia, memoria 200                 {'AGRUPACION CON ORDEN DEBIL': 12}
+   Autocopia, memoria 800                 {'AGRUPACION CON ORDEN DEBIL': 12}
+   Timm, texto publicado (sin mensaje)    {'AGRUPACION CON ORDEN DEBIL': 12}
+   Piezas con habitos de pagina           {'HABITOS O MEMORIA LOCAL, SIN FRASES': 12}
+   idem sobre texto sin habitos           {'INDISTINGUIBLE DEL GENERADOR': 10, 'HABITOS O MEMORIA LOCAL, SIN FRASES': 2}
+   Piezas por tercios de hojas            {'INDISTINGUIBLE DEL GENERADOR': 7, 'HABITOS O MEMORIA LOCAL, SIN FRASES': 4, 'BLOQUES CORTOS': 1}
+   Celso, 3 homofonos por palabra         {'AGRUPACION CON ORDEN DEBIL': 11, 'CONTENIDO DIRECTO': 1}
+   Celso, mitad de relleno                {'HABITOS O MEMORIA LOCAL, SIN FRASES': 9, 'AGRUPACION CON ORDEN DEBIL': 3}
+   Celso, desordenado en la pagina        {'HABITOS O MEMORIA LOCAL, SIN FRASES': 12}
+== B: media ± desviacion entre textos
+                                       1 agrupacion  2a otro parr  2b otra cara  3a parejas r  3b trios rep  4a palabras   4b freno del  5 distancia   6 iguales fr   iguales / parecidas
+Piezas 8,80 (sin mensaje)               -0.00±0.05    -0.01±0.06    -0.00±0.03     0.01±0.04    -0.12±0.27    -1.07±3.60    -0.25±0.59    -0.00±0.01    -0.01±0.06    -0.01 / -0.00
+Celso                                    1.24±0.19     1.11±0.22     0.18±0.07     1.99±0.49     3.17±0.40    91.42±30.32    3.83±2.06     0.44±0.09     0.60±0.14    1.35 / 0.75
+Recetario s. XIV                         1.66±0.04     1.48±0.05     0.32±0.04     1.68±0.02     3.08±0.05   155.25±10.45    8.21±0.84     0.67±0.03     1.20±0.05    1.78 / 0.58
+Celso en bloques (Naibbe enc.)           0.07±0.07     0.06±0.07     0.01±0.03     0.60±0.06     1.06±0.36     3.45±4.96     0.18±0.65     0.01±0.02     0.07±0.08    0.07 / 0.00
+Recetario en bloques (Naibbe enc.)       0.08±0.05     0.08±0.06    -0.00±0.04     0.63±0.06     1.38±0.26     1.61±3.78     0.22±0.53     0.01±0.01     0.09±0.07    0.09 / 0.00
+Celso en bloques (Naibbe orig.)          0.03±0.06     0.03±0.07     0.02±0.04     0.54±0.06     0.89±0.44     1.47±4.41     0.14±0.47     0.00±0.02     0.04±0.07    0.04 / -0.00
+Celso en bloques, baraja por pagina      1.13±0.09     1.13±0.10    -0.01±0.08     0.60±0.06     1.04±0.28    54.60±10.41    1.22±1.02     0.24±0.02     0.65±0.09    1.16 / 0.51
+Autocopia, memoria 45                    4.86±0.09     4.65±0.09     1.73±0.11     0.21±0.07     0.22±0.10  1112.24±99.04   19.48±2.43     2.77±0.04     2.37±0.13    4.88 / 2.50
+Autocopia, memoria 200                   2.97±0.07     2.93±0.07     1.15±0.03     0.39±0.08     0.19±0.12   399.80±50.79   22.84±2.06     1.57±0.05     1.91±0.08    2.99 / 1.09
+Autocopia, memoria 800                   1.33±0.09     1.33±0.09     0.36±0.04     0.87±0.09     0.44±0.11    46.46±9.58    27.34±1.24     0.66±0.04     0.94±0.11    1.36 / 0.43
+Timm, texto publicado (sin mensaje)      2.58±0.03     2.34±0.02     0.42±0.04     0.64±0.03     0.19±0.14   359.48±11.57   10.83±0.94     1.10±0.02     1.31±0.03    2.70 / 1.39
+Piezas con habitos de pagina             0.73±0.05     0.73±0.04     0.23±0.03     0.02±0.04     0.02±0.28    21.63±5.33     0.40±0.38     0.17±0.02     0.31±0.07    0.79 / 0.48
+idem sobre texto sin habitos             0.17±0.06     0.17±0.06     0.03±0.03     0.03±0.07    -0.33±0.44     2.46±3.41    -0.13±0.49     0.04±0.01     0.08±0.08    0.18 / 0.10
+Piezas por tercios de hojas              0.37±0.06     0.37±0.07     0.36±0.03     0.02±0.05    -0.05±0.15     5.33±4.46     0.30±0.71     0.05±0.02     0.37±0.07    0.42 / 0.05
+Celso, 3 homofonos por palabra           0.96±0.17     0.84±0.17     0.13±0.06     1.59±0.43     2.53±0.48    57.53±15.94    1.93±1.59     0.28±0.07     0.20±0.08    1.03 / 0.84
+Celso, mitad de relleno                  0.60±0.12     0.55±0.13     0.13±0.05     0.46±0.32     1.08±0.85    32.68±10.76    1.41±1.67     0.16±0.04     0.75±0.16    0.79 / 0.04
+Celso, desordenado en la pagina          1.21±0.12     1.21±0.12     0.19±0.06    -0.03±0.07    -0.24±0.73    85.02±18.95    2.94±1.56     0.33±0.06     0.52±0.10    1.32 / 0.80
+bandas:
+   1 agrupacion en la pagina          Piezas -0.07 a 0.08 | suelo del texto con mensaje 0.98 | bloques -0.05 a 1.23
+   2a otro parrafo, misma pagina      Piezas -0.12 a 0.10 | suelo del texto con mensaje 0.81 | bloques -0.08 a 1.25
+   2b otra cara o folio del pliego    Piezas -0.05 a 0.06 | suelo del texto con mensaje 0.09 | bloques -0.12 a 0.10
+   3a parejas repetidas               Piezas -0.06 a 0.05 | suelo del texto con mensaje 1.48 | bloques 0.43 a 0.72
+   3b trios repetidos                 Piezas -0.52 a 0.21 | suelo del texto con mensaje 2.63 | bloques 0.16 a 1.70
+   4a palabras clave por 100 pag.     Piezas -5.87 a 6.62 | suelo del texto con mensaje 60.87 | bloques -5.37 a 69.71
+   4b freno del vocabulario %         Piezas -1.53 a 0.82 | suelo del texto con mensaje 1.75 | bloques -0.96 a 2.63
+   5 distancia entre repeticiones     Piezas -0.03 a 0.01 | suelo del texto con mensaje 0.29 | bloques -0.02 a 0.26
+   6 iguales frente a parecidas       Piezas -0.10 a 0.13 | suelo del texto con mensaje 0.40 | bloques -0.07 a 0.75
+regla sobre textos no usados para las bandas:
+   Piezas 8,80 (sin mensaje)              {'INDISTINGUIBLE DEL GENERADOR': 9, 'BLOQUES CORTOS': 2, 'AGRUPACION CON ORDEN DEBIL': 1}
+   Celso                                  {'CONTENIDO DIRECTO': 11, 'AGRUPACION CON ORDEN DEBIL': 1}
+   Recetario s. XIV                       {'CONTENIDO DIRECTO': 12}
+   Celso en bloques (Naibbe enc.)         {'AGRUPACION CON ORDEN DEBIL': 5, 'BLOQUES CORTOS': 7}
+   Recetario en bloques (Naibbe enc.)     {'BLOQUES CORTOS': 9, 'AGRUPACION CON ORDEN DEBIL': 3}
+   Celso en bloques (Naibbe orig.)        {'BLOQUES CORTOS': 10, 'AGRUPACION CON ORDEN DEBIL': 2}
+   Celso en bloques, baraja por pagina    {'AGRUPACION CON ORDEN DEBIL': 12}
+   Autocopia, memoria 45                  {'AGRUPACION CON ORDEN DEBIL': 12}
+   Autocopia, memoria 200                 {'AGRUPACION CON ORDEN DEBIL': 12}
+   Autocopia, memoria 800                 {'AGRUPACION CON ORDEN DEBIL': 12}
+   Timm, texto publicado (sin mensaje)    {'AGRUPACION CON ORDEN DEBIL': 12}
+   Piezas con habitos de pagina           {'HABITOS O MEMORIA LOCAL, SIN FRASES': 11, 'AGRUPACION CON ORDEN DEBIL': 1}
+   idem sobre texto sin habitos           {'AGRUPACION CON ORDEN DEBIL': 3, 'HABITOS O MEMORIA LOCAL, SIN FRASES': 7, 'INDISTINGUIBLE DEL GENERADOR': 2}
+   Piezas por tercios de hojas            {'HABITOS O MEMORIA LOCAL, SIN FRASES': 9, 'AGRUPACION CON ORDEN DEBIL': 3}
+   Celso, 3 homofonos por palabra         {'AGRUPACION CON ORDEN DEBIL': 7, 'CONTENIDO DIRECTO': 5}
+   Celso, mitad de relleno                {'AGRUPACION CON ORDEN DEBIL': 12}
+   Celso, desordenado en la pagina        {'HABITOS O MEMORIA LOCAL, SIN FRASES': 10, 'AGRUPACION CON ORDEN DEBIL': 2}

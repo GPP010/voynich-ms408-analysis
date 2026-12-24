@@ -1,0 +1,7 @@
+agua: kappa 1.00; Counter({'verde': 12, 'azul': 6, 'sin': 1}); clase «verde» frente al resto: 12 de 19; repartos dentro de pliego 432
+escena: kappa 0.90; Counter({'piscina': 12, 'tina': 3, 'tubos': 3}); clase «piscina» frente al resto: 12 de 18; repartos dentro de pliego 36
+   NO MEDIBLE, declarado antes del cruce
+ninfa, tina: kappa 1.00 en 297; 292 etiquetas que casan; clase menor 0.27; varia dentro de rueda y anillo 1
+ninfa, tocado: kappa 0.99 en 245; 239 etiquetas que casan; clase menor 0.21; varia dentro de rueda y anillo 38
+ninfa, vestida: kappa 1.00 en 291; 286 etiquetas que casan; clase menor 0.13; varia dentro de rueda y anillo 8
+rasgo elegido: tina

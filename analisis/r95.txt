@@ -1,0 +1,24 @@
+palabras de prueba 29240, nuevas 4874 (16.7 %), distintas 4560; por variedad {'A': 19.0, 'B': 15.4}
+
+                               masa que da a nuevas | todas: bits/palabra (perplejidad) | nuevas: bits/palabra, dado que es nueva | aciertos entre las 100, 300, 1000 mas probables (de 600, 1800, 6000)
+Piezas, todos los pares         17.5 % | 10.95 (1974) | 17.56 | 203 409 855
+Piezas parca                    18.1 % | 11.01 (2067) | 17.67 | 180 385 801
+Piezas sin pesos                17.9 % | 11.33 (2574) | 17.92 | 139 315 709
+Barajado + reglas                1.6 % | 12.50 (5797) | 26.18 | 83 144 244
+Barajado, un signo cambiado     65.1 % | 12.03 (4184) | 21.85 | 58 123 292
+Naibbe, todas las tablas        33.1 % | 13.69 (13192) | 24.50 | 92 195 426
+Naibbe, 20 cambios              33.5 % | 13.87 (14934) | 24.57 | 62 157 372
+Naibbe publicada                36.3 % | 14.22 (19141) | 24.77 | 36 105 282
+solo escape                            | 20.04 | 26.48 | distintas nuevas en las pruebas: 4560
+
+Duelos: ventaja en bits por palabra nueva y en aciertos entre 1000 (IC 95 %)
+  Piezas, todos los pares frente a Barajado + reglas: +8.62 (8.21 a 8.95) bits; +611 (346 a 501) aciertos -> GANA | todas las palabras +1.55 (1.40 a 1.70)
+  Piezas, todos los pares frente a Barajado, un signo cambiado: +4.29 (4.05 a 4.51) bits; +563 (312 a 469) aciertos -> GANA | todas las palabras +1.08 (1.02 a 1.15)
+  Piezas, todos los pares frente a Naibbe, todas las tablas: +6.94 (6.58 a 7.23) bits; +429 (243 a 354) aciertos -> GANA | todas las palabras +2.74 (2.59 a 2.89)
+  Piezas, todos los pares frente a Naibbe, 20 cambios: +7.01 (6.65 a 7.32) bits; +483 (279 a 397) aciertos -> GANA | todas las palabras +2.92 (2.77 a 3.06)
+  Piezas parca frente a Barajado + reglas: +8.51 (8.09 a 8.85) bits; +557 (310 a 466) aciertos -> GANA | todas las palabras +1.49 (1.32 a 1.64)
+  Piezas parca frente a Barajado, un signo cambiado: +4.19 (3.93 a 4.43) bits; +509 (274 a 435) aciertos -> GANA | todas las palabras +1.02 (0.95 a 1.08)
+  Piezas parca frente a Naibbe, todas las tablas: +6.84 (6.48 a 7.13) bits; +375 (204 a 314) aciertos -> GANA | todas las palabras +2.67 (2.52 a 2.83)
+  Piezas parca frente a Naibbe, 20 cambios: +6.91 (6.54 a 7.21) bits; +429 (241 a 358) aciertos -> GANA | todas las palabras +2.85 (2.70 a 3.01)
+  solo A: bits por palabra nueva {'Pt': 17.85, 'P20': 18.01, 'P0': 18.37, 'Vm': 25.28, 'V1': 21.62, 'Nt': 23.84, 'N20': 24.05, 'N0': 24.38} escape 25.52
+  solo B: bits por palabra nueva {'Pt': 17.37, 'P20': 17.44, 'P0': 17.61, 'Vm': 26.78, 'V1': 22.01, 'Nt': 24.94, 'N20': 24.92, 'N0': 25.02} escape 27.12

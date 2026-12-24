@@ -1,0 +1,6 @@
+fragmentos numerados en ZL3b 110 | asignados por mi 67 | en ambos 29 | distintos {}
+voynich.nu (sellado) | firmes (1.3138, 0.0101) | todas (0.4257, 0.069)
+ZL3b: f23r con #212 | firmes (0.7613, 0.051) | todas (0.2214, 0.1855)
+sin f23r | firmes (1.0802, 0.0409) | todas (0.2341, 0.1885)
+puesto de f23r con #212 28 de 85
+con todos los numerados: firmes 3 (1.3132, 0.01) | todas 15 (0.1037, 0.2559) | nuevas [('f13v', 133, ['opCor']), ('f17v', 94, ['tolsasy']), ('f36r', 225, ['sarol']), ('f51r', 80, ['oaro']), ('f90v2', 136, ['ykCoCdy']), ('f96v', 94, ['tolsasy']), ('f96v', 116, ['soCorFy'])]

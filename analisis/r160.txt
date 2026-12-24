@@ -1,0 +1,5 @@
+A E   orden Voynich +0.31 S1 +0.00 z +1.8 | parejas Voynich +0.34 S1 -0.06 z +2.1
+A L   orden Voynich -0.06 S1 +0.12 z -0.5 | parejas Voynich -0.40 S1 +0.14 z -1.7
+B H2  orden Voynich +0.81 S1 -0.08 z +1.8 | parejas Voynich +0.36 S1 -0.04 z +0.8
+B B2  orden Voynich +0.05 S1 -0.03 z +0.4 | parejas Voynich +0.17 S1 -0.12 z +1.8
+B S3  orden Voynich +0.35 S1 -0.05 z +1.9 | parejas Voynich +0.49 S1 -0.04 z +3.1

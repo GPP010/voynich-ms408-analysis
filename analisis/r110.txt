@@ -1,0 +1,42 @@
+
+== todo: 4582 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.15 (0.98 a 1.29) | 1.06 (0.91 a 1.24) | 0.89 (0.71 a 1.08) | 0.56 (0.47 a 0.74) | pendiente -0.66 (-0.88 a -0.34)
+   limpio   1.10 (0.90 a 1.30) | 1.16 (1.06 a 1.28) | 0.98 (0.82 a 1.19) | 0.61 (0.52 a 0.74) | pendiente -0.66 (-0.88 a -0.37)
+   soltura  0.94 (0.81 a 1.10) | 0.92 (0.76 a 1.06) | 1.00 (0.90 a 1.11) | pendiente 0.66 (-0.80 a 2.49)
+   muy ancho/estrecho 0.54 (0.43 a 0.70) | ancho segun preferencia de la pareja -0.072 (-0.099 a -0.047) sin yo -0.068 sin ra -0.078 | varianza 0.123
+   VEREDICTO: CAIDA CON EL HUECO | CAUSA SIN DECIDIR 
+
+== A: 1212 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.19 (1.04 a 1.25) | 0.80 (0.68 a 1.21) | 0.79 (0.50 a 1.45) | 0.57 (0.44 a 1.26) | pendiente -0.62 (-0.81 a 0.47)
+   limpio   1.10 (0.82 a 1.22) | 0.86 (0.68 a 1.03) | 0.80 (0.55 a 1.64) | 0.73 (0.56 a 1.50) | pendiente -0.39 (-0.71 a 1.02)
+   soltura  0.79 (0.61 a 1.44) | 0.86 (0.66 a 1.13) | 0.94 (0.72 a 1.53) | pendiente 1.86 (-5.65 a 8.22)
+   muy ancho/estrecho 0.67 (0.45 a 2.26) | ancho segun preferencia de la pareja -0.046 (-0.082 a -0.008) sin rs -0.040 sin sa -0.056 | varianza 0.120
+   VEREDICTO: NO CONCLUYENTE | CAUSA SIN DECIDIR (solo informa)
+
+== B: 3370 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.13 (0.93 a 1.29) | 1.15 (0.97 a 1.36) | 0.92 (0.71 a 1.17) | 0.56 (0.43 a 0.76) | pendiente -0.68 (-0.97 a -0.31)
+   limpio   1.15 (0.87 a 1.48) | 1.18 (1.08 a 1.37) | 1.05 (0.84 a 1.27) | 0.59 (0.50 a 0.73) | pendiente -0.74 (-1.07 a -0.40)
+   soltura  0.97 (0.80 a 1.12) | 0.92 (0.76 a 1.08) | 1.05 (0.91 a 1.15) | pendiente 0.93 (-0.34 a 1.83)
+   muy ancho/estrecho 0.50 (0.38 a 0.68) | ancho segun preferencia de la pareja -0.081 (-0.110 a -0.054) sin yo -0.076 sin ya -0.087 | varianza 0.122
+   VEREDICTO: CAIDA CON EL HUECO | LA DISTANCIA NO ACTUA (solo informa)
+
+== mano 2: 1106 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.21 (0.58 a 2.11) | 1.54 (1.41 a 1.86) | 1.29 (0.06 a 1.51) | 0.68 (0.48 a 1.48) | pendiente -0.70 (-1.09 a 0.42)
+   limpio   1.42 (1.13 a 2.07) | 1.44 (1.27 a 1.83) | 1.31 (0.96 a 1.46) | 0.77 (0.65 a 1.08) | pendiente -0.83 (-1.04 a -0.59)
+   soltura  1.30 (1.16 a 1.82) | 1.11 (1.00 a 1.46) | 1.16 (0.39 a 1.92) | pendiente -1.09 (-8.93 a 1.24)
+   muy ancho/estrecho 0.52 (0.49 a 0.65) | ancho segun preferencia de la pareja -0.113 (-0.184 a -0.054) sin nr -0.092 sin rd -0.126 | varianza 0.137
+   VEREDICTO: CAIDA CON EL HUECO | CAUSA SIN DECIDIR (solo informa)
+
+== mano 3: 2515 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.18 (0.94 a 1.35) | 0.96 (0.83 a 1.06) | 0.82 (0.73 a 0.89) | 0.51 (0.38 a 0.75) | pendiente -0.73 (-1.04 a -0.43)
+   limpio   1.11 (0.85 a 1.39) | 1.03 (0.90 a 1.14) | 0.91 (0.78 a 0.99) | 0.57 (0.45 a 0.82) | pendiente -0.68 (-1.04 a -0.29)
+   soltura  0.84 (0.75 a 0.91) | 0.89 (0.73 a 1.03) | 0.94 (0.82 a 1.02) | pendiente 1.06 (-0.01 a 2.19)
+   muy ancho/estrecho 0.51 (0.38 a 0.76) | ancho segun preferencia de la pareja -0.073 (-0.103 a -0.044) sin rq -0.068 sin ra -0.080 | varianza 0.118
+   VEREDICTO: CAIDA CON EL HUECO | LA DISTANCIA NO ACTUA (solo informa)
+
+== con dudosos: 5012 espacios. Fuerza por tramo (estrecho, medio, ancho, muy ancho; soltura: renglon apretado, medio, suelto)
+   bruto    1.22 (1.14 a 1.32) | 1.14 (0.98 a 1.29) | 0.90 (0.72 a 1.11) | 0.59 (0.47 a 0.76) | pendiente -0.68 (-0.85 a -0.44)
+   limpio   1.23 (1.05 a 1.45) | 1.19 (1.09 a 1.32) | 1.09 (0.96 a 1.28) | 0.61 (0.53 a 0.74) | pendiente -0.75 (-0.99 a -0.52)
+   soltura  0.99 (0.90 a 1.13) | 1.00 (0.88 a 1.15) | 1.05 (0.94 a 1.20) | pendiente 0.57 (-0.94 a 1.98)
+   muy ancho/estrecho 0.49 (0.41 a 0.61) | ancho segun preferencia de la pareja -0.085 (-0.114 a -0.059) sin rs -0.081 sin ra -0.092 | varianza 0.136
+   VEREDICTO: CAIDA CON EL HUECO | CAUSA SIN DECIDIR (solo informa)

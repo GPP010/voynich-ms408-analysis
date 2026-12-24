@@ -1,0 +1,23 @@
+caida de -am al cierre, Bot2 -> Balnearia (log):
+  menos palabras en a+consonante en general: -0.19 (-0.33 a -0.05); parte 0.17 (0.04 a 0.33)
+  dejan de concentrarse al cierre: -0.35 (-0.55 a -0.14); parte 0.32 (0.14 a 0.48)
+  menos -m entre ellas: -0.58 (-0.86 a -0.30); parte 0.52 (0.35 a 0.65)
+  total: -1.12
+hojas de busqueda ['M1', 'M3', 'M5'] de comprobacion ['M2', 'M4']
+  -ly: exceso al cierre frente a Bot. B, busqueda +9.8 puntos; comprobacion +5.8; cierre/interior Baln 8.9/0.6 Bot2 1.2/1.2 Rec 3.2/0.3 f58 10.0/8.1 O-S 2.6/0.8 A-G 1.3/0.8
+  -dy: exceso al cierre frente a Bot. B, busqueda +4.4 puntos; comprobacion +7.3; cierre/interior Baln 23.7/30.9 Bot2 14.9/27.6 Rec 16.1/20.9 f58 8.8/5.8 O-S 12.2/9.0 A-G 11.7/4.9
+  -ar: exceso al cierre frente a Bot. B, busqueda +4.1 puntos; comprobacion +6.3; cierre/interior Baln 3.5/5.4 Bot2 4.8/11.6 Rec 3.9/8.4 f58 10.0/14.7 O-S 6.0/3.3 A-G 4.5/4.0
+  -or: exceso al cierre frente a Bot. B, busqueda +4.0 puntos; comprobacion +4.4; cierre/interior Baln 4.6/3.3 Bot2 2.0/4.9 Rec 2.2/3.1 f58 0.0/5.8 O-S 2.6/9.7 A-G 3.0/10.7
+  -Cy: exceso al cierre frente a Bot. B, busqueda +2.4 puntos; comprobacion +1.2; cierre/interior Baln 1.8/0.8 Bot2 0.8/1.7 Rec 1.5/1.4 f58 2.5/2.0 O-S 0.9/1.1 A-G 2.7/7.4
+  -ol: exceso al cierre frente a Bot. B, busqueda +2.1 puntos; comprobacion -2.4; cierre/interior Baln 9.0/10.6 Bot2 2.4/4.3 Rec 3.2/5.7 f58 1.2/6.6 O-S 6.8/20.6 A-G 3.7/15.0
+  -am: exceso al cierre frente a Bot. B, busqueda -10.0 puntos; comprobacion -13.3; cierre/interior Baln 6.1/0.0 Bot2 18.9/1.5 Rec 19.7/0.5 f58 21.2/2.5 O-S 8.5/0.7 A-G 5.6/0.9
+  -in: exceso al cierre frente a Bot. B, busqueda -9.8 puntos; comprobacion -7.6; cierre/interior Baln 7.6/14.2 Bot2 16.1/13.7 Rec 12.0/19.7 f58 1.2/10.7 O-S 15.3/11.2 A-G 21.6/15.3
+  -ey: exceso al cierre frente a Bot. B, busqueda -8.0 puntos; comprobacion -5.9; cierre/interior Baln 5.1/13.1 Bot2 4.8/5.6 Rec 3.7/14.5 f58 3.8/8.0 O-S 5.4/15.0 A-G 2.0/7.6
+l(d)y al cierre / interior por pagina de Balnearia: f75r:8/46 f75v:10/37 f84r:6/34 f84v:8/41 f76r:4/47 f76v:2/40 f83r:5/49 f83v:4/30 f77r:3/39 f77v:3/37 f82r:2/32 f82v:6/33 f78r:4/39 f78v:2/32 f81r:7/31 f81v:4/27 f79r:6/44 f79v:3/42 f80r:4/42 f80v:8/43
+  Baln: -ly/-ldy cierre 12.9 % interior 1.1 %; -m + -l(d)y cierre 20.7
+  Bot2: -ly/-ldy cierre 2.4 % interior 2.2 %; -m + -l(d)y cierre 23.3
+  Rec: -ly/-ldy cierre 4.9 % interior 0.4 %; -m + -l(d)y cierre 28.6
+  Q2: -ly/-ldy cierre 8.2 % interior 1.0 %; -m + -l(d)y cierre 27.9
+  N1: -ly/-ldy cierre 2.8 % interior 0.3 %; -m + -l(d)y cierre 31.5
+  A-G: -ly/-ldy cierre 3.1 % interior 1.4 %; -m + -l(d)y cierre 12.5
+longitud media de la ultima palabra: Baln -l(d)y 3.8, otras 4.3

@@ -1,0 +1,9 @@
+== A cadenas de 2, 3, 4 y 5 o mas palabras iguales o a un signo; vistas / esperadas (240 barajas)
+   2: 182/157.9 (138 a 180) | 3: 10/7.5 (3 a 13) | 4: 0/0.5 (0 a 2) | 5+: 0/0.1 (0 a 1) | parejas que caen en cadenas de 3 o mas: 10 %
+   E []
+   L []
+== B cadenas de 2, 3, 4 y 5 o mas palabras iguales o a un signo; vistas / esperadas (240 barajas)
+   2: 483/416.8 (382 a 458) | 3: 36/24.6 (16 a 34) | 4: 5/1.7 (0 a 5) | 5+: 1/0.1 (0 a 1) | parejas que caen en cadenas de 3 o mas: 16 %
+   B2 ['qokeedy qokeedy qokedy qokedy qokeedy', 'otedy okedy okedy qokedy']
+   H2 ['okedy okedy qokedy qokeedy']
+   S3 ['olan otan otain otain', 'okeey qokeey qokeedy qokeey', 'olkedy okedy okeey okeedy']

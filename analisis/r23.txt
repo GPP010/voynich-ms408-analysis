@@ -1,0 +1,47 @@
+uniones Counter({'intra': 8413, 'otro': 1249, 'firme': 624, 'debil': 222, None: 60}) sin medida por categoria Counter({'intra': 109, 'firme': 5, 'otro': 4})
+intra de referencia por par {'la': 42, 'lk': 83, 'ol': 305, 'ra': 39, 'sa': 35} por signo derecho {'C': 233, 'S': 81, 'a': 786, 'k': 557, 'l': 589, 'o': 888, 'q': 1}
+PRINCIPAL Dmin                               n 205/592 intra 0.18 debil 0.95 firme 1.24 | Dd 0.58 [0.52,0.64] Df 1.11 [1.09,1.16] | I 0.52 [0.46,0.57] NO CONCLUYENTE
+control remates Dnuc                         n 205/587 intra 0.37 debil 1.16 firme 1.36 | Dd 0.58 [0.52,0.64] Df 1.04 [1.01,1.12] | I 0.56 [0.49,0.61] NO CONCLUYENTE
+secundaria G                                 n 205/596 intra 0.14 debil 0.81 firme 1.18 | Dd 0.57 [0.51,0.62] Df 1.08 [1.05,1.12] | I 0.52 [0.47,0.58] NO CONCLUYENTE
+--- sensibilidad (Dmin)
+normalizado por altura                       n 205/592 intra 0.25 debil 1.38 firme 1.78 | Dd 0.85 [0.76,0.94] Df 1.60 [1.56,1.67] | I 0.53 [0.47,0.58] NO CONCLUYENTE
+IC por folios enteros                        n 205/592 intra 0.18 debil 0.95 firme 1.24 | Dd 0.58 [0.47,0.67] Df 1.11 [1.06,1.18] | I 0.52 [0.40,0.61] NO CONCLUYENTE
+Dnuc, IC por folios                          n 205/587 intra 0.37 debil 1.16 firme 1.36 | Dd 0.58 [0.49,0.66] Df 1.04 [0.97,1.14] | I 0.56 [0.44,0.65] NO CONCLUYENTE
+misma vara (signo derecho) en ambos          n 205/592 intra 0.18 debil 0.95 firme 1.24 | Dd 0.74 [0.68,0.79] Df 1.11 [1.08,1.16] | I 0.66 [0.61,0.71] INTERMEDIA
+sin espacios dudosos                         n 146/588 intra 0.18 debil 1.07 firme 1.25 | Dd 0.69 [0.62,0.76] Df 1.12 [1.09,1.17] | I 0.62 [0.55,0.68] INTERMEDIA
+solo dudosos en debil                        n  59/592 intra 0.18 debil 0.65 firme 1.24 | Dd 0.30 [0.24,0.35] Df 1.11 [1.08,1.16] | I 0.27 [0.22,0.31] ACCIDENTAL
+Currier A                                    n  55/113 intra 0.15 debil 0.85 firme 1.20 | Dd 0.46 [0.33,0.62] Df 1.09 [1.03,1.18] | I 0.42 [0.30,0.55] NO CONCLUYENTE
+Currier B                                    n 150/479 intra 0.18 debil 0.99 firme 1.25 | Dd 0.61 [0.55,0.69] Df 1.14 [1.10,1.18] | I 0.54 [0.48,0.60] NO CONCLUYENTE
+mano 3 en A (58v)                            n  37/ 82 intra 0.12 debil 0.84 firme 1.23 | Dd 0.48 [0.36,0.77] Df 1.16 [1.08,1.28] | I 0.42 [0.31,0.66] NO CONCLUYENTE
+mano 3 en B (105v,113v)                      n 110/253 intra 0.20 debil 1.01 firme 1.23 | Dd 0.65 [0.56,0.73] Df 1.08 [1.01,1.14] | I 0.60 [0.52,0.68] INTERMEDIA
+sin f1v                                      n 195/588 intra 0.17 debil 0.96 firme 1.24 | Dd 0.58 [0.51,0.66] Df 1.12 [1.09,1.17] | I 0.52 [0.45,0.57] NO CONCLUYENTE
+sin f99r                                     n 197/565 intra 0.18 debil 0.95 firme 1.25 | Dd 0.58 [0.52,0.66] Df 1.12 [1.09,1.17] | I 0.52 [0.46,0.58] NO CONCLUYENTE
+sin f58v                                     n 168/510 intra 0.19 debil 0.98 firme 1.24 | Dd 0.60 [0.54,0.66] Df 1.13 [1.09,1.16] | I 0.53 [0.48,0.59] NO CONCLUYENTE
+sin f39v                                     n 193/563 intra 0.17 debil 0.95 firme 1.24 | Dd 0.57 [0.51,0.64] Df 1.11 [1.08,1.17] | I 0.51 [0.46,0.57] NO CONCLUYENTE
+sin f76v                                     n 190/447 intra 0.18 debil 0.95 firme 1.21 | Dd 0.59 [0.53,0.65] Df 1.08 [1.05,1.13] | I 0.55 [0.49,0.60] NO CONCLUYENTE
+sin f105v                                    n 150/487 intra 0.17 debil 0.91 firme 1.25 | Dd 0.52 [0.45,0.60] Df 1.12 [1.09,1.18] | I 0.46 [0.39,0.52] NO CONCLUYENTE
+sin f113v                                    n 150/444 intra 0.17 debil 0.95 firme 1.24 | Dd 0.58 [0.51,0.66] Df 1.13 [1.09,1.18] | I 0.52 [0.44,0.58] NO CONCLUYENTE
+sin f66r                                     n 192/540 intra 0.18 debil 0.96 firme 1.26 | Dd 0.58 [0.51,0.65] Df 1.12 [1.09,1.18] | I 0.52 [0.46,0.58] NO CONCLUYENTE
+solo par la                                  n  16/592 intra 0.18 debil 0.84 firme 1.24 | Dd 0.60 [0.38,0.81] Df 1.11 [1.08,1.16] | I 0.53 [0.35,0.72] NO CONCLUYENTE
+solo par lk                                  n  36/592 intra 0.18 debil 0.82 firme 1.24 | Dd 0.45 [0.32,0.55] Df 1.11 [1.08,1.16] | I 0.40 [0.29,0.48] ACCIDENTAL
+solo par ol                                  n  21/592 intra 0.18 debil 0.73 firme 1.24 | Dd 0.51 [0.41,0.61] Df 1.11 [1.08,1.16] | I 0.46 [0.37,0.55] NO CONCLUYENTE
+solo par ra                                  n 113/592 intra 0.18 debil 1.04 firme 1.24 | Dd 0.65 [0.56,0.74] Df 1.11 [1.09,1.16] | I 0.58 [0.50,0.67] NO CONCLUYENTE
+solo par sa                                  n  19/592 intra 0.18 debil 1.00 firme 1.24 | Dd 0.47 [0.24,0.69] Df 1.11 [1.08,1.16] | I 0.42 [0.21,0.60] NO CONCLUYENTE
+umbral 0.51: intra por encima 2.3%, firme por debajo 1.7%, debil por debajo 7.8%
+intra 7955 sd 0.467 cuantiles 5,25,50,75,95 [0.   0.   0.13 0.24 0.42]
+debil 205 sd 0.368 cuantiles 5,25,50,75,95 [0.47 0.7  0.88 1.13 1.69]
+firme 592 sd 0.364 cuantiles 5,25,50,75,95 [0.68 1.01 1.22 1.48 1.84]
+AUC debil>intra 0.985 firme>debil 0.73 firme>intra 0.99
+--- todos los pares debiles, con y sin espacio transcrito
+la seguro 11: 0.97±0.35 dudoso 5: 0.55±0.18 sin espacio 42: 0.24±0.15 | AUC espacio>sin 0.951
+lk seguro 24: 0.89±0.16 dudoso 12: 0.67±0.11 sin espacio 83: 0.37±0.44 | AUC espacio>sin 0.973
+ol seguro 10: 0.88±0.26 dudoso 11: 0.59±0.09 sin espacio 305: 0.22±0.14 | AUC espacio>sin 0.988
+ra seguro 86: 1.15±0.37 dudoso 27: 0.69±0.18 sin espacio 39: 0.39±0.20 | AUC espacio>sin 0.958
+sa seguro 15: 1.11±0.42 dudoso 4: 0.60±0.15 sin espacio 35: 0.53±0.31 | AUC espacio>sin 0.842
+* seguro 146: 1.07±0.36 dudoso 59: 0.65±0.16 sin espacio 504: 0.28±0.25 | AUC espacio>sin 0.966
+histograma conjunto [79, 84, 149, 98, 60, 37, 36, 34, 34, 21, 15, 13, 7, 13, 5, 8, 5, 5, 2, 2]
+histograma y/n + o,q,ch,sh [3, 3, 7, 8, 13, 15, 15, 26, 50, 58, 80, 80, 80, 89, 56, 67, 35, 29, 15, 11]
+--- aiin/daiin
+Dmin (a) aiin tras r,s n=43 bruto 1.05 incr 0.63 | (b) daiin tras y n=19 bruto 1.32 incr 1.19 (intra antes de d n=563, yd n=4) | dif -0.56 [-0.80,-0.29] sd 0.45 min detectable 80% 0.35 (0.77 sd); dif en sd -1.23
+Dnuc (a) aiin tras r,s n=43 bruto 1.29 incr 0.63 | (b) daiin tras y n=19 bruto 1.43 incr 1.05 (intra antes de d n=563, yd n=4) | dif -0.42 [-0.66,-0.17] sd 0.44 min detectable 80% 0.34 (0.77 sd); dif en sd -0.95
+(c) sangria daiin inicial n=17 0.28, resto n=219 -0.02, dif [0.05,0.53] anchos de signo

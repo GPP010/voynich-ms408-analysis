@@ -1,0 +1,24 @@
+== paginas: palabras compartidas (peso -ln frecuencia), menos paginas al azar del mismo bloque y mano, descontado el parecido de signos
+  firmes  7 parejas: efecto -10.30 (azar ±4.84), p = 0.9780
+  todas   27 parejas: efecto -1.07 (azar ±2.89), p = 0.6448
+== rotulo del fragmento frente al texto de la pagina de Botanica
+  firmes  3 rotulos: efecto 1.32, p = 0.0093
+  todas   8 rotulos: efecto 0.43, p = 0.0666
+VEREDICTO: PARECIDO DE CONTENIDO en rotulos firmes
+  cota firmes: % de simulaciones con k palabras por planta que quedan por debajo de lo visto: {0: 2, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0}
+  cota todas: % de simulaciones con k palabras por planta que quedan por debajo de lo visto: {0: 28, 1: 2, 2: 0, 3: 0, 4: 0, 5: 0}
+== informan
+  firmes: con palabras a un signo p = 0.840 | sin descontar signos p = 0.994 | solo el mismo cuaderno p = 0.947
+  todas: con palabras a un signo p = 0.173 | sin descontar signos p = 0.637 | solo el mismo cuaderno p = 0.747
+  firmes, quitando cada pareja: p {'f1v': 0.948, 'f18v': 0.975, 'f19r': 0.98, 'f23r': 0.897, 'f32v': 0.996, 'f37v': 0.971, 'f47v': 0.958}
+  puesto de cada pareja entre las paginas de su bloque (1 = la mas parecida): {'f1v-f102r1': '80 de 85', 'f18v-f102r2': '72 de 85', 'f19r-f102v1': '51 de 85', 'f23r-f102r2': '83 de 85', 'f32v-f102r2': '7 de 85', 'f37v-f102r1': '71 de 85', 'f47v-f102r2': '75 de 85'}
+  rotulos firmes, puesto: {"f18v-212 ['koldarod']": '9', "f19r-240 ['loralody']": '2', "f23r-213 ['odalydary']": '5'}
+  rotulos dudosos, puesto: {"f10v-50 ['okam']": '77 de 85', "f24r-56 ['dykaran']": '76 de 85', "f30r-28 ['otorain']": '9 de 85', "f35v-35 ['saloiinSeol']": '63 de 85', "f44r-95 ['otoldy']": '67 de 85'}
+  f1v-f102r1: comparten []
+  f18v-f102r2: comparten []
+  f19r-f102v1: comparten [('os', 12)]
+  f23r-f102r2: comparten []
+  f32v-f102r2: comparten [('da', 7), ('CKy', 15)]
+  f37v-f102r1: comparten [('sol', 19)]
+  f47v-f102r2: comparten [('ody', 11)]
+  f48r y f48v (B, mano 5), rotulo frente a las paginas de Botanica de esa mano: {61: {'f41r': 0.0, 'f41v': 0.1, 'f48r': 0.0, 'f48v': 0.0, 'f57r': 0.0, 'f66v': 1.7}, 54: {'f41r': 0.0, 'f41v': 0.1, 'f48r': 1.0, 'f48v': 0.0, 'f57r': 1.0, 'f66v': 0.8}} {61: ['daseky'], 54: ['Cokam']}

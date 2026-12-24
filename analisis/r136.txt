@@ -1,0 +1,23 @@
+== A todas las palabras, 320 barajas dentro de pagina y sitio
+  iguales               seguidas, mismo renglon        vistas 86, esperadas 76.2 (61 a 92), razon 1.13
+  iguales               una en medio, mismo renglon    vistas 70, esperadas 57.6 (43 a 73), razon 1.21
+  iguales               seguidas, cruzan el salto      vistas 2, esperadas 6.0 (2 a 11), razon 0.33
+  iguales               una en medio, cruzan el salto  vistas 17, esperadas 17.2 (10 a 24), razon 0.99
+  iguales: 1-2 dentro 156/134 = 1.17; salto 19/23 = 0.82; barajas con tan pocas al salto 20.9 %, con tantas dentro 2.2 %
+  parecidas a un signo  seguidas, mismo renglon        vistas 116, esperadas 98.8 (81 a 120), razon 1.17
+  parecidas a un signo  una en medio, mismo renglon    vistas 76, esperadas 77.9 (61 a 94), razon 0.98
+  parecidas a un signo  seguidas, cruzan el salto      vistas 19, esperadas 12.8 (7 a 20), razon 1.49
+  parecidas a un signo  una en medio, cruzan el salto  vistas 29, esperadas 26.3 (17 a 35), razon 1.10
+  parecidas a un signo: 1-2 dentro 192/177 = 1.09; salto 48/39 = 1.23; barajas con tan pocas al salto 92.2 %, con tantas dentro 15.9 %
+== B todas las palabras, 320 barajas dentro de pagina y sitio
+  iguales               seguidas, mismo renglon        vistas 156, esperadas 131.2 (112 a 154), razon 1.19
+  iguales               una en medio, mismo renglon    vistas 173, esperadas 109.8 (89 a 130), razon 1.58
+  iguales               seguidas, cruzan el salto      vistas 4, esperadas 3.6 (0 a 7), razon 1.12
+  iguales               una en medio, cruzan el salto  vistas 15, esperadas 14.6 (8 a 22), razon 1.03
+  iguales: 1-2 dentro 329/241 = 1.36; salto 19/18 = 1.05; barajas con tan pocas al salto 64.1 %, con tantas dentro 0.0 %
+  parecidas a un signo  seguidas, mismo renglon        vistas 418, esperadas 339.7 (311 a 377), razon 1.23
+  parecidas a un signo  una en medio, mismo renglon    vistas 379, esperadas 287.9 (257 a 319), razon 1.32
+  parecidas a un signo  seguidas, cruzan el salto      vistas 18, esperadas 14.3 (7 a 21), razon 1.26
+  parecidas a un signo  una en medio, cruzan el salto  vistas 46, esperadas 46.3 (32 a 60), razon 0.99
+  parecidas a un signo: 1-2 dentro 797/628 = 1.27; salto 64/61 = 1.06; barajas con tan pocas al salto 69.4 %, con tantas dentro 0.0 %
+rotulos firmes, azar en el mismo cuaderno: (1.2103185115386146, 0.041447927603619816, 3) paginas del cuaderno C 16 | puesto en el cuaderno {'f18v': 2, 'f19r': 1, 'f23r': 2}

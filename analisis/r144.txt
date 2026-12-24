@@ -1,0 +1,10 @@
+9 pruebas locales (libro entero; cada mitad, escrita sin haberla visto)
+  S1, sin mensaje                total 8.27 | 1.00 0.88 0.67 1.00 0.88 1.00 1.00 1.00 0.85 | textos sueltos 8.12 (7.52 a 8.43)
+     sin nota entera: {('A', 'ini'): (0.055, 0.076), ('B', 'esp'): (79.903, 84.298), ('B', 'uni'): (0.194, 0.22), ('B', 'cierre'): (4.105, 5.117)}
+  S2, con mensaje                total 6.58 | 1.00 0.88 0.00 1.00 0.50 1.00 0.75 0.50 0.95 | textos sueltos 6.61 (5.92 a 7.17)
+     sin nota entera: {('A', 'ini'): (0.024, 0.076), ('A', 'ren'): (0.021, 0.043), ('B', 'esp'): (80.858, 84.298), ('B', 'uni'): (0.096, 0.22), ('B', 'ini'): (0.038, 0.123), ('B', 'ren'): (0.035, 0.056), ('B', 'cierre'): (3.151, 5.117), ('B', 'sec'): (0.15, 0.299)}
+  S1 sin memoria                 total 8.21 | 1.00 0.88 0.83 0.75 0.88 1.00 1.00 1.00 0.88 | textos sueltos 8.13 (7.77 a 8.41)
+     sin nota entera: {('A', 'ini'): (0.055, 0.076), ('A', 'proh'): (0.484, 0.454), ('B', 'esp'): (79.617, 84.298), ('B', 'cierre'): (4.218, 5.117)}
+  S1 sin costumbres de pagina    total 8.64 | 1.00 1.00 0.67 1.00 1.00 1.00 1.00 1.00 0.97 | textos sueltos 8.49 (8.14 a 8.68)
+     sin nota entera: {('A', 'ini'): (0.055, 0.076), ('B', 'uni'): (0.196, 0.22)}
+  S1 menos S2 +1.83; S1 gana en el 100 % de 200 remuestreos del Voynich, S2 en el 0 %

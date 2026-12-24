@@ -1,0 +1,10 @@
+1. Otros repartos de hojas, sin marcas de margen: entre renglones
+   reparto 1: -0.03 (-0.13 a 0.07), dentro 1.01
+   reparto 2: -0.01 (-0.12 a 0.11), dentro 1.00
+   reparto 3: -0.01 (-0.10 a 0.11), dentro 1.01
+2. ¿Falta el enlace en cualquier borde? Parejas del borde DENTRO del renglon
+   todo dentro 1.00 (0.93 a 1.07) n=26479 | primera > segunda 1.05 (0.90 a 1.22) n=3414 | penultima > ultima 1.03 (0.82 a 1.22) n=3079 | entre renglones largos -0.01 (-0.14 a 0.12) n=2139 | ultima > segunda del siguiente -0.01 (-0.13 a 0.12) n=2474 | entre renglones cortos 0.13 (-0.14 a 0.54) n=343
+   A dentro 0.91 (0.82 a 1.01) n=8001 | primera > segunda 1.01 (0.81 a 1.24) n=1255 | penultima > ultima 0.93 (0.71 a 1.18) n=1058 | entre renglones largos 0.13 (-0.05 a 0.41) n=818 | ultima > segunda del siguiente 0.12 (-0.10 a 0.37) n=1082 | entre renglones cortos 0.18 (-0.27 a 0.70) n=264
+   B dentro 1.03 (0.95 a 1.13) n=18478 | primera > segunda 1.07 (0.87 a 1.28) n=2159 | penultima > ultima 1.07 (0.86 a 1.30) n=2021 | entre renglones largos -0.05 (-0.16 a 0.11) n=1321 | ultima > segunda del siguiente -0.05 (-0.18 a 0.08) n=1392 | entre renglones cortos 0.06 (-0.36 a 0.76) n=79
+3. De parrafo a parrafo en la misma pagina, y comienzo sin apertura
+4. Con espacio dudoso el enlace es mas fuerte: ¿por ser parejas raras? Fuerza con tabla aprendida solo en espacios firmes ya; numero 18478

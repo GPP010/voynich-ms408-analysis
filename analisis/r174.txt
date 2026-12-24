@@ -1,0 +1,2 @@
+exploratoria, ninfa: tocado: p 0.28980; palabras +0.97, piezas -0.11 desviaciones | clases Counter({0: 188, 1: 51}) | DESCARTADA AL NIVEL MEDIDO
+    {'sin f70v2': 0.207, 'sin f70v1': 0.3751, 'sin f71r': 0.3855, 'sin f71v': 0.391, 'sin f72r1': 0.2761, 'sin f72r2': 0.3063, 'sin f72r3': 0.3968, 'sin f72v3': 0.2876, 'sin f72v2': 0.3167, 'sin f72v1': 0.1797, 'sin f73r': 0.2226, 'sin f73v': 0.3187, 'sin ed ni -ly': 0.3093}
