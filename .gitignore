@@ -7,6 +7,11 @@ pdf/
 __pycache__/
 *.py[cod]
 *.pkl
-analysis/intermedios/
+analysis/intermedios/*
+# small inputs that the scripts load at import time
+!analysis/intermedios/ref14.pkl
+!analysis/intermedios/ref19.pkl
+!analysis/intermedios/mandos27.pkl
+!analysis/intermedios/mandos28.pkl
 .venv/
 venv/
