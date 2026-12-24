@@ -1,5 +1,5 @@
 # Section 30, Phase 1: Does the Text Relate to the Drawings?
-*English translation of the original SHA-256-sealed Spanish protocol (`../diseno_seccion30_fase1.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/diseno_seccion30_fase1.md`).*
 
 **Proposal, unsealed.** No image has been downloaded and no visual label has been crossed with the text. It will be sealed, with whatever you approve, before labeling.
 

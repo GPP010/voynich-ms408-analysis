@@ -1,5 +1,5 @@
 # Sealed protocol, section 24: three rules for Currier A and H17 tie-breaker
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion24.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion24.md`).*
 
 Sealed **before** scoring any new leaf split and **before** crossing the link with the predicted gap. Nothing is downloaded.
 

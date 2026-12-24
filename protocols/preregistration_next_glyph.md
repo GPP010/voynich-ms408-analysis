@@ -1,5 +1,5 @@
 # Preregistration 2: Does Space Width Depend on the Following Letter?
-*English translation of the original SHA-256-sealed Spanish protocol (`../prerregistro_letra_siguiente.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/prerregistro_letra_siguiente.md`).*
 
 Written before downloading or opening the images of the 12 new folios. I already knew the full transcription, its counts, and the results from the 8 previously measured folios (sections 9 and 10), from which this hypothesis derives. This file is not modified afterwards: any changes are recorded as "Deviations" in the report.
 

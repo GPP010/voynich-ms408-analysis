@@ -1,7 +1,7 @@
 # Sealed Protocol, Section 30: Does the Text Relate to the Drawings?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion30.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion30.md`).*
 
-Sealed **before** downloading the 8 images and before assigning any labels. Approved design: [diseno_seccion30_fase1.md](diseno_seccion30_fase1.md). The cross-analysis script is `analisis/cruce30.py`.
+Sealed **before** downloading the 8 images and before assigning any labels. Approved design: [diseno_seccion30_fase1.md](section_30_phase1_design.md). The cross-analysis script is `analisis/cruce30.py`.
 
 **Approved by the user:** download Yale images 1006200 through 1006207 (cap: 35 MB) and label without a second rater.
 

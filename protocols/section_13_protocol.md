@@ -1,5 +1,5 @@
 # Section 13 Protocol: Four Families Against the 7 Signatures
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion13.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion13.md`).*
 
 Written before generating any model and before measuring the holdout bifolia. I already knew the entire manuscript from sections 1–12: the holdout prevents fitting parameters to test data, not choosing the signatures blindly.
 

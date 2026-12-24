@@ -1,5 +1,5 @@
 # Sealed protocol, section 27: duel between the two survivors on H7
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion27.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion27.md`).*
 
 Sealed **before** measuring the Voynich on the test halves. Nothing is downloaded.
 

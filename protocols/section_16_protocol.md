@@ -1,5 +1,5 @@
 # Sealed Protocol for Section 16: Writing Batch or Change of Content?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion16.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion16.md`).*
 
 Sealed before computing any habit in O, Q, or S. For power calculations, only the sample counts and their composition there were used. The rates for A–G and B have already been seen.
 

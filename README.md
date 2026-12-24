@@ -27,14 +27,14 @@ Computational, statistical, and paleographic study of the **Voynich Manuscript**
 | `FINAL_SUMMARY.md` | Executive summary and `H1`–`H17` hypothesis table |
 | `REPORT.md` | Full 31-section technical report in English |
 | `figures/` | 48 original PNG charts + 3 English-labeled README charts (`en_gaps_by_pair.png`, `en_rhymes_linebreak.png`, `en_cross_hand.png`) |
-| `protocols/` | 47 original preregistrations, sealed protocols, labeling notes, and `.sha256.txt` hashes *(original Spanish files preserved verbatim so SHA-256 seals remain verifiable)* |
-| `protocols/en/` | Full English translations of all 24 protocol Markdown files |
+| `protocols/` | 24 preregistrations, sealed protocols, and labeling notes in English |
+| `protocols/sealed-es/` | 47 original Spanish sealed files and `.sha256.txt` manifests *(preserved byte-for-byte so SHA-256 seals remain verifiable)* |
 | `data/` | `ZL3b-n.txt` transliteration, control texts (Celsus, 14th-c. cookbook, Project Gutenberg), Yale IDs, and `seccion13/` reference files |
 | `analysis/` | 435 Python scripts, sealing utilities, and `r1.txt`–`r180.txt` outputs *(preserved verbatim to avoid breaking internal paths or SHA-256 hashes)* |
 
-> **Why original sealed files remain in Spanish alongside English versions:** every `.sha256.txt` file cryptographically seals the original byte contents of `protocols/*.md` and `analysis/*.py`. All folder names, top-level docs (`README.md`, `FINAL_SUMMARY.md`, `REPORT.md`, `LICENSE`, `.gitignore`), all 24 protocol translations (`protocols/en/`), and the 3 featured README figures (`figures/en_*.png`) are in English.
+> **Why original sealed files remain in Spanish alongside English versions:** every `.sha256.txt` file cryptographically seals the original byte contents of `protocols/*.md` and `analysis/*.py`. All folder names, top-level docs (`README.md`, `FINAL_SUMMARY.md`, `REPORT.md`, `LICENSE`, `.gitignore`), all 24 protocols (`protocols/`, with byte-exact Spanish originals preserved in `protocols/sealed-es/`), and the 3 featured README figures (`figures/en_*.png`) are in English.
 
-> **Yale high-resolution images (not redistributed here for size):** the 28 JPEG folios used in Sections 9–12, 16, and 30 are publicly accessible via Yale's IIIF API (`https://collections.library.yale.edu/iiif/2/<ID>/full/full/0/default.jpg`). Exact IDs are listed in `data/yale_ids.txt` and `protocols/diseno_seccion30_fase1.md`.
+> **Yale high-resolution images (not redistributed here for size):** the 28 JPEG folios used in Sections 9–12, 16, and 30 are publicly accessible via Yale's IIIF API (`https://collections.library.yale.edu/iiif/2/<ID>/full/full/0/default.jpg`). Exact IDs are listed in `data/yale_ids.txt` and `protocols/section_30_phase1_design.md`.
 
 > **Reproducibility note:** the scripts in `analysis/` and the `.sha256.txt` manifests assume `protocols/` files were originally located at the repository root. Copy the relevant `protocolo_*.md` file temporarily to the root to verify its hash or rerun a sealing script.
 

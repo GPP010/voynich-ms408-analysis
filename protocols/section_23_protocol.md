@@ -1,5 +1,5 @@
 # Sealed protocol, section 23: does the link depend on gap width?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion23.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion23.md`).*
 
 Sealed **before** crossing any link strength with any gap width. No images are downloaded.
 

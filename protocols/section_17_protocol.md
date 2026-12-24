@@ -1,6 +1,6 @@
 # Sealed protocol for Section 17: a single scale from A to B?
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion17.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion17.md`).*
 
 Sealed before relating pieces to `d-`, `-m`, `-edy`, or `-ol` per folio.
 

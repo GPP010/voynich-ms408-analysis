@@ -1,5 +1,5 @@
 # Sealed protocol, section 26: repeated plants, order, and the 1–2 word peak
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion26.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion26.md`).*
 
 Sealed **before** scoring any published pair, measuring order in the unused text, and decomposing the peak. No images or files are downloaded: the pairs were read from public web pages.
 

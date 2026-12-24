@@ -1,6 +1,6 @@
 # Sealed protocol for Section 22: line-to-line linkage, line-starts in B, what `-m` closes, and signature 3
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion22.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion22.md`).*
 
 Sealed before pairing any line-end with the start of the next line, before splitting `-m` by paragraph-end under this definition, and before generating any text with the new rules in the test harness.
 

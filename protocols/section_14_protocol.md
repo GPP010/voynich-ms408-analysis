@@ -1,5 +1,5 @@
 # Section 14 Protocol: Does the Table Change or Does the Text Change?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion14.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion14.md`).*
 
 Written and sealed after calibrating with control texts and before measuring whole-word excess, label scores, or any of the new models on the Voynich manuscript.
 

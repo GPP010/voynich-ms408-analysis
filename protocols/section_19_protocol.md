@@ -1,6 +1,6 @@
 # Sealed protocol for Section 19: line-endings and the duel with the new rules
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion19.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion19.md`).*
 
 Sealed before comparing stems of `-m` and `-ly`/`-ldy`, before measuring which ending drops at line-end, and before scoring any new model.
 

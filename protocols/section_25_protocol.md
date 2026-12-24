@@ -1,5 +1,5 @@
 # Sealed protocol, section 25: blind long-range test (H7)
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion25.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion25.md`).*
 
 Sealed **before** computing any of these measures on the Voynich. Everything beforehand was done on synthetic texts and plaintext (`r124.txt`). Nothing is downloaded.
 

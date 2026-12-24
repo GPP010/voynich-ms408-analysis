@@ -1,5 +1,5 @@
 # Sealed Protocol, Section 28, Part 1: X-Ray of the Rhymes
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion28a.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion28a.md`).*
 
 Sealed **before** measuring the rhymes in the Voynich with this metric. Nothing is downloaded.
 

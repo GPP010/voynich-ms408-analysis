@@ -1,5 +1,5 @@
 # Preregistration: Physical Width of Spaces in MS 408
-*English translation of the original SHA-256-sealed Spanish protocol (`../prerregistro_espacios.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/prerregistro_espacios.md`).*
 
 Written before downloading or opening the high-resolution images. I had already seen the compressed PDF, the transcription, and the results of sections 1–8. Any subsequent change is recorded under "Deviations" at the end of the results report, without modifying this file.
 

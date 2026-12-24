@@ -1,6 +1,6 @@
 # Sealed protocol for Section 20: the left margin and the two-margin duel
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion20.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion20.md`).*
 
 Sealed before comparing line-initial word remainders with the interior, before measuring what governs the glyph, before examining what happens after an illustration or across paragraph lines, and before scoring any new model.
 

@@ -1,6 +1,6 @@
 # Sealed protocol for Section 21: `y-` for `o-`, the two classes of marks in unseen zones, and new words
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion21.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion21.md`).*
 
 Sealed before counting marks in Zodiac, Astronomical/Cosmological, or labels, before comparing stems of `y-` and `o-`, and before scoring any model.
 

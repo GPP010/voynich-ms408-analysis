@@ -1,5 +1,5 @@
 # Sealed Protocol, Section 29: Do One Hand's Pairs Predict the Other's?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion29.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion29.md`).*
 
 Sealed **before** crossing the two hands. Nothing is downloaded and no model is recalibrated.
 

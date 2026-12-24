@@ -1,7 +1,7 @@
 # Sealed protocol, section 28, part 2: is anything left that S1 does not explain?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion28.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion28.md`).*
 
-Sealed **before** measuring the Voynich on the test halves with this question. Nothing is downloaded. Part 1 (rhyme analysis) has its own [protocol](protocolo_seccion28a.md), sealed earlier.
+Sealed **before** measuring the Voynich on the test halves with this question. Nothing is downloaded. Part 1 (rhyme analysis) has its own [protocol](section_28a_protocol.md), sealed earlier.
 
 **What is not blind.** Section 27 already saw, after its seal, that the Voynich's *dissimilar* pairs repeat somewhat more than in S1 (+0.18 in A and +0.30 in B, versus 0.00 and +0.08), and that their intrinsic order sits 1.6 and 2.0 standard deviations higher. Therefore a positive result here **would not be an independent discovery**: it would only show that it survives rhymes, split words, and gentle memory.
 

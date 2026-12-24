@@ -1,6 +1,6 @@
 # Sealed protocol for Section 18: what takes the place of `-edy`?
 
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion18.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion18.md`).*
 
 Sealed before examining the endings of f58 and the line-endings of Balneological.
 

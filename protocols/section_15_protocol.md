@@ -1,5 +1,5 @@
 # Section 15 Protocol: Do the Pieces Jump with the Illustration or Drift with Order?
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion15.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion15.md`).*
 
 Sealed after calibrating with books of Celsus and with Voynich folios shuffled in position, and before inspecting how the pieces change with actual manuscript order. **Already known:** the distance between sections (section 14: 0.104 and 0.134 bits) and which leaves belong to each quire.
 

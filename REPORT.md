@@ -356,7 +356,7 @@ The ranking is the same within and across words: `yd` is favored, `rd` and `sd` 
 
 **By the criterion set in advance, the result is inconclusive.** Weak spaces measure roughly half as wide as firm ones (index 0.52; 95% CI from 0.46 to 0.57). The interval crosses the 0.50 threshold, so they cannot be called "accidental" or "intermediate." It is ruled out, however, that they are as wide as firm spaces.
 
-The method and criterion were written before downloading the images: [prerregistro_espacios.md](protocols/prerregistro_espacios.md), with date and hash in `prerregistro_espacios.sha256.txt`.
+The method and criterion were written before downloading the images: [prerregistro_espacios.md](protocols/preregistration_spaces.md), with date and hash in `prerregistro_espacios.sha256.txt`.
 
 ### Sample and Quality Controls
 
@@ -1764,7 +1764,7 @@ Index: 0 = like mid-line, 1 = like the margin.
 
 **On new words, Pieces wins clearly.** It gets 855 unseen forms right, compared with 426 for the best Naibbe and 244 for shuffling with rules. The parsimonious version gets 801 right. The advantage comes mainly from the sign chain, not from the piece weights.
 
-The [protocol](protocols/protocolo_seccion21.md) was sealed before counting marks in the untouched zones, comparing roots, or scoring models. The breakdown by zone was not blind: the rates had already been seen in Section 20.
+The [protocol](protocols/section_21_protocol.md) was sealed before counting marks in the untouched zones, comparing roots, or scoring models. The breakdown by zone was not blind: the rates had already been seen in Section 20.
 
 ### Does `y-` gain what `o-` loses?
 
@@ -1889,7 +1889,7 @@ Separately, with a sealed criterion: if `-m` is "end" and `-ly` is "stop," `-m` 
 
 **Fingerprint 3 remains open.** The sealed rules fix linking in B, but leave the line start short: 8.24 out of 9, below the 8.31 of Section 21. An exploratory version reaches 8.41.
 
-The [protocol](protocols/protocolo_seccion22.md) was sealed before pairing line endings and line starts. The drop of `-m` on the last line was already known (Section 19).
+The [protocol](protocols/section_22_protocol.md) was sealed before pairing line endings and line starts. The drop of `-m` on the last line was already known (Section 19).
 
 ### The link breaks at the end of the line
 
@@ -2027,7 +2027,7 @@ Afterward, the margin rules in A: what `-n` and `-y` gain at line end, and wheth
 
 **This is a Currier B result.** In A (1,212 spaces) the drop points the same way, but is inconclusive.
 
-The [protocol](protocols/protocolo_seccion23.md) was sealed before crossing any strength with any width. It uses the 20 already-measured folios: 5,012 spaces, 4,582 of them firm. Nothing was downloaded.
+The [protocol](protocols/section_23_protocol.md) was sealed before crossing any strength with any width. It uses the 20 already-measured folios: 5,012 spaces, 4,582 of them firm. Nothing was downloaded.
 
 ### The link by width bins
 
@@ -2122,7 +2122,7 @@ Determining the cause of the drop would require new folios with lines of very di
 
 **H17: hint of habitual pairs, not distance.** In positions where the line is tight, the link is no stronger than where it is loose. It is a hint, not proof: the interval still includes the distance effect.
 
-The [protocol](protocols/protocolo_seccion24.md) was sealed before scoring the new splits and before crossing the link with line compression. Nothing was downloaded.
+The [protocol](protocols/section_24_protocol.md) was sealed before scoring the new splits and before crossing the link with line compression. Nothing was downloaded.
 
 ![Total by split and tie-breaker](figures/tres_reglas_y_desempate.png)
 
@@ -2229,7 +2229,7 @@ A minor task remains: checking whether A's starting rule varies by quire.
 - **Clustering does not prove a message.** Giving Pieces each page's sign habits makes it cluster nearly as much without saying anything (with some advantage; see limits).
 - **What remains of "order" seems to come from split words,** such as `s aiin` or `or aiin`. This is a post-seal finding.
 
-The [protocol](protocols/protocolo_seccion25.md) was sealed before computing these measures on Voynich. Nothing was downloaded.
+The [protocol](protocols/section_25_protocol.md) was sealed before computing these measures on Voynich. Nothing was downloaded.
 
 ![Clustering and order](figures/mapa_largo_alcance.png)
 
@@ -2343,7 +2343,7 @@ Among the most over-represented pairs are `s aiin`, `or aiin`, `r aiin`, `d aiin
 | Pair order | **Confirmed** on unused text: no preferred order | Solid across all three samples |
 | Peak at 1–2 words | Higher than page habits in 4 of 4 rows in A and 2 of 4 in B; the line break **cuts it off** | The cutoff is clear at 1–2 words. Much of the peak is due to page habits |
 
-The [protocol](protocols/protocolo_seccion26.md) was sealed before scoring the published pairs, measuring order on the unused text, and decomposing the peak. Nothing was downloaded.
+The [protocol](protocols/section_26_protocol.md) was sealed before scoring the published pairs, measuring order on the unused text, and decomposing the peak. Nothing was downloaded.
 
 ### Part 1. Do pages with the same plant share words?
 
@@ -2490,7 +2490,7 @@ Median and 95% range of 16 texts per model.
 - **Both fail under the sealed rule.** The Voynich repeats more pairs than S1 and fewer than S2, in both A and B.
 - **S2 (with message) also fails on order,** in A and B: its message leaves a trace that the Voynich does not have.
 
-The [protocol](protocols/protocolo_seccion27.md) was sealed before measuring the test halves. Nothing was downloaded.
+The [protocol](protocols/section_27_protocol.md) was sealed before measuring the test halves. Nothing was downloaded.
 
 ![The eight duel metrics](figures/duelo_claves.png)
 
@@ -2629,7 +2629,7 @@ Much of what S1 is missing consists of pairs of similar words, especially with t
 Both models carry the same three new pieces (rhymes, split words, and memory out to 5 words), with 6 parameters each. They are fitted on half the folios and evaluated on the other. Nothing was downloaded.
 
 ### 1. Rhymes cut off across a line break
-Rhyme: two distinct neighbors, more than one character different, sharing the last two characters. Expected values come from the same page, on other lines and at the same positions. The rule was [sealed](protocols/protocolo_seccion28a.md) before measuring.
+Rhyme: two distinct neighbors, more than one character different, sharing the last two characters. Expected values come from the same page, on other lines and at the same positions. The rule was [sealed](protocols/section_28a_protocol.md) before measuring.
 
 ![Rhymes within the line and across breaks](figures/rimas_salto.png)
 
@@ -2650,7 +2650,7 @@ Rhyme: two distinct neighbors, more than one character different, sharing the la
 - **Limit:** across breaks there are few pairs (1,158 in A and 1,575 in B). The cutoff does not prove there is no message: a cipher written line by line could do it too.
 
 ### 2. The sealed question: does anything remain among dissimilar words?
-**Excess repeated pairs do remain; preferred order, not strongly enough.** The [protocol](protocols/protocolo_seccion28.md) was sealed before measuring. "Dissimilar" means: neither the last two characters, nor the first two, nor one or two characters different. From all texts we subtract what their own words give when shuffled on the page: 0 is pure chance.
+**Excess repeated pairs do remain; preferred order, not strongly enough.** The [protocol](protocols/section_28_protocol.md) was sealed before measuring. "Dissimilar" means: neither the last two characters, nor the first two, nor one or two characters different. From all texts we subtract what their own words give when shuffled on the page: 0 is pure chance.
 
 ![Order and pairs among dissimilar words](figures/pregunta_sin_parecido.png)
 
@@ -2744,7 +2744,7 @@ With the same 8 metrics and the same rule from section 27:
 
 **Families: YES. Specific pairs: YES. Direction: NO.** The two hands share a habit of combining words that S1 lacks. The serious signal of content, that direction is preserved, does not reach the cutoff. **H7 remains undecided.**
 
-The [protocol](protocols/protocolo_seccion29.md) was sealed before crossing the hands. It learns on Balneological (hand 2, 5 folios) and predicts Stars (hand 3, 6 folios), and vice versa. No model was recalibrated and nothing was downloaded.
+The [protocol](protocols/section_29_protocol.md) was sealed before crossing the hands. It learns on Balneological (hand 2, 5 folios) and predicts Stars (hand 3, 6 folios), and vice versa. No model was recalibrated and nothing was downloaded.
 
 ### 1. The three questions
 
@@ -2827,7 +2827,7 @@ The [protocol](protocols/protocolo_seccion29.md) was sealed before crossing the 
 
 **Water color: RULED OUT at the measured level. Zodiac ring: RULED OUT at the measured level. Scene and nymph feature: NOT MEASURABLE.** No real visual correlation appears. **H7 remains undecided.**
 
-The [protocol](protocols/protocolo_seccion30.md) was sealed before downloading the images, and the [labels](protocols/nota_etiquetas_seccion30.md) before cross-referencing them with the text. Eight images from Yale were downloaded (25.2 MB). The design is in [Phase 1](protocols/diseno_seccion30_fase1.md).
+The [protocol](protocols/section_30_protocol.md) was sealed before downloading the images, and the [labels](protocols/section_30_labels_note.md) before cross-referencing them with the text. Eight images from Yale were downloaded (25.2 MB). The design is in [Phase 1](protocols/section_30_phase1_design.md).
 
 ### 1. Results
 
@@ -2892,7 +2892,7 @@ This is the share of words that would have to depend on the drawing to be seen 8
 
 **NOT MEASURABLE with this text. The test was not run on the Voynich.** Before touching it, the effect had to be detected in at least 16 of 20 texts with a known message, in each of the two ciphers. It comes out in 5 of 20 and in 9 of 20. **H7 does not move.**
 
-The [protocol](protocols/protocolo_seccion31.md) was sealed before that check. Nothing was downloaded.
+The [protocol](protocols/section_31_protocol.md) was sealed before that check. Nothing was downloaded.
 
 ### 1. How it is measured
 - **The question:** in three consecutive words a b c on the same line, whether a helps predict c from hand 2 to hand 3, and vice versa, above what pairs already explain. A neighbor rule cannot produce that; a message can.

@@ -1,5 +1,5 @@
 # Sealed Protocol, Section 31: Three Consecutive Words
-*English translation of the original SHA-256-sealed Spanish protocol (`../protocolo_seccion31.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/protocolo_seccion31.md`).*
 
 Sealed **before** the final detection test and without having looked at the result on the Voynich. On the Voynich I have only counted how many triples are usable (`r176.txt`).
 

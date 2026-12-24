@@ -1,5 +1,5 @@
 # Sealed Note with Labels, Section 30 (Before Crossing with the Text)
-*English translation of the original SHA-256-sealed Spanish protocol (`../nota_etiquetas_seccion30.md`).*
+*English translation of the original SHA-256-sealed Spanish protocol (`sealed-es/nota_etiquetas_seccion30.md`).*
 
 Does not modify the protocol. Records what can be measured with the labels that emerged.
 
