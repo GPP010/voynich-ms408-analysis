@@ -1,7 +1,7 @@
 # Final Summary — Voynich Manuscript (MS 408) Investigation
 
 **Status:** Closed and archived after **31 sections** of reproducible analysis (December 23–24, 2026).  
-**Full technical report:** [REPORT.md](REPORT.md) (3,015 lines, with all SHA-256 sealed preregistrations in `protocolos/` and 48 figures in `figuras/`).
+**Full technical report:** [REPORT.md](REPORT.md) (3,015 lines, with all SHA-256 sealed preregistrations in `protocols/` and 48 figures in `figures/`).
 
 ---
 
@@ -61,11 +61,11 @@
 
 ## 4. Key Figures at a Glance
 
-- Physical spaces at Yale: [huecos_por_pareja.png](figuras/huecos_por_pareja.png) · [contrastes_letra_siguiente.png](figuras/contrastes_letra_siguiente.png) · [mapa_y_letra_siguiente.png](figuras/mapa_y_letra_siguiente.png)
-- Blocks `A–G`, `O–S`, `B`, and `e+d`: [deriva_o_salto.png](figuras/deriva_o_salto.png) · [piezas_o_palabras_15.png](figuras/piezas_o_palabras_15.png) · [escala_ab.png](figuras/escala_ab.png) · [escala_habitos.png](figuras/escala_habitos.png)
-- Margins and line breaks: [regla_cierre.png](figuras/regla_cierre.png) · [margen_y_dibujo.png](figuras/margen_y_dibujo.png) · [zonas_virgenes.png](figuras/zonas_virgenes.png) · [enlace_renglones.png](figuras/enlace_renglones.png) · [rimas_salto.png](figuras/rimas_salto.png)
-- Long range, unseen words, and `S1`/`S2` duel: [palabras_nuevas.png](figuras/palabras_nuevas.png) · [mapa_largo_alcance.png](figuras/mapa_largo_alcance.png) · [orden_parejas.png](figuras/orden_parejas.png) · [pico_desglose.png](figuras/pico_desglose.png) · [duelo_mapa.png](figuras/duelo_mapa.png) · [pregunta_sin_parecido.png](figuras/pregunta_sin_parecido.png)
-- Cross-hand pairs, illustrations, and trigram power: [manos_cruzadas.png](figuras/manos_cruzadas.png) · [texto_y_dibujos.png](figuras/texto_y_dibujos.png) · [tres_palabras.png](figuras/tres_palabras.png)
+- Physical spaces at Yale: [huecos_por_pareja.png](figures/huecos_por_pareja.png) · [contrastes_letra_siguiente.png](figures/contrastes_letra_siguiente.png) · [mapa_y_letra_siguiente.png](figures/mapa_y_letra_siguiente.png)
+- Blocks `A–G`, `O–S`, `B`, and `e+d`: [deriva_o_salto.png](figures/deriva_o_salto.png) · [piezas_o_palabras_15.png](figures/piezas_o_palabras_15.png) · [escala_ab.png](figures/escala_ab.png) · [escala_habitos.png](figures/escala_habitos.png)
+- Margins and line breaks: [regla_cierre.png](figures/regla_cierre.png) · [margen_y_dibujo.png](figures/margen_y_dibujo.png) · [zonas_virgenes.png](figures/zonas_virgenes.png) · [enlace_renglones.png](figures/enlace_renglones.png) · [rimas_salto.png](figures/rimas_salto.png)
+- Long range, unseen words, and `S1`/`S2` duel: [palabras_nuevas.png](figures/palabras_nuevas.png) · [mapa_largo_alcance.png](figures/mapa_largo_alcance.png) · [orden_parejas.png](figures/orden_parejas.png) · [pico_desglose.png](figures/pico_desglose.png) · [duelo_mapa.png](figures/duelo_mapa.png) · [pregunta_sin_parecido.png](figures/pregunta_sin_parecido.png)
+- Cross-hand pairs, illustrations, and trigram power: [manos_cruzadas.png](figures/manos_cruzadas.png) · [texto_y_dibujos.png](figures/texto_y_dibujos.png) · [tres_palabras.png](figures/tres_palabras.png)
 
 ---
 

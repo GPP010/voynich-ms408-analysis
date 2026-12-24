@@ -18,7 +18,7 @@ Computational, statistical, and paleographic study of the **Voynich Manuscript**
 
 | Physical Gaps at Yale | Line-Break Rhyme Cutoff | Hand 2 ↔ Hand 3 |
 |---|---|---|
-| ![Gaps by pair](figuras/huecos_por_pareja.png) | ![Rhymes across line breaks](figuras/rimas_salto.png) | ![Cross-hand pairs](figuras/manos_cruzadas.png) |
+| ![Gaps by pair](figures/en_gaps_by_pair.png) | ![Rhymes across line breaks](figures/en_rhymes_linebreak.png) | ![Cross-hand pairs](figures/en_cross_hand.png) |
 
 ## Repository Structure
 
@@ -26,16 +26,17 @@ Computational, statistical, and paleographic study of the **Voynich Manuscript**
 |---|---|
 | `FINAL_SUMMARY.md` | Executive summary and `H1`–`H17` hypothesis table |
 | `REPORT.md` | Full 31-section technical report in English |
-| `figuras/` | 48 PNG charts and visual crops measured from Yale scans *(original Spanish chart labels preserved)* |
-| `protocolos/` | 47 original preregistrations, sealed protocols, labeling notes, and `.sha256.txt` hashes *(preserved verbatim in Spanish so SHA-256 seals remain verifiable)* |
-| `datos/` | `ZL3b-n.txt` transliteration, control texts (Celsus, 14th-c. cookbook, Project Gutenberg), Yale IDs, and `seccion13/` reference files |
-| `analisis/` | 435 Python scripts, sealing utilities, and `r1.txt`–`r180.txt` outputs *(preserved verbatim to avoid breaking internal paths or SHA-256 hashes)* |
+| `figures/` | 48 original PNG charts + 3 English-labeled README charts (`en_gaps_by_pair.png`, `en_rhymes_linebreak.png`, `en_cross_hand.png`) |
+| `protocols/` | 47 original preregistrations, sealed protocols, labeling notes, and `.sha256.txt` hashes *(original Spanish files preserved verbatim so SHA-256 seals remain verifiable)* |
+| `protocols/en/` | Full English translations of all 24 protocol Markdown files |
+| `data/` | `ZL3b-n.txt` transliteration, control texts (Celsus, 14th-c. cookbook, Project Gutenberg), Yale IDs, and `seccion13/` reference files |
+| `analysis/` | 435 Python scripts, sealing utilities, and `r1.txt`–`r180.txt` outputs *(preserved verbatim to avoid breaking internal paths or SHA-256 hashes)* |
 
-> **Why sealed protocols, scripts, and PNG labels remain in Spanish:** every `.sha256.txt` file cryptographically seals the original byte contents of `protocolos/*.md` and `analisis/*.py`. Translating them would invalidate those preregistration hashes. All top-level documentation (`README.md`, `FINAL_SUMMARY.md`, `REPORT.md`, `LICENSE`, `.gitignore`) is in English.
+> **Why original sealed files remain in Spanish alongside English versions:** every `.sha256.txt` file cryptographically seals the original byte contents of `protocols/*.md` and `analysis/*.py`. All folder names, top-level docs (`README.md`, `FINAL_SUMMARY.md`, `REPORT.md`, `LICENSE`, `.gitignore`), all 24 protocol translations (`protocols/en/`), and the 3 featured README figures (`figures/en_*.png`) are in English.
 
-> **Yale high-resolution images (not redistributed here for size):** the 28 JPEG folios used in Sections 9–12, 16, and 30 are publicly accessible via Yale's IIIF API (`https://collections.library.yale.edu/iiif/2/<ID>/full/full/0/default.jpg`). Exact IDs are listed in `datos/yale_ids.txt` and `protocolos/diseno_seccion30_fase1.md`.
+> **Yale high-resolution images (not redistributed here for size):** the 28 JPEG folios used in Sections 9–12, 16, and 30 are publicly accessible via Yale's IIIF API (`https://collections.library.yale.edu/iiif/2/<ID>/full/full/0/default.jpg`). Exact IDs are listed in `data/yale_ids.txt` and `protocols/diseno_seccion30_fase1.md`.
 
-> **Reproducibility note:** the scripts in `analisis/` and the `.sha256.txt` manifests assume `protocolos/` files were originally located at the repository root. Copy the relevant `protocolo_*.md` file temporarily to the root to verify its hash or rerun a sealing script.
+> **Reproducibility note:** the scripts in `analysis/` and the `.sha256.txt` manifests assume `protocols/` files were originally located at the repository root. Copy the relevant `protocolo_*.md` file temporarily to the root to verify its hash or rerun a sealing script.
 
 ## Methodological Transparency
 

@@ -1,4 +1,4 @@
-MIT License (code in analisis/) / CC BY 4.0 (report, summary, and original figures)
+MIT License (code in analysis/) / CC BY 4.0 (report, summary, and original figures)
 
 Copyright (c) 2026 Gerard Portillo Pujol
 
@@ -22,7 +22,7 @@ SOFTWARE.
 
 ---
 
-Attribution note for third-party data in datos/:
+Attribution note for third-party data in data/:
 - Transliteration ZL3b-n.txt: voynich.nu (René Zandbergen)
 - Naibbe cipher tables/reference files: Michael Greshko (2025), Cryptologia
   (https://github.com/greshko/naibbe-cipher)

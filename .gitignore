@@ -7,6 +7,6 @@ pdf/
 __pycache__/
 *.py[cod]
 *.pkl
-analisis/intermedios/
+analysis/intermedios/
 .venv/
 venv/

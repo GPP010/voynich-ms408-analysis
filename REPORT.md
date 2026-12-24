@@ -114,7 +114,7 @@ In words containing `p` (n=1,203) and `f` (n=325) on the first line of a paragra
 ### Design
 
 - Herbal only, so that the type of illustration is the same in A and B.
-- Test folios fixed before fitting (`analisis/holdout.json`), by entire quires: 39 A pages and 14 B pages held out. B only has 8 quires, so this was repeated with 11 other splits that overlap each other.
+- Test folios fixed before fitting (`analysis/holdout.json`), by entire quires: 39 A pages and 14 B pages held out. B only has 8 quires, so this was repeated with 11 other splits that overlap each other.
 - Prefix, suffix, or glyph rules, applied to 50% or 100% of cases, up to a maximum of 12. The count was chosen via internal validation.
 - Measure: what share of the distance between A and B is closed on the held-out folios. 0% means doing nothing; 100% means predicting B using other B pages.
 
@@ -356,7 +356,7 @@ The ranking is the same within and across words: `yd` is favored, `rd` and `sd` 
 
 **By the criterion set in advance, the result is inconclusive.** Weak spaces measure roughly half as wide as firm ones (index 0.52; 95% CI from 0.46 to 0.57). The interval crosses the 0.50 threshold, so they cannot be called "accidental" or "intermediate." It is ruled out, however, that they are as wide as firm spaces.
 
-The method and criterion were written before downloading the images: [prerregistro_espacios.md](protocolos/prerregistro_espacios.md), with date and hash in `prerregistro_espacios.sha256.txt`.
+The method and criterion were written before downloading the images: [prerregistro_espacios.md](protocols/prerregistro_espacios.md), with date and hash in `prerregistro_espacios.sha256.txt`.
 
 ### Sample and Quality Controls
 
@@ -381,7 +381,7 @@ The gap is the smallest horizontal distance between ink pixels, in mean line gly
 | Weak | 205 | 0.95 | 0.58 (0.52–0.64) |
 | Firm | 592 | 1.24 | 1.11 (1.09–1.16) |
 
-![Crops selected by percentile, not by eye](figuras/recortes_huecos.png)
+![Crops selected by percentile, not by eye](figures/recortes_huecos.png)
 
 | Variant | Index (95% CI) | Classification |
 |---|---|---|
@@ -447,7 +447,7 @@ Everything in this section is exploratory: it uses the same 8 folios and was dec
 
 ### Breakdown by Pair
 
-![Gap of each join by pair](figuras/huecos_por_pareja.png)
+![Gap of each join by pair](figures/huecos_por_pareja.png)
 
 | Pair | Spaces (uncertain) | Raw gap (95% CI) | Baseline cases | Intra-word baseline (95% CI) | Increment (95% CI) |
 |---|---|---|---|---|---|
@@ -530,7 +530,7 @@ Firm spaces are followed by `o`, `q`, `ch`, `sh`, and weak spaces by `a`, `k`, `
 
 ### Preregistered Contrasts
 
-![Prediction and result of the five contrasts](figuras/contrastes_letra_siguiente.png)
+![Prediction and result of the five contrasts](figures/contrastes_letra_siguiente.png)
 
 Differences in mean glyph widths, comparing within each folio, in the central band of the letter body (where ascenders and descenders do not reach).
 
@@ -581,7 +581,7 @@ Differences in mean glyph widths, comparing within each folio, in the central ba
 - **Transcriber bias:** if only joins with gap greater than 0.8 are counted, whether or not a space is transcribed, `y|k` drops to −0.41 (−0.52 to −0.30) and `y|l` to −0.28. Part of the `y|k` effect may come from narrower spaces being accepted there, but not all of it.
 - **By scribe:** `y|k` is narrower in all ten comparable folios and in all five hand-and-variety groups. In A it is −0.44 (−0.66 to −0.20). The other contrasts rely almost entirely on B.
 
-![Crops selected by percentile](figuras/recortes_letra_siguiente.png)
+![Crops selected by percentile](figures/recortes_letra_siguiente.png)
 
 ### What Changes in the Hypotheses
 
@@ -666,7 +666,7 @@ In glyphs marked “—” the upper ink almost always belongs to the following 
 
 ### Map of `y|`
 
-![Map of y| by following glyph](figuras/mapa_y_letra_siguiente.png)
+![Map of y| by following glyph](figures/mapa_y_letra_siguiente.png)
 
 From narrowest to widest, with means adjusted by folio:
 
@@ -697,7 +697,7 @@ From narrowest to widest, with means adjusted by folio:
 - **The scale is flatter in A:** the mean narrowing is −0.15 in A and −0.35 in B (difference 0.19; 0.10 to 0.30). Hand 1 is entirely in A, so it is unknown whether this reflects the variety or the scribe.
 - **Watch for selection bias:** `y-k`, `y-t`, and `y-p` are written without a space 51%, 51%, and 34% of the time. On those joins the transcriber has to make a judgment call more often.
 
-![Crops by percentile](figuras/recortes_horcas_lk.png)
+![Crops by percentile](figures/recortes_horcas_lk.png)
 
 ### What changes in the hypotheses
 
@@ -741,7 +741,7 @@ The **scribal layer** is an add-on applied equally to all models: a special glyp
 
 ### Results on the held-out bifolios
 
-![Signature by model](figuras/huellas_modelos.png)
+![Signature by model](figures/huellas_modelos.png)
 
 | Signature | A1 Naibbe | A2 verbose | B syllables | C vowelless | D1 Timm | D2 self-citation | D3 grid |
 |---|---|---|---|---|---|---|---|
@@ -855,7 +855,7 @@ Before measuring, statistical power must be calculated—since 30 labels are few
 
 Each word is split into prefix, middle, and suffix. On unseen bifolios, we measure how much those pieces tell us about the section and how much extra information knowing the whole word adds.
 
-![Pieces or words](figuras/piezas_o_palabras.png)
+![Pieces or words](figures/piezas_o_palabras.png)
 
 | Contrast, fixed hand | Information in pieces (bits) | Extra from whole word | Whole-word share | p |
 |---|---|---|---|---|
@@ -895,7 +895,7 @@ Each new label is scored by how probable it is under the table, relative to 287 
 
 **The chained Naibbe rule:** if the join with the previous final glyph is rare within words, draw another card, up to four times; and every line starts from the first table. It only chooses among homophones, so the message deciphers identically (verified). It is plausible for the 15th century, but I know of no historical attestation of such a rule. The grid uses the same rule by jumping to the next row.
 
-![Head-to-head on the seven signatures](figuras/duelo_huellas.png)
+![Head-to-head on the seven signatures](figures/duelo_huellas.png)
 
 | Signature | Chained Naibbe (Latin / cookbook) | Sectioned grid + join | Voynich shuffled within variety | Voynich shuffled within section |
 |---|---|---|---|---|
@@ -976,7 +976,7 @@ No new images are needed.
 
 ### Result in A, hand 1
 
-![Drift or jump](figuras/deriva_o_salto.png)
+![Drift or jump](figures/deriva_o_salto.png)
 
 | Sealed test | Result | Meaning |
 |---|---|---|
@@ -1020,7 +1020,7 @@ On an axis from Herbal A–G (0) to Herbal B (1), Herbal in O and Q sits at 0.38
 
 ### On the Section 14 plane
 
-![Pieces or words, with Celsus and Naibbe](figuras/piezas_o_palabras_15.png)
+![Pieces or words, with Celsus and Naibbe](figures/piezas_o_palabras_15.png)
 
 - **Herbal A–G vs. Herbal in O and Q** falls next to the other black diamonds: 0.075 bits in pieces and 0.003 in the whole word. Same type of shift, with no change in illustration.
 - **Two halves of the same section** sit at zero or below. The negative value is an artifact of splitting, because it separates the two halves of each sheet.
@@ -1086,7 +1086,7 @@ On an axis from Herbal A–G (0) to Herbal B (1), Herbal in O and Q sits at 0.38
 
 ### The five habits
 
-![Habits in O–S](figuras/habitos_tanda.png)
+![Habits in O–S](figures/habitos_tanda.png)
 
 | Habit (%) | A–G | Herbal O, Q | Pharmaceutical O, S | Herbal B | Change in block (corrected p) |
 |---|---|---|---|---|---|
@@ -1130,7 +1130,7 @@ Percentages are raw; the change is adjusted and measured as an odds ratio.
 
 ### What change moves the pieces while leaving whole words still? (exploratory)
 
-![What moves the pieces](figuras/que_mueve_piezas.png)
+![What moves the pieces](figures/que_mueve_piezas.png)
 
 I applied seven types of change to part of the A–G sheets, or to Celsus, matched to the sizes of the real comparison:
 
@@ -1202,7 +1202,7 @@ I applied seven types of change to part of the A–G sheets, or to Celsus, match
 
 ### All sheets along the axis
 
-![Sheets between A and B](figuras/escala_ab.png)
+![Sheets between A and B](figures/escala_ab.png)
 
 - **There is no gap between A and B.** The largest jump between neighboring sheets is 0.12, and it lies within Balneological.
 - **O–S runs from 0.32 to 0.66,** and **G3 (f51, f54) sits at 0.39,** among the O–S sheets.
@@ -1233,7 +1233,7 @@ The p-value is one-tailed: values close to 1 mean the habit moves in the opposit
 
 ### How many dials?
 
-![Three habits on the same scale](figuras/escala_habitos.png)
+![Three habits on the same scale](figures/escala_habitos.png)
 
 The second sealed axis, the direction specific to O–S, predicts neither `d-` nor `-m` (p = 0.34 and 0.22). Power was low, at 47%.
 
@@ -1348,7 +1348,7 @@ Bits per word relative to the best reference; 0 is the closest match.
 
 ### What fills the gap left by `-edy`?
 
-![Endings of f58](figuras/terminaciones_f58.png)
+![Endings of f58](figures/terminaciones_f58.png)
 
 | Step | Gap (% of words) | Who fills it (θ, 90% CI) | Substitution ≥ 0.50 |
 |---|---|---|---|
@@ -1381,7 +1381,7 @@ Bits per word relative to the best reference; 0 is the closest match.
 
 ### `-m` in Balneological
 
-![Line closings](figuras/cierre_balnearia.png)
+![Line closings](figures/cierre_balnearia.png)
 
 - **Layout explains nothing:** −4% of the jump (−25 to 13). Words and glyphs per line, mid-line illustrations, and first and last paragraph lines are controlled for.
 - **The sealed rule yields "substitution,"** but splits the lost `-m` across two glyphs, `-r` (0.90) and `-y` (0.71). `-r` is misleading: at line end it barely changes (7.2% to 8.8%); it drops in the interior instead.
@@ -1487,7 +1487,7 @@ The fact that `e`+`d` has no fixed substitute argues against a simple homophone 
 
 ### What drops at line end?
 
-![Closing rule](figuras/regla_cierre.png)
+![Closing rule](figures/regla_cierre.png)
 
 Matching by prefix, observed cases relative to those expected from line interiors:
 
@@ -1506,7 +1506,7 @@ Matching by prefix, observed cases relative to those expected from line interior
 - **Pieces:** words built glyph by glyph, with a shared base and per-block weights.
 - **Everything is learned on some gatherings and scored on others,** with 8 texts per model.
 
-![Duel with the new rules](figuras/duelo_reglas.png)
+![Duel with the new rules](figures/duelo_reglas.png)
 
 | Model | Signatures 1–7 | Plane | Blocks | **Total** | Beats the baseline | Taken from Voynich |
 |---|---|---|---|---|---|---|
@@ -1523,7 +1523,7 @@ Matching by prefix, observed cases relative to those expected from line interior
 - **`e`+`d` fixes Signature 6** (A and B): it rises to 1.
 - **A result not given for free:** interior `d-` in each block. Voynich: 80%, 57%, 33%, 40%, and 19%; Pieces: 74%, 57%, 27%, 27%, and 12%; Naibbe stays between 43% and 51% in all of them.
 
-![Plane with the new rules](figuras/plano_reglas.png)
+![Plane with the new rules](figures/plano_reglas.png)
 
 ### What still fails
 
@@ -1597,7 +1597,7 @@ Excluding the first lines of paragraphs:
 
 ### Added glyph or different words?
 
-![Line-start rule](figuras/regla_inicio.png)
+![Line-start rule](figures/regla_inicio.png)
 
 | At line start | Words that already carried it rise (0) vs. ordinary words with glyph (1) | Remainders of other glyphs (0) vs. ordinary words (1) | Frequency similarity after stripping glyph |
 |---|---|---|---|
@@ -1643,7 +1643,7 @@ Percentage of words, line start / interior:
 
 ### Does it also happen after an illustration?
 
-![Margin and illustration](figuras/margen_y_dibujo.png)
+![Margin and illustration](figures/margen_y_dibujo.png)
 
 Index: 0 = like mid-line, 1 = like the margin.
 
@@ -1678,7 +1678,7 @@ Index: 0 = like mid-line, 1 = like the margin.
 - **Naibbe with per-block tables:** strings are swapped between cells. The strings are the published ones; the letter they represent changes. It deciphers without errors or ambiguity over 2,000 words per block and version.
 - **Nothing is learned on the test gatherings.** Eight texts per model.
 
-![Duel with both margins](figuras/duelo_margenes.png)
+![Duel with both margins](figures/duelo_margenes.png)
 
 | Model | Numbers from Voynich | Signatures 1–7 | Plane | Blocks | **Total of 9** | Beats the baseline (7 signatures / 9) | Fails or falls short |
 |---|---|---|---|---|---|---|---|
@@ -1699,7 +1699,7 @@ Index: 0 = like mid-line, 1 = like the margin.
 
 ### Model merit or parameter count?
 
-![Scores and parameters](figuras/puntos_y_parametros.png)
+![Scores and parameters](figures/puntos_y_parametros.png)
 
 - **Sealed verdict: the victory is attributed to the parameters.** The parsimonious version does not beat the best Naibbe (60%).
 - **That Naibbe uses ten times more numbers than the parsimonious version.** At equal budget (outside the protocol), Pieces with 124 numbers beats Naibbe with 184 in 98% to 100% of resamples.
@@ -1764,11 +1764,11 @@ Index: 0 = like mid-line, 1 = like the margin.
 
 **On new words, Pieces wins clearly.** It gets 855 unseen forms right, compared with 426 for the best Naibbe and 244 for shuffling with rules. The parsimonious version gets 801 right. The advantage comes mainly from the sign chain, not from the piece weights.
 
-The [protocol](protocolos/protocolo_seccion21.md) was sealed before counting marks in the untouched zones, comparing roots, or scoring models. The breakdown by zone was not blind: the rates had already been seen in Section 20.
+The [protocol](protocols/protocolo_seccion21.md) was sealed before counting marks in the untouched zones, comparing roots, or scoring models. The breakdown by zone was not blind: the rates had already been seen in Section 20.
 
 ### Does `y-` gain what `o-` loses?
 
-![Balance of y- and o- before gallows](figuras/y_por_o.png)
+![Balance of y- and o- before gallows](figures/y_por_o.png)
 
 Percentage-point change relative to the interior of the line (90% CI):
 
@@ -1789,7 +1789,7 @@ Percentage-point change relative to the interior of the line (90% CI):
 
 ### The two classes of marks in untouched zones
 
-![Break marks and page marks by segment type](figuras/zonas_virgenes.png)
+![Break marks and page marks by segment type](figures/zonas_virgenes.png)
 
 Times expected relative to the text interior of its section (90% CI):
 
@@ -1811,7 +1811,7 @@ Times expected relative to the text interior of its section (90% CI):
 
 ### What predicts never-before-seen words
 
-![New words by model](figuras/palabras_nuevas.png)
+![New words by model](figures/palabras_nuevas.png)
 
 Of 29,240 words on unseen leaves, 4,874 (16.7%) do not appear in the fit: 4,560 forms.
 
@@ -1835,7 +1835,7 @@ Of 29,240 words on unseen leaves, 4,874 (16.7%) do not appear in the fit: 4,560 
 
 ### The 9 tests with the expanded rule
 
-![Matchup with the expanded rule](figuras/duelo_regla_ampliada.png)
+![Matchup with the expanded rule](figures/duelo_regla_ampliada.png)
 
 The **expanded** rule turns part of the `o-` before gallows into `y-`. The **double** rule adds `d-`, `s-`, or `t-` to part of the remaining words in `o-`.
 
@@ -1889,11 +1889,11 @@ Separately, with a sealed criterion: if `-m` is "end" and `-ly` is "stop," `-m` 
 
 **Fingerprint 3 remains open.** The sealed rules fix linking in B, but leave the line start short: 8.24 out of 9, below the 8.31 of Section 21. An exploratory version reaches 8.41.
 
-The [protocol](protocolos/protocolo_seccion22.md) was sealed before pairing line endings and line starts. The drop of `-m` on the last line was already known (Section 19).
+The [protocol](protocols/protocolo_seccion22.md) was sealed before pairing line endings and line starts. The drop of `-m` on the last line was already known (Section 19).
 
 ### The link breaks at the end of the line
 
-![Link strength by adjacency](figuras/enlace_renglones.png)
+![Link strength by adjacency](figures/enlace_renglones.png)
 
 Within lines, the model learns which starts each ending prefers, and checks on other leaves whether pairs match better as they are than swapped within the same paragraph.
 
@@ -1918,7 +1918,7 @@ Within lines, the model learns which starts each ending prefers, and checks on o
 
 ### Why B rejects `qo-` and `o-` at the start
 
-![Classes that gain and lose at the start of a line](figuras/hueco_comienzo_b.png)
+![Classes that gain and lose at the start of a line](figures/hueco_comienzo_b.png)
 
 % of words in each position:
 
@@ -1943,7 +1943,7 @@ Within lines, the model learns which starts each ending prefers, and checks on o
 
 ### What `-m` closes
 
-![What -m and -ly close](figuras/que_cierra_m.png)
+![What -m and -ly close](figures/que_cierra_m.png)
 
 Of words that could carry the mark, how many carry it:
 
@@ -1975,7 +1975,7 @@ At line end there are shorter words, with `-m` and without `ch-`. That is what w
 
 ### Does fingerprint 3 close?
 
-![Matchup with new link and line start](figuras/duelo_enlace.png)
+![Matchup with new link and line start](figures/duelo_enlace.png)
 
 **Correction to Section 21:** I said that in A the model links too strongly and that this made fingerprint 3 fail. The excess exists, but that measure is not scored. What failed was linking in B, for being too low.
 
@@ -2027,11 +2027,11 @@ Afterward, the margin rules in A: what `-n` and `-y` gain at line end, and wheth
 
 **This is a Currier B result.** In A (1,212 spaces) the drop points the same way, but is inconclusive.
 
-The [protocol](protocolos/protocolo_seccion23.md) was sealed before crossing any strength with any width. It uses the 20 already-measured folios: 5,012 spaces, 4,582 of them firm. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion23.md) was sealed before crossing any strength with any width. It uses the 20 already-measured folios: 5,012 spaces, 4,582 of them firm. Nothing was downloaded.
 
 ### The link by width bins
 
-![Link, qo-, and o- before gallows by gap](figuras/enlace_y_hueco.png)
+![Link, qo-, and o- before gallows by gap](figures/enlace_y_hueco.png)
 
 The bins are quartiles within each folio, and each pair is compared only with others from the same folio and bin. The "clean" width controls for the folio, the preceding letter, and the following letter.
 
@@ -2122,9 +2122,9 @@ Determining the cause of the drop would require new folios with lines of very di
 
 **H17: hint of habitual pairs, not distance.** In positions where the line is tight, the link is no stronger than where it is loose. It is a hint, not proof: the interval still includes the distance effect.
 
-The [protocol](protocolos/protocolo_seccion24.md) was sealed before scoring the new splits and before crossing the link with line compression. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion24.md) was sealed before scoring the new splits and before crossing the link with line compression. Nothing was downloaded.
 
-![Total by split and tie-breaker](figuras/tres_reglas_y_desempate.png)
+![Total by split and tie-breaker](figures/tres_reglas_y_desempate.png)
 
 ### The three rules, and a fourth
 - **Start:** the class of the first word is drawn from its frequency, separately at the page margin and after a drawing.
@@ -2229,9 +2229,9 @@ A minor task remains: checking whether A's starting rule varies by quire.
 - **Clustering does not prove a message.** Giving Pieces each page's sign habits makes it cluster nearly as much without saying anything (with some advantage; see limits).
 - **What remains of "order" seems to come from split words,** such as `s aiin` or `or aiin`. This is a post-seal finding.
 
-The [protocol](protocolos/protocolo_seccion25.md) was sealed before computing these measures on Voynich. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion25.md) was sealed before computing these measures on Voynich. Nothing was downloaded.
 
-![Clustering and order](figuras/mapa_largo_alcance.png)
+![Clustering and order](figures/mapa_largo_alcance.png)
 
 ### How it was measured
 - **All texts use the same template** of pages, paragraphs, and lines, and everything is compared within each section and hand.
@@ -2279,7 +2279,7 @@ The competitors are averages of 36 texts (12 in the last two). The Voynich error
 4. **Words specific to a page: not seen.** In A there are 3 in 111 pages, vs. 0.9 by chance. In B, 16 in 61, vs. 4.8. There is no trace of one word per plant repeating on its page. The vocabulary curves (Heaps, 0.71 to 0.79) are similar across almost all texts and decide nothing.
 5. **Distance: they cluster, especially very close together.** At 1 or 2 words apart, the same word appears 3.8 times expected in A and 2.8 in B. Page habits give 1.7 and 1.4.
 
-![Distance between repetitions](figuras/distancia_repeticiones.png)
+![Distance between repetitions](figures/distancia_repeticiones.png)
 
 **The short-block cipher does the opposite at short distance:** it avoids repeating (half of expected), because it draws tables from a deck without replacement. None of its 36 texts in A or B reaches the Voynich value, nor with tables per page.
 
@@ -2343,7 +2343,7 @@ Among the most over-represented pairs are `s aiin`, `or aiin`, `r aiin`, `d aiin
 | Pair order | **Confirmed** on unused text: no preferred order | Solid across all three samples |
 | Peak at 1–2 words | Higher than page habits in 4 of 4 rows in A and 2 of 4 in B; the line break **cuts it off** | The cutoff is clear at 1–2 words. Much of the peak is due to page habits |
 
-The [protocol](protocolos/protocolo_seccion26.md) was sealed before scoring the published pairs, measuring order on the unused text, and decomposing the peak. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion26.md) was sealed before scoring the published pairs, measuring order on the unused text, and decomposing the peak. Nothing was downloaded.
 
 ### Part 1. Do pages with the same plant share words?
 
@@ -2363,7 +2363,7 @@ The [protocol](protocolos/protocolo_seccion26.md) was sealed before scoring the 
 - **f48r and f48v are excluded** (with f89v2): they are variety B and hand 5.
 - **The 20 doubtful pairs** are in `plantas26.py`, with their source quire.
 
-![Repeated plants](figuras/plantas_repetidas.png)
+![Repeated plants](figures/plantas_repetidas.png)
 
 **Power, calculated beforehand with fake pairs:**
 
@@ -2407,7 +2407,7 @@ The [protocol](protocolos/protocolo_seccion26.md) was sealed before scoring the 
 
 Median and 95% range of 16 texts per model.
 
-![Pair order](figuras/orden_parejas.png)
+![Pair order](figures/orden_parejas.png)
 
 - **It falls below short blocks, Timm, and the plaintexts in all three samples,** and inside what a no-message text with page habits produces.
 - **With split words included, the "order" reappears** (0.28, 0.16, and 0.34). This reinforces H10: some spaces do not separate words.
@@ -2427,7 +2427,7 @@ Median and 95% range of 16 texts per model.
 
 ✔ = clearly exceeds page habits. Values include a small adjustment so that sparse counts do not spike.
 
-![Breakdown of the peak](figuras/pico_desglose.png)
+![Breakdown of the peak](figures/pico_desglose.png)
 
 **Which words are they:**
 - **There is no single culprit.** Among the words included in the measure, the 22 consecutive repetitions in A come from 19 distinct words (`otaiin`, `okey`, `kchey`…) and the 41 in B from 37 (`otain`, `qopchedy`, `sheol`…).
@@ -2490,9 +2490,9 @@ Median and 95% range of 16 texts per model.
 - **Both fail under the sealed rule.** The Voynich repeats more pairs than S1 and fewer than S2, in both A and B.
 - **S2 (with message) also fails on order,** in A and B: its message leaves a trace that the Voynich does not have.
 
-The [protocol](protocolos/protocolo_seccion27.md) was sealed before measuring the test halves. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion27.md) was sealed before measuring the test halves. Nothing was downloaded.
 
-![The eight duel metrics](figuras/duelo_claves.png)
+![The eight duel metrics](figures/duelo_claves.png)
 
 ### The two models
 **They share everything except one thing.** The same word factory, the same page habits, the same line memory, and the same margin rules.
@@ -2538,7 +2538,7 @@ The folios of each block are split into two halves. One learns on one half and e
 
 ✗ = Voynich falls outside the model's 95% band (32 texts). Metrics 1 to 7 are in powers of two: +1 means double. The parameters only see clustering and nearby repetition, so rows 1, 5, and 6 test little: they check that the fit carries over to new folios.
 
-![Long-range map](figuras/duelo_mapa.png)
+![Long-range map](figures/duelo_mapa.png)
 
 **Never-seen words.** Both write with the same factory, so a tie was expected.
 - **Hits per text:** in A, 149 and 157 of 1,975 new words; in B, 256 and 263 of 2,876. Both models hit 9 out of every 100 new words they write.
@@ -2579,7 +2579,7 @@ Much of what S1 is missing consists of pairs of similar words, especially with t
 | At 1–2 words | 3.4 | 5.6 | 14.7 | 2.6 | 8.0 | 16.5 |
 | At 3–5 words | 2.8 | 1.4 | 1.5 | 2.1 | 1.3 | 1.4 |
 
-![Repetition by distance](figuras/duelo_distancia.png)
+![Repetition by distance](figures/duelo_distancia.png)
 
 **4. It invents too few words in A and too many in B.**
 
@@ -2629,9 +2629,9 @@ Much of what S1 is missing consists of pairs of similar words, especially with t
 Both models carry the same three new pieces (rhymes, split words, and memory out to 5 words), with 6 parameters each. They are fitted on half the folios and evaluated on the other. Nothing was downloaded.
 
 ### 1. Rhymes cut off across a line break
-Rhyme: two distinct neighbors, more than one character different, sharing the last two characters. Expected values come from the same page, on other lines and at the same positions. The rule was [sealed](protocolos/protocolo_seccion28a.md) before measuring.
+Rhyme: two distinct neighbors, more than one character different, sharing the last two characters. Expected values come from the same page, on other lines and at the same positions. The rule was [sealed](protocols/protocolo_seccion28a.md) before measuring.
 
-![Rhymes within the line and across breaks](figuras/rimas_salto.png)
+![Rhymes within the line and across breaks](figures/rimas_salto.png)
 
 | | Within: obs. / exp. | Across break: obs. / exp. | Difference (log2, 95%) | Rule |
 |---|---|---|---|---|
@@ -2650,9 +2650,9 @@ Rhyme: two distinct neighbors, more than one character different, sharing the la
 - **Limit:** across breaks there are few pairs (1,158 in A and 1,575 in B). The cutoff does not prove there is no message: a cipher written line by line could do it too.
 
 ### 2. The sealed question: does anything remain among dissimilar words?
-**Excess repeated pairs do remain; preferred order, not strongly enough.** The [protocol](protocolos/protocolo_seccion28.md) was sealed before measuring. "Dissimilar" means: neither the last two characters, nor the first two, nor one or two characters different. From all texts we subtract what their own words give when shuffled on the page: 0 is pure chance.
+**Excess repeated pairs do remain; preferred order, not strongly enough.** The [protocol](protocols/protocolo_seccion28.md) was sealed before measuring. "Dissimilar" means: neither the last two characters, nor the first two, nor one or two characters different. From all texts we subtract what their own words give when shuffled on the page: 0 is pure chance.
 
-![Order and pairs among dissimilar words](figuras/pregunta_sin_parecido.png)
+![Order and pairs among dissimilar words](figures/pregunta_sin_parecido.png)
 
 | Powers of two | Voynich | S1, no message | S2, with message | S2 scrambled | Celsus | Recipe book |
 |---|---|---|---|---|---|---|
@@ -2684,7 +2684,7 @@ Rhyme: two distinct neighbors, more than one character different, sharing the la
 | At 1–2 words | 3.4 | 5.6 | 5.3 (3.3 to 6.8) ✓ | 2.6 | 8.0 | 6.4 (4.8 to 7.9) ✗ |
 | At 3–5 words | 2.8 | 1.4 | 3.3 (2.1 to 5.0) ✓ | 2.1 | 1.3 | 3.9 (3.0 to 4.9) ✗ |
 
-![Curve by distance with smooth memory](figuras/memoria_suave.png)
+![Curve by distance with smooth memory](figures/memoria_suave.png)
 
 - **The flaw at 3–5 disappears,** though in B it overshoots to the other side.
 - **The excess at 1–2 barely drops.** S1 repeats infrequent words too much: it copies rare and common words equally, whereas the Voynich tends to repeat common ones. S2 fails in both varieties (×12).
@@ -2744,11 +2744,11 @@ With the same 8 metrics and the same rule from section 27:
 
 **Families: YES. Specific pairs: YES. Direction: NO.** The two hands share a habit of combining words that S1 lacks. The serious signal of content, that direction is preserved, does not reach the cutoff. **H7 remains undecided.**
 
-The [protocol](protocolos/protocolo_seccion29.md) was sealed before crossing the hands. It learns on Balneological (hand 2, 5 folios) and predicts Stars (hand 3, 6 folios), and vice versa. No model was recalibrated and nothing was downloaded.
+The [protocol](protocols/protocolo_seccion29.md) was sealed before crossing the hands. It learns on Balneological (hand 2, 5 folios) and predicts Stars (hand 3, 6 folios), and vice versa. No model was recalibrated and nothing was downloaded.
 
 ### 1. The three questions
 
-![One hand predicts the other](figuras/manos_cruzadas.png)
+![One hand predicts the other](figures/manos_cruzadas.png)
 
 | | Bits gained, 2→3 and 3→2 | Standard deviations | p (cutoff 0.0167) | Dropping one folio | Answer |
 |---|---|---|---|---|---|
@@ -2827,11 +2827,11 @@ The [protocol](protocolos/protocolo_seccion29.md) was sealed before crossing the
 
 **Water color: RULED OUT at the measured level. Zodiac ring: RULED OUT at the measured level. Scene and nymph feature: NOT MEASURABLE.** No real visual correlation appears. **H7 remains undecided.**
 
-The [protocol](protocolos/protocolo_seccion30.md) was sealed before downloading the images, and the [labels](protocolos/nota_etiquetas_seccion30.md) before cross-referencing them with the text. Eight images from Yale were downloaded (25.2 MB). The design is in [Phase 1](protocolos/diseno_seccion30_fase1.md).
+The [protocol](protocols/protocolo_seccion30.md) was sealed before downloading the images, and the [labels](protocols/nota_etiquetas_seccion30.md) before cross-referencing them with the text. Eight images from Yale were downloaded (25.2 MB). The design is in [Phase 1](protocols/diseno_seccion30_fase1.md).
 
 ### 1. Results
 
-![Text and drawings](figuras/texto_y_dibujos.png)
+![Text and drawings](figures/texto_y_dibujos.png)
 
 | Test | Cases | p (cutoff 0.0125) | Dropping one bifolium or wheel | Without `ed`, `-ly`, `-ldy` | Other control | Answer |
 |---|---|---|---|---|---|---|
@@ -2892,7 +2892,7 @@ This is the share of words that would have to depend on the drawing to be seen 8
 
 **NOT MEASURABLE with this text. The test was not run on the Voynich.** Before touching it, the effect had to be detected in at least 16 of 20 texts with a known message, in each of the two ciphers. It comes out in 5 of 20 and in 9 of 20. **H7 does not move.**
 
-The [protocol](protocolos/protocolo_seccion31.md) was sealed before that check. Nothing was downloaded.
+The [protocol](protocols/protocolo_seccion31.md) was sealed before that check. Nothing was downloaded.
 
 ### 1. How it is measured
 - **The question:** in three consecutive words a b c on the same line, whether a helps predict c from hand 2 to hand 3, and vice versa, above what pairs already explain. A neighbor rule cannot produce that; a message can.
@@ -2902,7 +2902,7 @@ The [protocol](protocolos/protocolo_seccion31.md) was sealed before that check. 
 
 ### 2. The gate
 
-![Three words](figuras/tres_palabras.png)
+![Three words](figures/tres_palabras.png)
 
 | New text, Voynich size | Detects | Standard deviations, mean | Needed |
 |---|---|---|---|
@@ -2948,19 +2948,19 @@ The [protocol](protocolos/protocolo_seccion31.md) was sealed before that check. 
 
 ## Reproducing
 
-The programs are in `analisis/` (`a1` to `a21`, with `textos.py` for the controls) and their outputs in the `r*.txt` files of the same number (`a9` writes `holdout.json`). `a10` takes about 4 minutes. The texts are in `datos/`.
+The programs are in `analysis/` (`a1` to `a21`, with `textos.py` for the controls) and their outputs in the `r*.txt` files of the same number (`a9` writes `holdout.json`). `a10` takes about 4 minutes. The texts are in `data/`.
 
 Section 9 uses `img_lineas.py`, `img_alinea.py`, `img_vecinos.py`, `img_mide.py`, `img_audita.py`, `img_resultado.py` (output `r23.txt`), and `img_posterior.py` (`r24.txt`), in that order; they take less than a minute in total. It reads the images from `Descargas/manuscrito voynich/imagenes/`. `a22_muestra.py` chose the folios.
 
-Section 10 uses `img_base.py` (plates for visual review), `img_parejas.py` (`r25.txt`), `img_mezcla.py` (`r26.txt`), `img_letra.py` (`r27.txt`), and `img_figura.py`, after the previous ones. The image programs save files in `analisis/intermedios/`: that folder must be created beforehand.
+Section 10 uses `img_base.py` (plates for visual review), `img_parejas.py` (`r25.txt`), `img_mezcla.py` (`r26.txt`), `img_letra.py` (`r27.txt`), and `img_figura.py`, after the previous ones. The image programs save files in `analysis/intermedios/`: that folder must be created beforehand.
 
 The recalculated Section 8 comes from running `a17` to `a21` with `SIN_CORTES=1` (`r17_sin_cortes.txt` to `r21_sin_cortes.txt`). `r17.txt` to `r21.txt` keep the previous version.
 
-Section 11 uses the same image programs with `LOTE=2` (data from `img_lote2.py`, files in `analisis/intermedios/l2/`): `img_lineas.py`, `img_alinea.py`, `img_vecinos.py`, `img_vertodo.py`, `img_mide.py`, and `img_audita.py`. Afterward, `img_contrastes.py` (`r30.txt`, preregistered), `img_explora30.py` (`r31.txt`, exploratory), `img_limites.py` (`r32.txt`, effect of manual boundaries), `img_recortes30.py`, and `img_figura30.py`. `a28_muestra2.py` and `a29_lote2.py` chose the folios.
+Section 11 uses the same image programs with `LOTE=2` (data from `img_lote2.py`, files in `analysis/intermedios/l2/`): `img_lineas.py`, `img_alinea.py`, `img_vecinos.py`, `img_vertodo.py`, `img_mide.py`, and `img_audita.py`. Afterward, `img_contrastes.py` (`r30.txt`, preregistered), `img_explora30.py` (`r31.txt`, exploratory), `img_limites.py` (`r32.txt`, effect of manual boundaries), `img_recortes30.py`, and `img_figura30.py`. `a28_muestra2.py` and `a29_lote2.py` chose the folios.
 
 Section 12 uses `img_alta.py` (once with `LOTE=` and once with `LOTE=2`), `img_mapa.py` (`r33.txt`), `img_mapa2.py` (`r34.txt`), `img_figura33.py`, and `img_recortes33.py` (with `1`, with `LOTE=2` and `2`, and with `une`).
 
-Section 13 uses `a30_reserva.py` (reserved bifolia), `huella.py` (the measures, sealed), `modelos13.py`, `marcador13.py` (`r35.txt`; must be run first), `corre13.py` (`r36.txt`, about a minute), `inversa13.py` (`r37.txt`), `explora13.py` (`r38.txt`; with `union`, `r39.txt`), `rotulos13.py` (`r40.txt`), and `figura13.py`. The texts are in `datos/seccion13/`. No third-party program was run. Repeating `corre13.py` gives identical output.
+Section 13 uses `a30_reserva.py` (reserved bifolia), `huella.py` (the measures, sealed), `modelos13.py`, `marcador13.py` (`r35.txt`; must be run first), `corre13.py` (`r36.txt`, about a minute), `inversa13.py` (`r37.txt`), `explora13.py` (`r38.txt`; with `union`, `r39.txt`), `rotulos13.py` (`r40.txt`), and `figura13.py`. The texts are in `data/seccion13/`. No third-party program was run. Repeating `corre13.py` gives identical output.
 
 Section 14 uses `piezas14.py`, `rotulos14.py`, and `duelo14.py` (sealed), `calibra14.py` (`r41.txt`), `calibra14b.py` (`r42.txt`), `corre14a.py piezas` (`r43.txt`) and `rotulos` (`r44.txt`), `corre14b.py` with `ref`, `ajuste`, `final`, and `capa`, in that order (`r45a.txt`, `r45b.txt`), `puntua14.py` (`r46.txt`), `robusto14.py` with `piezas`, `rotulos`, and `duelo` (`r47.txt` to `r49.txt`), and `figura14.py`. Each step takes less than two minutes.
 
