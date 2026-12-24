@@ -1,0 +1,8 @@
+S2reb 1800 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 6.3, parejas 6.8, sentido 1.6 | desviaciones sencilla: familias +1.2, parejas +3.7, sentido +1.2 | fina: familias +1.1, parejas +4.2, sentido +1.1
+S2reb 1801 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 2.3, parejas 6.0, sentido 4.1 | desviaciones sencilla: familias +0.1, parejas +3.4, sentido +2.3 | fina: familias -0.3, parejas +3.9, sentido +3.8
+S2reb 1802 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 2.1, parejas 10.0, sentido 5.9 | desviaciones sencilla: familias -0.8, parejas +5.1, sentido +3.6 | fina: familias -0.5, parejas +3.4, sentido +3.0
+S2reb 1803 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 0.8, parejas 6.8, sentido 2.3 | desviaciones sencilla: familias -1.0, parejas +4.4, sentido +1.3 | fina: familias -0.8, parejas +2.4, sentido +1.1
+S2reb 1900 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 2.0, parejas 8.4, sentido 3.2 | desviaciones sencilla: familias +0.0, parejas +4.6, sentido +2.0 | fina: familias -0.5, parejas +3.7, sentido +1.4
+S2reb 1901 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 0.5, parejas 8.4, sentido 0.8 | desviaciones sencilla: familias -0.4, parejas +5.1, sentido +0.8 | fina: familias -1.0, parejas +3.6, sentido -0.0
+S2reb 1902 QUEDA HUECO CONCRETO SIN EXPLICAR | bits por 1000 familias 3.4, parejas 7.6, sentido 4.0 | desviaciones sencilla: familias +0.8, parejas +4.1, sentido +2.5 | fina: familias +0.7, parejas +4.6, sentido +2.2
+S2reb 1903 NULA: ninguna regla iguala las familias | bits por 1000 familias 10.4, parejas 9.4, sentido 3.9 | desviaciones sencilla: familias +2.1, parejas +5.4, sentido +3.0 | fina: familias +2.1, parejas +3.4, sentido +2.1

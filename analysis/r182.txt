@@ -1,0 +1,15 @@
+S2 1500 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias -0.2, parejas +10.3, sentido +6.1 | fina: familias +0.1, parejas +6.8, sentido +4.4
+S2 1501 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias -1.5, parejas +5.7, sentido +3.4 | fina: familias -0.7, parejas +3.9, sentido +1.2
+S2 1502 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias -1.7, parejas +8.4, sentido +2.8 | fina: familias -0.2, parejas +6.0, sentido +1.9
+S2 1503 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias -1.3, parejas +12.3, sentido +3.9 | fina: familias -0.9, parejas +8.0, sentido +4.0
+S2 1504 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias -0.1, parejas +10.0, sentido +5.0 | fina: familias +0.0, parejas +7.8, sentido +3.6
+sencilla 1600 NULA: ninguna regla iguala las familias | desviaciones sencilla: familias +2.2, parejas -1.5, sentido +0.0 | fina: familias +10.0, parejas -1.4, sentido +0.2
+sencilla 1601 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias -0.5, parejas -0.4, sentido -0.5 | fina: familias +8.2, parejas -0.8, sentido -0.4
+sencilla 1602 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias +0.0, parejas -0.9, sentido -0.4 | fina: familias +6.7, parejas -1.1, sentido -0.8
+sencilla 1603 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias -0.9, parejas -0.1, sentido -0.4 | fina: familias +1.1, parejas +0.2, sentido +0.1
+sencilla 1604 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias -0.9, parejas +0.5, sentido -0.5 | fina: familias +6.8, parejas -0.7, sentido -0.7
+fina 1700 QUEDA HUECO CONCRETO SIN EXPLICAR | desviaciones sencilla: familias +0.5, parejas +0.7, sentido +2.7 | fina: familias +1.7, parejas +0.4, sentido +2.3
+fina 1701 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias +1.0, parejas +1.2, sentido +0.4 | fina: familias +0.9, parejas +0.8, sentido +0.4
+fina 1702 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias -0.5, parejas +2.2, sentido +0.4 | fina: familias +0.6, parejas -0.0, sentido -0.3
+fina 1703 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias -1.2, parejas +2.7, sentido +0.7 | fina: familias -1.3, parejas +1.3, sentido +0.6
+fina 1704 EXPLICADA SIN CONTENIDO | desviaciones sencilla: familias +0.4, parejas -3.2, sentido -0.7 | fina: familias +0.9, parejas -4.6, sentido -1.0
